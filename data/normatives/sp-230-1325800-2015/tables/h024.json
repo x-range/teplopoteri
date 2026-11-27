@@ -1,0 +1,484 @@
+{
+  "schema_version": "1.0",
+  "table_id": "SP230-2015:H024",
+  "document_id": "SP230-2015",
+  "number": null,
+  "title": "с облицовкой кирпичом. Перфорация 3/1, толщина перфорации увеличена до 220 мм",
+  "description": "Таблица без номера «с облицовкой кирпичом. Перфорация 3/1, толщина перфорации увеличена до 220 мм». Документ: СП 230.1325800.2015. Строк: 10. Источник: HTML-таблица 24. Значения доступны для машиночитаемых запросов после проверки схемы.",
+  "table_kind": "normative",
+  "applicability": "Применять с учётом описания, примечаний и пункта документа.",
+  "source": {
+    "document_url": "https://meganorm.ru/mega_doc/norm/pravila/0/sp_230_1325800_2015_svod_pravil_konstruktsii.html",
+    "html_table_index": 24,
+    "md": "references/normatives/sp-230-1325800.md",
+    "pdf": "references/normatives/pdf/sp-230-1325800-2015.pdf",
+    "anchor": "Par1472",
+    "clause_title": "Удельные потери теплоты , Вт/(м·°C), для узла сопряжения"
+  },
+  "columns": [
+    {
+      "id": "c001",
+      "title": "Столбец 1",
+      "type": "string"
+    },
+    {
+      "id": "c002",
+      "title": "d п = 160 мм",
+      "type": "string"
+    },
+    {
+      "id": "c003",
+      "title": "Столбец 3",
+      "type": "string"
+    },
+    {
+      "id": "c004",
+      "title": "Столбец 4",
+      "type": "string"
+    }
+  ],
+  "header_rows": [
+    1
+  ],
+  "rows": [
+    {
+      "row_id": "r001",
+      "source_row": 1,
+      "description": "d п = 160 мм",
+      "values": {
+        "c001": null,
+        "c002": "d п = 160 мм"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 10,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "d п = 160 мм",
+          "value": "d п = 160 мм",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 4
+        }
+      ]
+    },
+    {
+      "row_id": "r002",
+      "source_row": 2,
+      "description": "",
+      "values": {
+        "c001": null,
+        "c002": null,
+        "c003": null,
+        "c004": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r003",
+      "source_row": 3,
+      "description": "d кл = 200 0,169 0,119 0,058",
+      "values": {
+        "c001": "d кл = 200",
+        "c002": 0.169,
+        "c003": 0.119,
+        "c004": 0.058
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "d кл = 200",
+          "value": "d кл = 200",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,169",
+          "value": 0.169,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,119",
+          "value": 0.119,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "0,058",
+          "value": 0.058,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r004",
+      "source_row": 4,
+      "description": "d кл = 300 0,171 0,131 0,081",
+      "values": {
+        "c001": "d кл = 300",
+        "c002": 0.171,
+        "c003": 0.131,
+        "c004": 0.081
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "d кл = 300",
+          "value": "d кл = 300",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,171",
+          "value": 0.171,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,131",
+          "value": 0.131,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "0,081",
+          "value": 0.081,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r005",
+      "source_row": 5,
+      "description": "d кл = 500 0,174 0,154 0,117",
+      "values": {
+        "c001": "d кл = 500",
+        "c002": 0.174,
+        "c003": 0.154,
+        "c004": 0.117
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "d кл = 500",
+          "value": "d кл = 500",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,174",
+          "value": 0.174,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,154",
+          "value": 0.154,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "0,117",
+          "value": 0.117,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r006",
+      "source_row": 6,
+      "description": "",
+      "values": {
+        "c001": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 4
+        }
+      ]
+    },
+    {
+      "row_id": "r007",
+      "source_row": 7,
+      "description": "d п = 210 мм",
+      "values": {
+        "c001": "d п = 210 мм"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "d п = 210 мм",
+          "value": "d п = 210 мм",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 4
+        }
+      ]
+    },
+    {
+      "row_id": "r008",
+      "source_row": 8,
+      "description": "d кл = 200 0,217 0,154 0,075",
+      "values": {
+        "c001": "d кл = 200",
+        "c002": 0.217,
+        "c003": 0.154,
+        "c004": 0.075
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "d кл = 200",
+          "value": "d кл = 200",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,217",
+          "value": 0.217,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,154",
+          "value": 0.154,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "0,075",
+          "value": 0.075,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r009",
+      "source_row": 9,
+      "description": "d кл = 300 0,221 0,169 0,106",
+      "values": {
+        "c001": "d кл = 300",
+        "c002": 0.221,
+        "c003": 0.169,
+        "c004": 0.106
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "d кл = 300",
+          "value": "d кл = 300",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,221",
+          "value": 0.221,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,169",
+          "value": 0.169,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "0,106",
+          "value": 0.106,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r010",
+      "source_row": 10,
+      "description": "d кл = 500 0,222 0,194 0,146",
+      "values": {
+        "c001": "d кл = 500",
+        "c002": 0.222,
+        "c003": 0.194,
+        "c004": 0.146
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "d кл = 500",
+          "value": "d кл = 500",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,222",
+          "value": 0.222,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,194",
+          "value": 0.194,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "0,146",
+          "value": 0.146,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r011",
+      "source_row": 11,
+      "description": "Примечания 1 Увеличение толщины перфорируемого слоя оказывается менее эффективным, чем повышение уровня перфорации. 2 Максимально достижимое в разумных конструкциях целевое сопротивление теплопередаче 3,45 м 2 ·°C/Вт. 3 Как можно увидеть из характеристик вариантов стыка плиты перекрытия с другими видами стен, кладка из блоков легкого, особо легкого и ячеистого бетонов или крупноформатных камней наиболее благоприятна для увеличения толщины слоя перфорации. Для других видов стен такое изменение уз",
+      "values": {
+        "c001": "Примечания 1 Увеличение толщины перфорируемого слоя оказывается менее эффективным, чем повышение уровня перфорации. 2 Максимально достижимое в разумных конструкциях целевое сопротивление теплопередаче 3,45 м 2 ·°C/Вт. 3 Как можно увидеть из характеристик вариантов стыка плиты перекрытия с другими видами стен, кладка из блоков легкого, особо легкого и ячеистого бетонов или крупноформатных камней наиболее благоприятна для увеличения толщины слоя перфорации. Для других видов стен такое изменение узла менее эффективно, ввиду того, что перфорация не полностью совпадает с плоскостью утеплителя. Даже в этих условиях увеличение толщины утеплителя проигрывает по эффективности усилению перфорации до соотношения 5/1."
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Примечания 1 Увеличение толщины перфорируемого слоя оказывается менее эффективным, чем повышение уровня перфорации. 2 Максимально достижимое в разумных конструкциях целевое сопротивление теплопередаче 3,45 м 2 ·°C/Вт. 3 Как можно увидеть из характеристик вариантов стыка плиты перекрытия с другими видами стен, кладка из блоков легкого, особо легкого и ячеистого бетонов или крупноформатных камней наиболее благоприятна для увеличения толщины слоя перфорации. Для других видов стен такое изменение узла менее эффективно, ввиду того, что перфорация не полностью совпадает с плоскостью утеплителя. Даже в этих условиях увеличение толщины утеплителя проигрывает по эффективности усилению перфорации до соотношения 5/1.",
+          "value": "Примечания 1 Увеличение толщины перфорируемого слоя оказывается менее эффективным, чем повышение уровня перфорации. 2 Максимально достижимое в разумных конструкциях целевое сопротивление теплопередаче 3,45 м 2 ·°C/Вт. 3 Как можно увидеть из характеристик вариантов стыка плиты перекрытия с другими видами стен, кладка из блоков легкого, особо легкого и ячеистого бетонов или крупноформатных камней наиболее благоприятна для увеличения толщины слоя перфорации. Для других видов стен такое изменение узла менее эффективно, ввиду того, что перфорация не полностью совпадает с плоскостью утеплителя. Даже в этих условиях увеличение толщины утеплителя проигрывает по эффективности усилению перфорации до соотношения 5/1.",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 5
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review_status": "machine_checked",
+  "review": {
+    "method": "Структурная выгрузка HTML и автоматическая проверка схемы",
+    "checked_at": "2026-11-27",
+    "source_cell_count": 33,
+    "extracted_cell_count": 33
+  },
+  "continuation_possible": true,
+  "schema": "tables/h024.schema.json"
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "source": {
+    "document_id": "SP50-2024",
+    "document": "СП 50.13330.2024 «Тепловая защита зданий»",
+    "tables": ["4", "6"],
+    "url": "https://gostassistent.ru/doc/a607185a-7a5e-4d89-be74-9f463f0feb84",
+    "checked_at": "2026-11-26"
+  },
+  "internal": [
+    {"id": "wall_floor_smooth_ceiling", "name": "Стены, полы, гладкие потолки и потолки с ребрами при h/a <= 0,3", "alpha_w_m2k": 8.7, "table": "4", "row": "1"},
+    {"id": "ribbed_ceiling", "name": "Потолки с выступающими ребрами при h/a > 0,3", "alpha_w_m2k": 7.6, "table": "4", "row": "2"},
+    {"id": "window", "name": "Окна", "alpha_w_m2k": 8.0, "table": "4", "row": "3"},
+    {"id": "skylight", "name": "Зенитные фонари", "alpha_w_m2k": 9.9, "table": "4", "row": "4"}
+  ],
+  "external": [
+    {"id": "external_wall", "name": "Наружная поверхность наружной стены для холодного периода", "alpha_w_m2k": 23.0, "table": "6", "applicability": "Только для случаев, охваченных таблицей 6; иной случай требует отдельного значения"}
+  ]
+}

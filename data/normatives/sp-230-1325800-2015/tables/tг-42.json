@@ -1,0 +1,299 @@
+{
+  "schema_version": "1.0",
+  "table_id": "SP230-2015:TГ.42",
+  "document_id": "SP230-2015",
+  "number": "Г.42",
+  "title": "Удельные потери теплоты , Вт/(м °C). Сетка с удельным сечением металла на 1 пог. м 0,53 см 2 /м",
+  "description": "Таблица Г.42 «Удельные потери теплоты , Вт/(м °C). Сетка с удельным сечением металла на 1 пог. м 0,53 см 2 /м». Документ: СП 230.1325800.2015. Строк: 4. Источник: HTML-таблица 76. Значения доступны для машиночитаемых запросов после проверки схемы.",
+  "table_kind": "normative",
+  "applicability": "Применять с учётом описания, примечаний и пункта документа.",
+  "source": {
+    "document_url": "https://meganorm.ru/mega_doc/norm/pravila/0/sp_230_1325800_2015_svod_pravil_konstruktsii.html",
+    "html_table_index": 76,
+    "md": "references/normatives/sp-230-1325800.md",
+    "pdf": "references/normatives/pdf/sp-230-1325800-2015.pdf",
+    "anchor": "Par4070",
+    "clause_title": "Удельные потери теплоты , Вт/(м °C). Сетка"
+  },
+  "columns": [
+    {
+      "id": "c001",
+      "title": "d ут , мм",
+      "type": "string"
+    },
+    {
+      "id": "c002",
+      "title": "Столбец 2",
+      "type": "string"
+    },
+    {
+      "id": "c003",
+      "title": "Столбец 3",
+      "type": "string"
+    },
+    {
+      "id": "c004",
+      "title": "Столбец 4",
+      "type": "string"
+    }
+  ],
+  "header_rows": [
+    1
+  ],
+  "rows": [
+    {
+      "row_id": "r001",
+      "source_row": 1,
+      "description": "d ут , мм",
+      "values": {
+        "c001": "d ут , мм",
+        "c002": null,
+        "c003": null,
+        "c004": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "d ут , мм",
+          "value": "d ут , мм",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r002",
+      "source_row": 2,
+      "description": "50 0,005 0,008 0,011",
+      "values": {
+        "c001": 50,
+        "c002": 0.005,
+        "c003": 0.008,
+        "c004": 0.011
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "50",
+          "value": 50,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,005",
+          "value": 0.005,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,008",
+          "value": 0.008,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "0,011",
+          "value": 0.011,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r003",
+      "source_row": 3,
+      "description": "80 0,005 0,007 0,009",
+      "values": {
+        "c001": 80,
+        "c002": 0.005,
+        "c003": 0.007,
+        "c004": 0.009
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "80",
+          "value": 80,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,005",
+          "value": 0.005,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,007",
+          "value": 0.007,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "0,009",
+          "value": 0.009,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r004",
+      "source_row": 4,
+      "description": "100 0,004 0,007 0,008",
+      "values": {
+        "c001": 100,
+        "c002": 0.004,
+        "c003": 0.007,
+        "c004": 0.008
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "100",
+          "value": 100,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,004",
+          "value": 0.004,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,007",
+          "value": 0.007,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "0,008",
+          "value": 0.008,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r005",
+      "source_row": 5,
+      "description": "150 0,004 0,005 0,006",
+      "values": {
+        "c001": 150,
+        "c002": 0.004,
+        "c003": 0.005,
+        "c004": 0.006
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "150",
+          "value": 150,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,004",
+          "value": 0.004,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,005",
+          "value": 0.005,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "0,006",
+          "value": 0.006,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review_status": "machine_checked",
+  "review": {
+    "method": "Структурная выгрузка HTML и автоматическая проверка схемы",
+    "checked_at": "2026-11-27",
+    "source_cell_count": 20,
+    "extracted_cell_count": 20
+  },
+  "schema": "tables/tг-42.schema.json"
+}

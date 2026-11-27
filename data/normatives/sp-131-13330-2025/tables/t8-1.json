@@ -1,0 +1,2082 @@
+{
+  "schema_version": "1.0",
+  "table_id": "SP131-2025:T8.1",
+  "document_id": "SP131-2025",
+  "number": "8.1",
+  "title": "Максимальная суточная амплитуда температуры воздуха в июле, °C",
+  "description": "Таблица 8.1 «Максимальная суточная амплитуда температуры воздуха в июле, °C». Документ: СП 131.13330.2025. Строк: 41. Источник: HTML-таблица 4. Значения доступны для машиночитаемых запросов после проверки схемы.",
+  "table_kind": "normative",
+  "applicability": "Применять с учётом описания, примечаний и пункта документа.",
+  "source": {
+    "document_url": "https://meganorm.ru/mega_doc/norm_update_01112025/pravila/0/sp_131_13330_2025_svod_pravil_stroitelnaya_klimatologiya.html",
+    "html_table_index": 4,
+    "md": "references/normatives/sp-131-13330-2025.md",
+    "pdf": "references/normatives/pdf/sp-131-13330-2025.pdf",
+    "anchor": "Par26284",
+    "clause_title": "8 Максимальная суточная амплитуда температуры воздуха в июле"
+  },
+  "columns": [
+    {
+      "id": "c001",
+      "title": "Пункт",
+      "type": "string"
+    },
+    {
+      "id": "c002",
+      "title": "Максимальная амплитуда",
+      "type": "string"
+    },
+    {
+      "id": "c003",
+      "title": "Пункт",
+      "type": "string"
+    },
+    {
+      "id": "c004",
+      "title": "Максимальная амплитуда",
+      "type": "string"
+    }
+  ],
+  "header_rows": [
+    1
+  ],
+  "rows": [
+    {
+      "row_id": "r001",
+      "source_row": 1,
+      "description": "Пункт Максимальная амплитуда Пункт Максимальная амплитуда",
+      "values": {
+        "c001": "Пункт",
+        "c002": "Максимальная амплитуда",
+        "c003": "Пункт",
+        "c004": "Максимальная амплитуда"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Пункт",
+          "value": "Пункт",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Максимальная амплитуда",
+          "value": "Максимальная амплитуда",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Пункт",
+          "value": "Пункт",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "Максимальная амплитуда",
+          "value": "Максимальная амплитуда",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r002",
+      "source_row": 2,
+      "description": "Александров Гай (Саратовская область) 22,8 Луганск (Луганская Народная Республика) 23,2",
+      "values": {
+        "c001": "Александров Гай (Саратовская область)",
+        "c002": 22.8,
+        "c003": "Луганск (Луганская Народная Республика)",
+        "c004": 23.2
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Александров Гай (Саратовская область)",
+          "value": "Александров Гай (Саратовская область)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "22,8",
+          "value": 22.8,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Луганск (Луганская Народная Республика)",
+          "value": "Луганск (Луганская Народная Республика)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "23,2",
+          "value": 23.2,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r003",
+      "source_row": 3,
+      "description": "Анучино (Приморский край) 23,7 Магас (Республика Ингушетия) 20,3",
+      "values": {
+        "c001": "Анучино (Приморский край)",
+        "c002": 23.7,
+        "c003": "Магас (Республика Ингушетия)",
+        "c004": 20.3
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Анучино (Приморский край)",
+          "value": "Анучино (Приморский край)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "23,7",
+          "value": 23.7,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Магас (Республика Ингушетия)",
+          "value": "Магас (Республика Ингушетия)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "20,3",
+          "value": 20.3,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r004",
+      "source_row": 4,
+      "description": "Арзгир (Ставропольский край) 25,6 Майкоп (Республика Адыгея) 22,1",
+      "values": {
+        "c001": "Арзгир (Ставропольский край)",
+        "c002": 25.6,
+        "c003": "Майкоп (Республика Адыгея)",
+        "c004": 22.1
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Арзгир (Ставропольский край)",
+          "value": "Арзгир (Ставропольский край)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "25,6",
+          "value": 25.6,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Майкоп (Республика Адыгея)",
+          "value": "Майкоп (Республика Адыгея)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "22,1",
+          "value": 22.1,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r005",
+      "source_row": 5,
+      "description": "Армавир (Краснодарский край) 23,1 Мариуполь (Донецкая Народная Республика) 17,0",
+      "values": {
+        "c001": "Армавир (Краснодарский край)",
+        "c002": 23.1,
+        "c003": "Мариуполь (Донецкая Народная Республика)",
+        "c004": 17.0
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Армавир (Краснодарский край)",
+          "value": "Армавир (Краснодарский край)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "23,1",
+          "value": 23.1,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Мариуполь (Донецкая Народная Республика)",
+          "value": "Мариуполь (Донецкая Народная Республика)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "17,0",
+          "value": 17.0,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r006",
+      "source_row": 6,
+      "description": "Архара (Амурская область) 23,4 Махачкала (Республика Дагестан) 20,5",
+      "values": {
+        "c001": "Архара (Амурская область)",
+        "c002": 23.4,
+        "c003": "Махачкала (Республика Дагестан)",
+        "c004": 20.5
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Архара (Амурская область)",
+          "value": "Архара (Амурская область)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "23,4",
+          "value": 23.4,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Махачкала (Республика Дагестан)",
+          "value": "Махачкала (Республика Дагестан)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "20,5",
+          "value": 20.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r007",
+      "source_row": 7,
+      "description": "Астрахань (Астраханская область) 21,9 Миллерово (Ростовская область) 21,7",
+      "values": {
+        "c001": "Астрахань (Астраханская область)",
+        "c002": 21.9,
+        "c003": "Миллерово (Ростовская область)",
+        "c004": 21.7
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Астрахань (Астраханская область)",
+          "value": "Астрахань (Астраханская область)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "21,9",
+          "value": 21.9,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Миллерово (Ростовская область)",
+          "value": "Миллерово (Ростовская область)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "21,7",
+          "value": 21.7,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r008",
+      "source_row": 8,
+      "description": "Балашов (Саратовская область) 21,4 Минеральные Воды (Ставропольский край) 25,8",
+      "values": {
+        "c001": "Балашов (Саратовская область)",
+        "c002": 21.4,
+        "c003": "Минеральные Воды (Ставропольский край)",
+        "c004": 25.8
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Балашов (Саратовская область)",
+          "value": "Балашов (Саратовская область)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "21,4",
+          "value": 21.4,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Минеральные Воды (Ставропольский край)",
+          "value": "Минеральные Воды (Ставропольский край)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "25,8",
+          "value": 25.8,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r009",
+      "source_row": 9,
+      "description": "Белогорск (Амурская область) 21,0 Моздок (Республика Северная Осетия - Алания) 25,6",
+      "values": {
+        "c001": "Белогорск (Амурская область)",
+        "c002": 21.0,
+        "c003": "Моздок (Республика Северная Осетия - Алания)",
+        "c004": 25.6
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Белогорск (Амурская область)",
+          "value": "Белогорск (Амурская область)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "21,0",
+          "value": 21.0,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Моздок (Республика Северная Осетия - Алания)",
+          "value": "Моздок (Республика Северная Осетия - Алания)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "25,6",
+          "value": 25.6,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r010",
+      "source_row": 10,
+      "description": "Бикин (Хабаровский край) 22,6 Нальчик (Кабардино-Балкарская Республика) 18,9",
+      "values": {
+        "c001": "Бикин (Хабаровский край)",
+        "c002": 22.6,
+        "c003": "Нальчик (Кабардино-Балкарская Республика)",
+        "c004": 18.9
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Бикин (Хабаровский край)",
+          "value": "Бикин (Хабаровский край)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "22,6",
+          "value": 22.6,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Нальчик (Кабардино-Балкарская Республика)",
+          "value": "Нальчик (Кабардино-Балкарская Республика)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "18,9",
+          "value": 18.9,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r011",
+      "source_row": 11,
+      "description": "Биробиджан (Еврейская автономная область) 26,6 Наурская (Чеченская республика) 25,3",
+      "values": {
+        "c001": "Биробиджан (Еврейская автономная область)",
+        "c002": 26.6,
+        "c003": "Наурская (Чеченская республика)",
+        "c004": 25.3
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Биробиджан (Еврейская автономная область)",
+          "value": "Биробиджан (Еврейская автономная область)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "26,6",
+          "value": 26.6,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Наурская (Чеченская республика)",
+          "value": "Наурская (Чеченская республика)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "25,3",
+          "value": 25.3,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r012",
+      "source_row": 12,
+      "description": "Благовещенск (Амурская область) 22,5 Невинномысск (Ставропольский край) 23,2",
+      "values": {
+        "c001": "Благовещенск (Амурская область)",
+        "c002": 22.5,
+        "c003": "Невинномысск (Ставропольский край)",
+        "c004": 23.2
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Благовещенск (Амурская область)",
+          "value": "Благовещенск (Амурская область)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "22,5",
+          "value": 22.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Невинномысск (Ставропольский край)",
+          "value": "Невинномысск (Ставропольский край)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "23,2",
+          "value": 23.2,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r013",
+      "source_row": 13,
+      "description": "Большая Глушица (Самарская область) 25,0 Новоанненский (Волгоградская область) 22,1",
+      "values": {
+        "c001": "Большая Глушица (Самарская область)",
+        "c002": 25.0,
+        "c003": "Новоанненский (Волгоградская область)",
+        "c004": 22.1
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Большая Глушица (Самарская область)",
+          "value": "Большая Глушица (Самарская область)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "25,0",
+          "value": 25.0,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Новоанненский (Волгоградская область)",
+          "value": "Новоанненский (Волгоградская область)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "22,1",
+          "value": 22.1,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r014",
+      "source_row": 14,
+      "description": "Верхний Баскунчак (Астраханская область) 21,4 Новороссийск 19,5",
+      "values": {
+        "c001": "Верхний Баскунчак (Астраханская область)",
+        "c002": 21.4,
+        "c003": "Новороссийск",
+        "c004": 19.5
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Верхний Баскунчак (Астраханская область)",
+          "value": "Верхний Баскунчак (Астраханская область)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "21,4",
+          "value": 21.4,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Новороссийск",
+          "value": "Новороссийск",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "19,5",
+          "value": 19.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r015",
+      "source_row": 15,
+      "description": "Волгоград (Волгоградская область) 19,7 Оренбург (Оренбургская область) 23,9",
+      "values": {
+        "c001": "Волгоград (Волгоградская область)",
+        "c002": 19.7,
+        "c003": "Оренбург (Оренбургская область)",
+        "c004": 23.9
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Волгоград (Волгоградская область)",
+          "value": "Волгоград (Волгоградская область)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "19,7",
+          "value": 19.7,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Оренбург (Оренбургская область)",
+          "value": "Оренбург (Оренбургская область)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "23,9",
+          "value": 23.9,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r016",
+      "source_row": 16,
+      "description": "Вяземский (Хабаровский край) 21,5 Поярково (Амурская область) 22,5",
+      "values": {
+        "c001": "Вяземский (Хабаровский край)",
+        "c002": 21.5,
+        "c003": "Поярково (Амурская область)",
+        "c004": 22.5
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Вяземский (Хабаровский край)",
+          "value": "Вяземский (Хабаровский край)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "21,5",
+          "value": 21.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Поярково (Амурская область)",
+          "value": "Поярково (Амурская область)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "22,5",
+          "value": 22.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r017",
+      "source_row": 17,
+      "description": "Гигант (Ростовская область) 20,8 Приморско-Ахтарск (Краснодарский край) 17,1",
+      "values": {
+        "c001": "Гигант (Ростовская область)",
+        "c002": 20.8,
+        "c003": "Приморско-Ахтарск (Краснодарский край)",
+        "c004": 17.1
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Гигант (Ростовская область)",
+          "value": "Гигант (Ростовская область)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "20,8",
+          "value": 20.8,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Приморско-Ахтарск (Краснодарский край)",
+          "value": "Приморско-Ахтарск (Краснодарский край)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "17,1",
+          "value": 17.1,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r018",
+      "source_row": 18,
+      "description": "Городовиковск (Республика Калмыкия) 26,0 Прохладный (Кабардино-Балкарская Республика) 23,8",
+      "values": {
+        "c001": "Городовиковск (Республика Калмыкия)",
+        "c002": 26.0,
+        "c003": "Прохладный (Кабардино-Балкарская Республика)",
+        "c004": 23.8
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Городовиковск (Республика Калмыкия)",
+          "value": "Городовиковск (Республика Калмыкия)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "26,0",
+          "value": 26.0,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Прохладный (Кабардино-Балкарская Республика)",
+          "value": "Прохладный (Кабардино-Балкарская Республика)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "23,8",
+          "value": 23.8,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r019",
+      "source_row": 19,
+      "description": "Грозный (Чеченская республика) 24,4 Ростов-на-Дону (Ростовская область) 19,7",
+      "values": {
+        "c001": "Грозный (Чеченская республика)",
+        "c002": 24.4,
+        "c003": "Ростов-на-Дону (Ростовская область)",
+        "c004": 19.7
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Грозный (Чеченская республика)",
+          "value": "Грозный (Чеченская республика)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "24,4",
+          "value": 24.4,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Ростов-на-Дону (Ростовская область)",
+          "value": "Ростов-на-Дону (Ростовская область)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "19,7",
+          "value": 19.7,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r020",
+      "source_row": 20,
+      "description": "Дальнереченск (Приморский край) 21,1 Самара (Самарская область) 20,1",
+      "values": {
+        "c001": "Дальнереченск (Приморский край)",
+        "c002": 21.1,
+        "c003": "Самара (Самарская область)",
+        "c004": 20.1
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Дальнереченск (Приморский край)",
+          "value": "Дальнереченск (Приморский край)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "21,1",
+          "value": 21.1,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Самара (Самарская область)",
+          "value": "Самара (Самарская область)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "20,1",
+          "value": 20.1,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r021",
+      "source_row": 21,
+      "description": "Дебальцево (Донецкая Народная Республика) 17,7 Саратов (Саратовская область) 20,2",
+      "values": {
+        "c001": "Дебальцево (Донецкая Народная Республика)",
+        "c002": 17.7,
+        "c003": "Саратов (Саратовская область)",
+        "c004": 20.2
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Дебальцево (Донецкая Народная Республика)",
+          "value": "Дебальцево (Донецкая Народная Республика)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "17,7",
+          "value": 17.7,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Саратов (Саратовская область)",
+          "value": "Саратов (Саратовская область)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "20,2",
+          "value": 20.2,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r022",
+      "source_row": 22,
+      "description": "Дербент (Республика Дагестан) 17,5 Севастополь (Республика Крым) 17,4",
+      "values": {
+        "c001": "Дербент (Республика Дагестан)",
+        "c002": 17.5,
+        "c003": "Севастополь (Республика Крым)",
+        "c004": 17.4
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Дербент (Республика Дагестан)",
+          "value": "Дербент (Республика Дагестан)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "17,5",
+          "value": 17.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Севастополь (Республика Крым)",
+          "value": "Севастополь (Республика Крым)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "17,4",
+          "value": 17.4,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r023",
+      "source_row": 23,
+      "description": "Дивное (Ставропольский край) 25,8 Симферополь (Республика Крым) 23,0",
+      "values": {
+        "c001": "Дивное (Ставропольский край)",
+        "c002": 25.8,
+        "c003": "Симферополь (Республика Крым)",
+        "c004": 23.0
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Дивное (Ставропольский край)",
+          "value": "Дивное (Ставропольский край)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "25,8",
+          "value": 25.8,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Симферополь (Республика Крым)",
+          "value": "Симферополь (Республика Крым)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "23,0",
+          "value": 23.0,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r024",
+      "source_row": 24,
+      "description": "Домбаровский (Оренбургская область) 23,5 Славгород (Алтайский край) 22,9",
+      "values": {
+        "c001": "Домбаровский (Оренбургская область)",
+        "c002": 23.5,
+        "c003": "Славгород (Алтайский край)",
+        "c004": 22.9
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Домбаровский (Оренбургская область)",
+          "value": "Домбаровский (Оренбургская область)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "23,5",
+          "value": 23.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Славгород (Алтайский край)",
+          "value": "Славгород (Алтайский край)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "22,9",
+          "value": 22.9,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r025",
+      "source_row": 25,
+      "description": "Донецк (Донецкая Народная Республика) 18,6 Сорочинск (Оренбургская область) 21,5",
+      "values": {
+        "c001": "Донецк (Донецкая Народная Республика)",
+        "c002": 18.6,
+        "c003": "Сорочинск (Оренбургская область)",
+        "c004": 21.5
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Донецк (Донецкая Народная Республика)",
+          "value": "Донецк (Донецкая Народная Республика)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "18,6",
+          "value": 18.6,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Сорочинск (Оренбургская область)",
+          "value": "Сорочинск (Оренбургская область)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "21,5",
+          "value": 21.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r026",
+      "source_row": 26,
+      "description": "Досанг (Астраханская область) 22,7 Сочи (Краснодарский край) 17,8",
+      "values": {
+        "c001": "Досанг (Астраханская область)",
+        "c002": 22.7,
+        "c003": "Сочи (Краснодарский край)",
+        "c004": 17.8
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Досанг (Астраханская область)",
+          "value": "Досанг (Астраханская область)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "22,7",
+          "value": 22.7,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Сочи (Краснодарский край)",
+          "value": "Сочи (Краснодарский край)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "17,8",
+          "value": 17.8,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r027",
+      "source_row": 27,
+      "description": "Екатерино-Никольское (Хабаровский край) 29,6 Ставрополь (Ставропольский край) 19,1",
+      "values": {
+        "c001": "Екатерино-Никольское (Хабаровский край)",
+        "c002": 29.6,
+        "c003": "Ставрополь (Ставропольский край)",
+        "c004": 19.1
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Екатерино-Никольское (Хабаровский край)",
+          "value": "Екатерино-Никольское (Хабаровский край)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "29,6",
+          "value": 29.6,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Ставрополь (Ставропольский край)",
+          "value": "Ставрополь (Ставропольский край)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "19,1",
+          "value": 19.1,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r028",
+      "source_row": 28,
+      "description": "Ершов (Саратовская область) 20,8 Таганрог (Ростовская область) 17,7",
+      "values": {
+        "c001": "Ершов (Саратовская область)",
+        "c002": 20.8,
+        "c003": "Таганрог (Ростовская область)",
+        "c004": 17.7
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Ершов (Саратовская область)",
+          "value": "Ершов (Саратовская область)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "20,8",
+          "value": 20.8,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Таганрог (Ростовская область)",
+          "value": "Таганрог (Ростовская область)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "17,7",
+          "value": 17.7,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r029",
+      "source_row": 29,
+      "description": "Запорожье (Запорожская область) 21,0 Терекли-Мектеб (Республика Дагестан) 24,4",
+      "values": {
+        "c001": "Запорожье (Запорожская область)",
+        "c002": 21.0,
+        "c003": "Терекли-Мектеб (Республика Дагестан)",
+        "c004": 24.4
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Запорожье (Запорожская область)",
+          "value": "Запорожье (Запорожская область)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "21,0",
+          "value": 21.0,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Терекли-Мектеб (Республика Дагестан)",
+          "value": "Терекли-Мектеб (Республика Дагестан)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "24,4",
+          "value": 24.4,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r030",
+      "source_row": 30,
+      "description": "Зимовники (Ростовская область) 25,7 Тихорецк (Краснодарский край) 20,3",
+      "values": {
+        "c001": "Зимовники (Ростовская область)",
+        "c002": 25.7,
+        "c003": "Тихорецк (Краснодарский край)",
+        "c004": 20.3
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Зимовники (Ростовская область)",
+          "value": "Зимовники (Ростовская область)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "25,7",
+          "value": 25.7,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Тихорецк (Краснодарский край)",
+          "value": "Тихорецк (Краснодарский край)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "20,3",
+          "value": 20.3,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r031",
+      "source_row": 31,
+      "description": "Казанская (Ростовская область) 23,6 Троицкое (Хабаровский край) 22,3",
+      "values": {
+        "c001": "Казанская (Ростовская область)",
+        "c002": 23.6,
+        "c003": "Троицкое (Хабаровский край)",
+        "c004": 22.3
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Казанская (Ростовская область)",
+          "value": "Казанская (Ростовская область)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "23,6",
+          "value": 23.6,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Троицкое (Хабаровский край)",
+          "value": "Троицкое (Хабаровский край)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "22,3",
+          "value": 22.3,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r032",
+      "source_row": 32,
+      "description": "Камышин (Волгоградская область) 31,9 Феодосия (Республика Крым) 16,3",
+      "values": {
+        "c001": "Камышин (Волгоградская область)",
+        "c002": 31.9,
+        "c003": "Феодосия (Республика Крым)",
+        "c004": 16.3
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Камышин (Волгоградская область)",
+          "value": "Камышин (Волгоградская область)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "31,9",
+          "value": 31.9,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Феодосия (Республика Крым)",
+          "value": "Феодосия (Республика Крым)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "16,3",
+          "value": 16.3,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r033",
+      "source_row": 33,
+      "description": "Керчь (Республика Крым) 21,9 Фролово (Волгоградская область) 23,3",
+      "values": {
+        "c001": "Керчь (Республика Крым)",
+        "c002": 21.9,
+        "c003": "Фролово (Волгоградская область)",
+        "c004": 23.3
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Керчь (Республика Крым)",
+          "value": "Керчь (Республика Крым)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "21,9",
+          "value": 21.9,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Фролово (Волгоградская область)",
+          "value": "Фролово (Волгоградская область)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "23,3",
+          "value": 23.3,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r034",
+      "source_row": 34,
+      "description": "Кизляр (Республика Дагестан) 20,7 Хабаровск (Хабаровский край) 20,0",
+      "values": {
+        "c001": "Кизляр (Республика Дагестан)",
+        "c002": 20.7,
+        "c003": "Хабаровск (Хабаровский край)",
+        "c004": 20.0
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Кизляр (Республика Дагестан)",
+          "value": "Кизляр (Республика Дагестан)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "20,7",
+          "value": 20.7,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Хабаровск (Хабаровский край)",
+          "value": "Хабаровск (Хабаровский край)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "20,0",
+          "value": 20.0,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r035",
+      "source_row": 35,
+      "description": "Кирилловка (Запорожская область) 20,7 Херсон (Херсонская область) 20,1",
+      "values": {
+        "c001": "Кирилловка (Запорожская область)",
+        "c002": 20.7,
+        "c003": "Херсон (Херсонская область)",
+        "c004": 20.1
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Кирилловка (Запорожская область)",
+          "value": "Кирилловка (Запорожская область)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "20,7",
+          "value": 20.7,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Херсон (Херсонская область)",
+          "value": "Херсон (Херсонская область)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "20,1",
+          "value": 20.1,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r036",
+      "source_row": 36,
+      "description": "Кировский (Приморский край) 25,2 Черкесск (Карачаево-Черкесская республика) 22,2",
+      "values": {
+        "c001": "Кировский (Приморский край)",
+        "c002": 25.2,
+        "c003": "Черкесск (Карачаево-Черкесская республика)",
+        "c004": 22.2
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Кировский (Приморский край)",
+          "value": "Кировский (Приморский край)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "25,2",
+          "value": 25.2,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Черкесск (Карачаево-Черкесская республика)",
+          "value": "Черкесск (Карачаево-Черкесская республика)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "22,2",
+          "value": 22.2,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r037",
+      "source_row": 37,
+      "description": "Клепинино (Республика Крым) 22,2 Элиста (Республика Калмыкия) 23,2",
+      "values": {
+        "c001": "Клепинино (Республика Крым)",
+        "c002": 22.2,
+        "c003": "Элиста (Республика Калмыкия)",
+        "c004": 23.2
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Клепинино (Республика Крым)",
+          "value": "Клепинино (Республика Крым)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "22,2",
+          "value": 22.2,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Элиста (Республика Калмыкия)",
+          "value": "Элиста (Республика Калмыкия)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "23,2",
+          "value": 23.2,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r038",
+      "source_row": 38,
+      "description": "Комсомольский (Республика Калмыкия) 23,1 Эльтон (Волгоградская область) 21,2",
+      "values": {
+        "c001": "Комсомольский (Республика Калмыкия)",
+        "c002": 23.1,
+        "c003": "Эльтон (Волгоградская область)",
+        "c004": 21.2
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Комсомольский (Республика Калмыкия)",
+          "value": "Комсомольский (Республика Калмыкия)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "23,1",
+          "value": 23.1,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Эльтон (Волгоградская область)",
+          "value": "Эльтон (Волгоградская область)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "21,2",
+          "value": 21.2,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r039",
+      "source_row": 39,
+      "description": "Котельниково (Волгоградская область) 25,2 Юста (Республика Калмыкия) 23,7",
+      "values": {
+        "c001": "Котельниково (Волгоградская область)",
+        "c002": 25.2,
+        "c003": "Юста (Республика Калмыкия)",
+        "c004": 23.7
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Котельниково (Волгоградская область)",
+          "value": "Котельниково (Волгоградская область)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "25,2",
+          "value": 25.2,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Юста (Республика Калмыкия)",
+          "value": "Юста (Республика Калмыкия)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "23,7",
+          "value": 23.7,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r040",
+      "source_row": 40,
+      "description": "Краснодар (Краснодарский край) 22,5 Ялта (Республика Крым) 23,1",
+      "values": {
+        "c001": "Краснодар (Краснодарский край)",
+        "c002": 22.5,
+        "c003": "Ялта (Республика Крым)",
+        "c004": 23.1
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Краснодар (Краснодарский край)",
+          "value": "Краснодар (Краснодарский край)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "22,5",
+          "value": 22.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Ялта (Республика Крым)",
+          "value": "Ялта (Республика Крым)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "23,1",
+          "value": 23.1,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r041",
+      "source_row": 41,
+      "description": "Кущевская (Краснодарский край) 23,4",
+      "values": {
+        "c001": "Кущевская (Краснодарский край)",
+        "c002": 23.4,
+        "c003": null,
+        "c004": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Кущевская (Краснодарский край)",
+          "value": "Кущевская (Краснодарский край)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "23,4",
+          "value": 23.4,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r042",
+      "source_row": 42,
+      "description": "Примечание - Максимальная амплитуда температуры воздуха - разность между максимальным и минимальным значениями температуры воздуха в течение суток за многолетний период. Приведены данные для пунктов со средней суточной температурой воздуха в июле >= 21 °C.",
+      "values": {
+        "c001": "Примечание - Максимальная амплитуда температуры воздуха - разность между максимальным и минимальным значениями температуры воздуха в течение суток за многолетний период. Приведены данные для пунктов со средней суточной температурой воздуха в июле >= 21 °C."
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Примечание - Максимальная амплитуда температуры воздуха - разность между максимальным и минимальным значениями температуры воздуха в течение суток за многолетний период. Приведены данные для пунктов со средней суточной температурой воздуха в июле >= 21 °C.",
+          "value": "Примечание - Максимальная амплитуда температуры воздуха - разность между максимальным и минимальным значениями температуры воздуха в течение суток за многолетний период. Приведены данные для пунктов со средней суточной температурой воздуха в июле >= 21 °C.",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 4
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review_status": "machine_checked",
+  "review": {
+    "method": "Структурная выгрузка HTML и автоматическая проверка схемы",
+    "checked_at": "2026-11-27",
+    "source_cell_count": 165,
+    "extracted_cell_count": 165
+  },
+  "schema": "tables/t8-1.schema.json"
+}

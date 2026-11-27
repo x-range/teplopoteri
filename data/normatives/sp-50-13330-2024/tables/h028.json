@@ -1,0 +1,245 @@
+{
+  "schema_version": "1.0",
+  "table_id": "SP50-2024:H028",
+  "document_id": "SP50-2024",
+  "number": null,
+  "title": "k эф 8 Комплексные показатели расхода тепловой энергии",
+  "description": "Таблица без номера «k эф 8 Комплексные показатели расхода тепловой энергии». Документ: СП 50.13330.2024. Строк: 4. Источник: HTML-таблица 28. Значения доступны для машиночитаемых запросов после проверки схемы.",
+  "table_kind": "normative",
+  "applicability": "Применять с учётом описания, примечаний и пункта документа.",
+  "source": {
+    "document_url": "https://meganorm.ru/mega_doc/norm/pasport_forma/0/sp_50_13330_2024_svod_pravil_teplovaya_zashchita_zdaniy.html",
+    "html_table_index": 28,
+    "md": "references/normatives/sp-50-13330-2024.md",
+    "pdf": "references/normatives/pdf/sp-50-13330-2024.pdf",
+    "anchor": "Par1471",
+    "clause_title": "Приложение В"
+  },
+  "columns": [
+    {
+      "id": "c001",
+      "title": "Показатель",
+      "type": "string"
+    },
+    {
+      "id": "c002",
+      "title": "Обозначение показателя и единицы измерения",
+      "type": "string"
+    },
+    {
+      "id": "c003",
+      "title": "Значение показателя",
+      "type": "string"
+    }
+  ],
+  "header_rows": [
+    1
+  ],
+  "rows": [
+    {
+      "row_id": "r001",
+      "source_row": 1,
+      "description": "Показатель Обозначение показателя и единицы измерения Значение показателя",
+      "values": {
+        "c001": "Показатель",
+        "c002": "Обозначение показателя и единицы измерения",
+        "c003": "Значение показателя"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Показатель",
+          "value": "Показатель",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Обозначение показателя и единицы измерения",
+          "value": "Обозначение показателя и единицы измерения",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Значение показателя",
+          "value": "Значение показателя",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r002",
+      "source_row": 2,
+      "description": "25 Расчетная удельная характеристика расхода тепловой энергии на отопление и вентиляцию здания за отопительный период , Вт/(м 3 ·°C)",
+      "values": {
+        "c001": "25 Расчетная удельная характеристика расхода тепловой энергии на отопление и вентиляцию здания за отопительный период",
+        "c002": ", Вт/(м 3 ·°C)",
+        "c003": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "25 Расчетная удельная характеристика расхода тепловой энергии на отопление и вентиляцию здания за отопительный период",
+          "value": "25 Расчетная удельная характеристика расхода тепловой энергии на отопление и вентиляцию здания за отопительный период",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": ", Вт/(м 3 ·°C)",
+          "value": ", Вт/(м 3 ·°C)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r003",
+      "source_row": 3,
+      "description": "26 Нормируемая удельная характеристика расхода тепловой энергии на отопление и вентиляцию здания за отопительный период , Вт/(м 3 ·°C)",
+      "values": {
+        "c001": "26 Нормируемая удельная характеристика расхода тепловой энергии на отопление и вентиляцию здания за отопительный период",
+        "c002": ", Вт/(м 3 ·°C)",
+        "c003": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "26 Нормируемая удельная характеристика расхода тепловой энергии на отопление и вентиляцию здания за отопительный период",
+          "value": "26 Нормируемая удельная характеристика расхода тепловой энергии на отопление и вентиляцию здания за отопительный период",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": ", Вт/(м 3 ·°C)",
+          "value": ", Вт/(м 3 ·°C)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r004",
+      "source_row": 4,
+      "description": "27 Класс энергетической эффективности",
+      "values": {
+        "c001": "27 Класс энергетической эффективности",
+        "c002": null,
+        "c003": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "27 Класс энергетической эффективности",
+          "value": "27 Класс энергетической эффективности",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r005",
+      "source_row": 5,
+      "description": "28 Соответствует ли проект здания нормативному требованию по теплозащите",
+      "values": {
+        "c001": "28 Соответствует ли проект здания нормативному требованию по теплозащите",
+        "c002": null,
+        "c003": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "28 Соответствует ли проект здания нормативному требованию по теплозащите",
+          "value": "28 Соответствует ли проект здания нормативному требованию по теплозащите",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review_status": "machine_checked",
+  "review": {
+    "method": "Структурная выгрузка HTML и автоматическая проверка схемы",
+    "checked_at": "2026-11-27",
+    "source_cell_count": 15,
+    "extracted_cell_count": 15
+  },
+  "continuation_possible": true,
+  "schema": "tables/h028.schema.json"
+}

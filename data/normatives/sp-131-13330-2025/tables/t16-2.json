@@ -1,0 +1,1886 @@
+{
+  "schema_version": "1.0",
+  "table_id": "SP131-2025:T16.2",
+  "document_id": "SP131-2025",
+  "number": "16.2",
+  "title": "наружного воздуха, г/кг, в теплый период года для проектирования систем холодоснабжения",
+  "description": "Таблица 16.2 «наружного воздуха, г/кг, в теплый период года для проектирования систем холодоснабжения». Документ: СП 131.13330.2025. Строк: 37. Источник: HTML-таблица 22. Значения доступны для машиночитаемых запросов после проверки схемы.",
+  "table_kind": "normative",
+  "applicability": "Применять с учётом описания, примечаний и пункта документа.",
+  "source": {
+    "document_url": "https://meganorm.ru/mega_doc/norm_update_01112025/pravila/0/sp_131_13330_2025_svod_pravil_stroitelnaya_klimatologiya.html",
+    "html_table_index": 22,
+    "md": "references/normatives/sp-131-13330-2025.md",
+    "pdf": "references/normatives/pdf/sp-131-13330-2025.pdf",
+    "anchor": "Par67876",
+    "clause_title": "Удельная энтальпия, кДж/кг, и влагосодержание"
+  },
+  "columns": [
+    {
+      "id": "c001",
+      "title": "N п/п",
+      "type": "string"
+    },
+    {
+      "id": "c002",
+      "title": "Наименование города",
+      "type": "string"
+    },
+    {
+      "id": "c003",
+      "title": "Удельная энтальпия наружного воздуха обеспеченностью 0,98, кДж/кг",
+      "type": "string"
+    },
+    {
+      "id": "c004",
+      "title": "Удельное влагосодержание наружного воздуха <*> , г/кг",
+      "type": "string"
+    }
+  ],
+  "header_rows": [
+    1
+  ],
+  "rows": [
+    {
+      "row_id": "r001",
+      "source_row": 1,
+      "description": "N п/п Наименование города Удельная энтальпия наружного воздуха обеспеченностью 0,98, кДж/кг Удельное влагосодержание наружного воздуха <*> , г/кг",
+      "values": {
+        "c001": "N п/п",
+        "c002": "Наименование города",
+        "c003": "Удельная энтальпия наружного воздуха обеспеченностью 0,98, кДж/кг",
+        "c004": "Удельное влагосодержание наружного воздуха <*> , г/кг"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "N п/п",
+          "value": "N п/п",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Наименование города",
+          "value": "Наименование города",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Удельная энтальпия наружного воздуха обеспеченностью 0,98, кДж/кг",
+          "value": "Удельная энтальпия наружного воздуха обеспеченностью 0,98, кДж/кг",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "Удельное влагосодержание наружного воздуха <*> , г/кг",
+          "value": "Удельное влагосодержание наружного воздуха <*> , г/кг",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r002",
+      "source_row": 2,
+      "description": "1 Астрахань 63,6 11,7",
+      "values": {
+        "c001": 1,
+        "c002": "Астрахань",
+        "c003": 63.6,
+        "c004": 11.7
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "1",
+          "value": 1,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Астрахань",
+          "value": "Астрахань",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "63,6",
+          "value": 63.6,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "11,7",
+          "value": 11.7,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r003",
+      "source_row": 3,
+      "description": "2 Благовещенск 64,1 13,9",
+      "values": {
+        "c001": 2,
+        "c002": "Благовещенск",
+        "c003": 64.1,
+        "c004": 13.9
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "2",
+          "value": 2,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Благовещенск",
+          "value": "Благовещенск",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "64,1",
+          "value": 64.1,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "13,9",
+          "value": 13.9,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r004",
+      "source_row": 4,
+      "description": "3 Владивосток 62,1 15,2",
+      "values": {
+        "c001": 3,
+        "c002": "Владивосток",
+        "c003": 62.1,
+        "c004": 15.2
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "3",
+          "value": 3,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Владивосток",
+          "value": "Владивосток",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "62,1",
+          "value": 62.1,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "15,2",
+          "value": 15.2,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r005",
+      "source_row": 5,
+      "description": "4 Владикавказ 61,8 13,1",
+      "values": {
+        "c001": 4,
+        "c002": "Владикавказ",
+        "c003": 61.8,
+        "c004": 13.1
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "4",
+          "value": 4,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Владикавказ",
+          "value": "Владикавказ",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "61,8",
+          "value": 61.8,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "13,1",
+          "value": 13.1,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r006",
+      "source_row": 6,
+      "description": "5 Волгоград 56,2 9,4",
+      "values": {
+        "c001": 5,
+        "c002": "Волгоград",
+        "c003": 56.2,
+        "c004": 9.4
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "5",
+          "value": 5,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Волгоград",
+          "value": "Волгоград",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "56,2",
+          "value": 56.2,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "9,4",
+          "value": 9.4,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r007",
+      "source_row": 7,
+      "description": "6 Воронеж 58,0 11,4",
+      "values": {
+        "c001": 6,
+        "c002": "Воронеж",
+        "c003": 58.0,
+        "c004": 11.4
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "6",
+          "value": 6,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Воронеж",
+          "value": "Воронеж",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "58,0",
+          "value": 58.0,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "11,4",
+          "value": 11.4,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r008",
+      "source_row": 8,
+      "description": "7 Грозный 65,1 13,1",
+      "values": {
+        "c001": 7,
+        "c002": "Грозный",
+        "c003": 65.1,
+        "c004": 13.1
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "7",
+          "value": 7,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Грозный",
+          "value": "Грозный",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "65,1",
+          "value": 65.1,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "13,1",
+          "value": 13.1,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r009",
+      "source_row": 9,
+      "description": "8 Екатеринбург 53,5 10,1",
+      "values": {
+        "c001": 8,
+        "c002": "Екатеринбург",
+        "c003": 53.5,
+        "c004": 10.1
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "8",
+          "value": 8,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Екатеринбург",
+          "value": "Екатеринбург",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "53,5",
+          "value": 53.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "10,1",
+          "value": 10.1,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r010",
+      "source_row": 10,
+      "description": "9 Иркутск 53,9 10,9",
+      "values": {
+        "c001": 9,
+        "c002": "Иркутск",
+        "c003": 53.9,
+        "c004": 10.9
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "9",
+          "value": 9,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Иркутск",
+          "value": "Иркутск",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "53,9",
+          "value": 53.9,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "10,9",
+          "value": 10.9,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r011",
+      "source_row": 11,
+      "description": "10 Казань 57,0 11,5",
+      "values": {
+        "c001": 10,
+        "c002": "Казань",
+        "c003": 57.0,
+        "c004": 11.5
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "10",
+          "value": 10,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Казань",
+          "value": "Казань",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "57,0",
+          "value": 57.0,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "11,5",
+          "value": 11.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r012",
+      "source_row": 12,
+      "description": "11 Калининград 55,0 11,7",
+      "values": {
+        "c001": 11,
+        "c002": "Калининград",
+        "c003": 55.0,
+        "c004": 11.7
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "11",
+          "value": 11,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Калининград",
+          "value": "Калининград",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "55,0",
+          "value": 55.0,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "11,7",
+          "value": 11.7,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r013",
+      "source_row": 13,
+      "description": "12 Краснодар 64,6 12,6",
+      "values": {
+        "c001": 12,
+        "c002": "Краснодар",
+        "c003": 64.6,
+        "c004": 12.6
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "12",
+          "value": 12,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Краснодар",
+          "value": "Краснодар",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "64,6",
+          "value": 64.6,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "12,6",
+          "value": 12.6,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r014",
+      "source_row": 14,
+      "description": "13 Красноярск 54,7 11,3",
+      "values": {
+        "c001": 13,
+        "c002": "Красноярск",
+        "c003": 54.7,
+        "c004": 11.3
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "13",
+          "value": 13,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Красноярск",
+          "value": "Красноярск",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "54,7",
+          "value": 54.7,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "11,3",
+          "value": 11.3,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r015",
+      "source_row": 15,
+      "description": "14 Минеральные Воды 62,1 11,9",
+      "values": {
+        "c001": 14,
+        "c002": "Минеральные Воды",
+        "c003": 62.1,
+        "c004": 11.9
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "14",
+          "value": 14,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Минеральные Воды",
+          "value": "Минеральные Воды",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "62,1",
+          "value": 62.1,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "11,9",
+          "value": 11.9,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r016",
+      "source_row": 16,
+      "description": "15 Москва 57,8 12,2",
+      "values": {
+        "c001": 15,
+        "c002": "Москва",
+        "c003": 57.8,
+        "c004": 12.2
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "15",
+          "value": 15,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Москва",
+          "value": "Москва",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "57,8",
+          "value": 57.8,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "12,2",
+          "value": 12.2,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r017",
+      "source_row": 17,
+      "description": "16 Нижний Новгород 57,0 11,9",
+      "values": {
+        "c001": 16,
+        "c002": "Нижний Новгород",
+        "c003": 57.0,
+        "c004": 11.9
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "16",
+          "value": 16,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Нижний Новгород",
+          "value": "Нижний Новгород",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "57,0",
+          "value": 57.0,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "11,9",
+          "value": 11.9,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r018",
+      "source_row": 18,
+      "description": "17 Новосибирск 54,6 10,9",
+      "values": {
+        "c001": 17,
+        "c002": "Новосибирск",
+        "c003": 54.6,
+        "c004": 10.9
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "17",
+          "value": 17,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Новосибирск",
+          "value": "Новосибирск",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "54,6",
+          "value": 54.6,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "10,9",
+          "value": 10.9,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r019",
+      "source_row": 19,
+      "description": "18 Омск 54,3 10,7",
+      "values": {
+        "c001": 18,
+        "c002": "Омск",
+        "c003": 54.3,
+        "c004": 10.7
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "18",
+          "value": 18,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Омск",
+          "value": "Омск",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "54,3",
+          "value": 54.3,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "10,7",
+          "value": 10.7,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r020",
+      "source_row": 20,
+      "description": "19 Оренбург 56,1 9,6",
+      "values": {
+        "c001": 19,
+        "c002": "Оренбург",
+        "c003": 56.1,
+        "c004": 9.6
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "19",
+          "value": 19,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Оренбург",
+          "value": "Оренбург",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "56,1",
+          "value": 56.1,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "9,6",
+          "value": 9.6,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r021",
+      "source_row": 21,
+      "description": "20 Пермь 54,8 11,2",
+      "values": {
+        "c001": 20,
+        "c002": "Пермь",
+        "c003": 54.8,
+        "c004": 11.2
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "20",
+          "value": 20,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Пермь",
+          "value": "Пермь",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "54,8",
+          "value": 54.8,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "11,2",
+          "value": 11.2,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r022",
+      "source_row": 22,
+      "description": "21 Петропавловск-Камчатский 41,2 9,0",
+      "values": {
+        "c001": 21,
+        "c002": "Петропавловск-Камчатский",
+        "c003": 41.2,
+        "c004": 9.0
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "21",
+          "value": 21,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Петропавловск-Камчатский",
+          "value": "Петропавловск-Камчатский",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "41,2",
+          "value": 41.2,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "9,0",
+          "value": 9.0,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r023",
+      "source_row": 23,
+      "description": "22 Ростов-на-Дону 60,6 11,5",
+      "values": {
+        "c001": 22,
+        "c002": "Ростов-на-Дону",
+        "c003": 60.6,
+        "c004": 11.5
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "22",
+          "value": 22,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Ростов-на-Дону",
+          "value": "Ростов-на-Дону",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "60,6",
+          "value": 60.6,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "11,5",
+          "value": 11.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r024",
+      "source_row": 24,
+      "description": "23 Санкт-Петербург 56,5 12,8",
+      "values": {
+        "c001": 23,
+        "c002": "Санкт-Петербург",
+        "c003": 56.5,
+        "c004": 12.8
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "23",
+          "value": 23,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Санкт-Петербург",
+          "value": "Санкт-Петербург",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "56,5",
+          "value": 56.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "12,8",
+          "value": 12.8,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r025",
+      "source_row": 25,
+      "description": "24 Саратов 56,6 10,4",
+      "values": {
+        "c001": 24,
+        "c002": "Саратов",
+        "c003": 56.6,
+        "c004": 10.4
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "24",
+          "value": 24,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Саратов",
+          "value": "Саратов",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "56,6",
+          "value": 56.6,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "10,4",
+          "value": 10.4,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r026",
+      "source_row": 26,
+      "description": "25 Севастополь 67,3 15,5",
+      "values": {
+        "c001": 25,
+        "c002": "Севастополь",
+        "c003": 67.3,
+        "c004": 15.5
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "25",
+          "value": 25,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Севастополь",
+          "value": "Севастополь",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "67,3",
+          "value": 67.3,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "15,5",
+          "value": 15.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r027",
+      "source_row": 27,
+      "description": "26 Симферополь 56,3 11,0",
+      "values": {
+        "c001": 26,
+        "c002": "Симферополь",
+        "c003": 56.3,
+        "c004": 11.0
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "26",
+          "value": 26,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Симферополь",
+          "value": "Симферополь",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "56,3",
+          "value": 56.3,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "11,0",
+          "value": 11.0,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r028",
+      "source_row": 28,
+      "description": "27 Сочи 73,8 17,6",
+      "values": {
+        "c001": 27,
+        "c002": "Сочи",
+        "c003": 73.8,
+        "c004": 17.6
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "27",
+          "value": 27,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Сочи",
+          "value": "Сочи",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "73,8",
+          "value": 73.8,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "17,6",
+          "value": 17.6,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r029",
+      "source_row": 29,
+      "description": "28 Ставрополь 58,8 11,1",
+      "values": {
+        "c001": 28,
+        "c002": "Ставрополь",
+        "c003": 58.8,
+        "c004": 11.1
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "28",
+          "value": 28,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Ставрополь",
+          "value": "Ставрополь",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "58,8",
+          "value": 58.8,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "11,1",
+          "value": 11.1,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r030",
+      "source_row": 30,
+      "description": "29 Тюмень 55,1 11,2",
+      "values": {
+        "c001": 29,
+        "c002": "Тюмень",
+        "c003": 55.1,
+        "c004": 11.2
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "29",
+          "value": 29,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Тюмень",
+          "value": "Тюмень",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "55,1",
+          "value": 55.1,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "11,2",
+          "value": 11.2,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r031",
+      "source_row": 31,
+      "description": "30 Уфа 56,9 11,2",
+      "values": {
+        "c001": 30,
+        "c002": "Уфа",
+        "c003": 56.9,
+        "c004": 11.2
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "30",
+          "value": 30,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Уфа",
+          "value": "Уфа",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "56,9",
+          "value": 56.9,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "11,2",
+          "value": 11.2,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r032",
+      "source_row": 32,
+      "description": "31 Феодосия 65,9 14,0",
+      "values": {
+        "c001": 31,
+        "c002": "Феодосия",
+        "c003": 65.9,
+        "c004": 14.0
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "31",
+          "value": 31,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Феодосия",
+          "value": "Феодосия",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "65,9",
+          "value": 65.9,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "14,0",
+          "value": 14.0,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r033",
+      "source_row": 33,
+      "description": "32 Хабаровск 64,0 14,5",
+      "values": {
+        "c001": 32,
+        "c002": "Хабаровск",
+        "c003": 64.0,
+        "c004": 14.5
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "32",
+          "value": 32,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Хабаровск",
+          "value": "Хабаровск",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "64,0",
+          "value": 64.0,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "14,5",
+          "value": 14.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r034",
+      "source_row": 34,
+      "description": "33 Челябинск 52,5 10,1",
+      "values": {
+        "c001": 33,
+        "c002": "Челябинск",
+        "c003": 52.5,
+        "c004": 10.1
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "33",
+          "value": 33,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Челябинск",
+          "value": "Челябинск",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "52,5",
+          "value": 52.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "10,1",
+          "value": 10.1,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r035",
+      "source_row": 35,
+      "description": "34 Элиста 61,9 11,3",
+      "values": {
+        "c001": 34,
+        "c002": "Элиста",
+        "c003": 61.9,
+        "c004": 11.3
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "34",
+          "value": 34,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Элиста",
+          "value": "Элиста",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "61,9",
+          "value": 61.9,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "11,3",
+          "value": 11.3,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r036",
+      "source_row": 36,
+      "description": "35 Южно-Сахалинск 56,0 13,0",
+      "values": {
+        "c001": 35,
+        "c002": "Южно-Сахалинск",
+        "c003": 56.0,
+        "c004": 13.0
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "35",
+          "value": 35,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Южно-Сахалинск",
+          "value": "Южно-Сахалинск",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "56,0",
+          "value": 56.0,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "13,0",
+          "value": 13.0,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r037",
+      "source_row": 37,
+      "description": "36 Ялта 65,2 14,2",
+      "values": {
+        "c001": 36,
+        "c002": "Ялта",
+        "c003": 65.2,
+        "c004": 14.2
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "36",
+          "value": 36,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Ялта",
+          "value": "Ялта",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "65,2",
+          "value": 65.2,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "14,2",
+          "value": 14.2,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r038",
+      "source_row": 38,
+      "description": "<*> Удельное влагосодержание рассчитано по температуре наружного воздуха и удельной энтальпии обеспеченностью 0,98 (см. приложение Б ).",
+      "values": {
+        "c001": "<*> Удельное влагосодержание рассчитано по температуре наружного воздуха и удельной энтальпии обеспеченностью 0,98 (см. приложение Б )."
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "<*> Удельное влагосодержание рассчитано по температуре наружного воздуха и удельной энтальпии обеспеченностью 0,98 (см. приложение Б ).",
+          "value": "<*> Удельное влагосодержание рассчитано по температуре наружного воздуха и удельной энтальпии обеспеченностью 0,98 (см. приложение Б ).",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 4
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review_status": "machine_checked",
+  "review": {
+    "method": "Структурная выгрузка HTML и автоматическая проверка схемы",
+    "checked_at": "2026-11-27",
+    "source_cell_count": 149,
+    "extracted_cell_count": 149
+  },
+  "schema": "tables/t16-2.schema.json"
+}

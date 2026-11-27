@@ -1,0 +1,483 @@
+{
+  "schema_version": "1.0",
+  "table_id": "SP230-2015:TГ.29",
+  "document_id": "SP230-2015",
+  "number": "Г.29",
+  "title": "легкого и ячеистого бетонов или крупноформатных камней с облицовкой кирпичом. Рама 60 мм",
+  "description": "Таблица Г.29 «легкого и ячеистого бетонов или крупноформатных камней с облицовкой кирпичом. Рама 60 мм». Документ: СП 230.1325800.2015. Строк: 10. Источник: HTML-таблица 61. Значения доступны для машиночитаемых запросов после проверки схемы.",
+  "table_kind": "normative",
+  "applicability": "Применять с учётом описания, примечаний и пункта документа.",
+  "source": {
+    "document_url": "https://meganorm.ru/mega_doc/norm/pravila/0/sp_230_1325800_2015_svod_pravil_konstruktsii.html",
+    "html_table_index": 61,
+    "md": "references/normatives/sp-230-1325800.md",
+    "pdf": "references/normatives/pdf/sp-230-1325800-2015.pdf",
+    "anchor": "Par3274",
+    "clause_title": "Удельные потери теплоты , Вт/(м·°C), для узла примыкания"
+  },
+  "columns": [
+    {
+      "id": "c001",
+      "title": "Столбец 1",
+      "type": "string"
+    },
+    {
+      "id": "c002",
+      "title": "d з = 0 мм",
+      "type": "string"
+    },
+    {
+      "id": "c003",
+      "title": "Столбец 3",
+      "type": "string"
+    },
+    {
+      "id": "c004",
+      "title": "Столбец 4",
+      "type": "string"
+    }
+  ],
+  "header_rows": [
+    1
+  ],
+  "rows": [
+    {
+      "row_id": "r001",
+      "source_row": 1,
+      "description": "d з = 0 мм",
+      "values": {
+        "c001": null,
+        "c002": "d з = 0 мм"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 10,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "d з = 0 мм",
+          "value": "d з = 0 мм",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 4
+        }
+      ]
+    },
+    {
+      "row_id": "r002",
+      "source_row": 2,
+      "description": "",
+      "values": {
+        "c001": null,
+        "c002": null,
+        "c003": null,
+        "c004": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r003",
+      "source_row": 3,
+      "description": "d кл = 200 0,017 0,040 0,071",
+      "values": {
+        "c001": "d кл = 200",
+        "c002": 0.017,
+        "c003": 0.04,
+        "c004": 0.071
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "d кл = 200",
+          "value": "d кл = 200",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,017",
+          "value": 0.017,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,040",
+          "value": 0.04,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "0,071",
+          "value": 0.071,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r004",
+      "source_row": 4,
+      "description": "d кл = 300 0,038 0,067 0,106",
+      "values": {
+        "c001": "d кл = 300",
+        "c002": 0.038,
+        "c003": 0.067,
+        "c004": 0.106
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "d кл = 300",
+          "value": "d кл = 300",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,038",
+          "value": 0.038,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,067",
+          "value": 0.067,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "0,106",
+          "value": 0.106,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r005",
+      "source_row": 5,
+      "description": "d кл = 500 0,063 0,110 0,169",
+      "values": {
+        "c001": "d кл = 500",
+        "c002": 0.063,
+        "c003": 0.11,
+        "c004": 0.169
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "d кл = 500",
+          "value": "d кл = 500",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,063",
+          "value": 0.063,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,110",
+          "value": 0.11,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "0,169",
+          "value": 0.169,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r006",
+      "source_row": 6,
+      "description": "",
+      "values": {
+        "c001": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 4
+        }
+      ]
+    },
+    {
+      "row_id": "r007",
+      "source_row": 7,
+      "description": "d з = 60 мм",
+      "values": {
+        "c001": "d з = 60 мм"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "d з = 60 мм",
+          "value": "d з = 60 мм",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 4
+        }
+      ]
+    },
+    {
+      "row_id": "r008",
+      "source_row": 8,
+      "description": "d кл = 200 0,008 0,025 0,050",
+      "values": {
+        "c001": "d кл = 200",
+        "c002": 0.008,
+        "c003": 0.025,
+        "c004": 0.05
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "d кл = 200",
+          "value": "d кл = 200",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,008",
+          "value": 0.008,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,025",
+          "value": 0.025,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "0,050",
+          "value": 0.05,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r009",
+      "source_row": 9,
+      "description": "d кл = 300 0,029 0,054 0,088",
+      "values": {
+        "c001": "d кл = 300",
+        "c002": 0.029,
+        "c003": 0.054,
+        "c004": 0.088
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "d кл = 300",
+          "value": "d кл = 300",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,029",
+          "value": 0.029,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,054",
+          "value": 0.054,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "0,088",
+          "value": 0.088,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r010",
+      "source_row": 10,
+      "description": "d кл = 500 0,056 0,100 0,152",
+      "values": {
+        "c001": "d кл = 500",
+        "c002": 0.056,
+        "c003": 0.1,
+        "c004": 0.152
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "d кл = 500",
+          "value": "d кл = 500",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,056",
+          "value": 0.056,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,100",
+          "value": 0.1,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "0,152",
+          "value": 0.152,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r011",
+      "source_row": 11,
+      "description": "Примечание - Для выбранного вида стен влияние толщины рамы на удельные потери теплоты очень велико. Толщина рамы в 60 мм и менее не позволяет достичь высоких приведенных сопротивлений теплопередаче стены, кроме того, малая толщина рамы повышает вероятность промерзания узла. Для жилых домов большинства климатических районов и подрайонов Российской Федерации установка окон с такой рамой без дополнительного утепления узла примыкания к стене недопустима.",
+      "values": {
+        "c001": "Примечание - Для выбранного вида стен влияние толщины рамы на удельные потери теплоты очень велико. Толщина рамы в 60 мм и менее не позволяет достичь высоких приведенных сопротивлений теплопередаче стены, кроме того, малая толщина рамы повышает вероятность промерзания узла. Для жилых домов большинства климатических районов и подрайонов Российской Федерации установка окон с такой рамой без дополнительного утепления узла примыкания к стене недопустима."
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Примечание - Для выбранного вида стен влияние толщины рамы на удельные потери теплоты очень велико. Толщина рамы в 60 мм и менее не позволяет достичь высоких приведенных сопротивлений теплопередаче стены, кроме того, малая толщина рамы повышает вероятность промерзания узла. Для жилых домов большинства климатических районов и подрайонов Российской Федерации установка окон с такой рамой без дополнительного утепления узла примыкания к стене недопустима.",
+          "value": "Примечание - Для выбранного вида стен влияние толщины рамы на удельные потери теплоты очень велико. Толщина рамы в 60 мм и менее не позволяет достичь высоких приведенных сопротивлений теплопередаче стены, кроме того, малая толщина рамы повышает вероятность промерзания узла. Для жилых домов большинства климатических районов и подрайонов Российской Федерации установка окон с такой рамой без дополнительного утепления узла примыкания к стене недопустима.",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 5
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review_status": "machine_checked",
+  "review": {
+    "method": "Структурная выгрузка HTML и автоматическая проверка схемы",
+    "checked_at": "2026-11-27",
+    "source_cell_count": 33,
+    "extracted_cell_count": 33
+  },
+  "schema": "tables/tг-29.schema.json"
+}

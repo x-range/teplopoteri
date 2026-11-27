@@ -1,0 +1,751 @@
+{
+  "schema_version": "1.0",
+  "table_id": "SP50-2024:TЖ.1",
+  "document_id": "SP50-2024",
+  "number": "Ж.1",
+  "title": "СОПРОТИВЛЕНИЕ ПАРОПРОНИЦАНИЮ ЛИСТОВЫХ МАТЕРИАЛОВ И ТОНКИХ СЛОЕВ ПАРОИЗОЛЯЦИИ",
+  "description": "Таблица Ж.1 «СОПРОТИВЛЕНИЕ ПАРОПРОНИЦАНИЮ ЛИСТОВЫХ МАТЕРИАЛОВ И ТОНКИХ СЛОЕВ ПАРОИЗОЛЯЦИИ». Документ: СП 50.13330.2024. Строк: 17. Источник: HTML-таблица 37. Значения доступны для машиночитаемых запросов после проверки схемы.",
+  "table_kind": "normative",
+  "applicability": "Применять с учётом описания, примечаний и пункта документа.",
+  "source": {
+    "document_url": "https://meganorm.ru/mega_doc/norm/pasport_forma/0/sp_50_13330_2024_svod_pravil_teplovaya_zashchita_zdaniy.html",
+    "html_table_index": 37,
+    "md": "references/normatives/sp-50-13330-2024.md",
+    "pdf": "references/normatives/pdf/sp-50-13330-2024.pdf",
+    "anchor": "Par2452",
+    "clause_title": "СОПРОТИВЛЕНИЕ ПАРОПРОНИЦАНИЮ ЛИСТОВЫХ МАТЕРИАЛОВ"
+  },
+  "columns": [
+    {
+      "id": "c001",
+      "title": "Материал",
+      "type": "string"
+    },
+    {
+      "id": "c002",
+      "title": "Толщина слоя, мм",
+      "type": "string"
+    },
+    {
+      "id": "c003",
+      "title": "Сопротивление паропроницанию R vp , (м 2 ·ч·Па)/мг",
+      "type": "string"
+    }
+  ],
+  "header_rows": [
+    1
+  ],
+  "rows": [
+    {
+      "row_id": "r001",
+      "source_row": 1,
+      "description": "Материал Толщина слоя, мм Сопротивление паропроницанию R vp , (м 2 ·ч·Па)/мг",
+      "values": {
+        "c001": "Материал",
+        "c002": "Толщина слоя, мм",
+        "c003": "Сопротивление паропроницанию R vp , (м 2 ·ч·Па)/мг"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Материал",
+          "value": "Материал",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Толщина слоя, мм",
+          "value": "Толщина слоя, мм",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Сопротивление паропроницанию R vp , (м 2 ·ч·Па)/мг",
+          "value": "Сопротивление паропроницанию R vp , (м 2 ·ч·Па)/мг",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r002",
+      "source_row": 2,
+      "description": "1 Картон обыкновенный 1,3 0,016",
+      "values": {
+        "c001": "1 Картон обыкновенный",
+        "c002": 1.3,
+        "c003": 0.016
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "1 Картон обыкновенный",
+          "value": "1 Картон обыкновенный",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "1,3",
+          "value": 1.3,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,016",
+          "value": 0.016,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r003",
+      "source_row": 3,
+      "description": "2 Листы хризотилцементные 6 0,3",
+      "values": {
+        "c001": "2 Листы хризотилцементные",
+        "c002": 6,
+        "c003": 0.3
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "2 Листы хризотилцементные",
+          "value": "2 Листы хризотилцементные",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "6",
+          "value": 6,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,3",
+          "value": 0.3,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r004",
+      "source_row": 4,
+      "description": "3 Листы гипсовые обшивочные (сухая штукатурка) 10 0,12",
+      "values": {
+        "c001": "3 Листы гипсовые обшивочные (сухая штукатурка)",
+        "c002": 10,
+        "c003": 0.12
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "3 Листы гипсовые обшивочные (сухая штукатурка)",
+          "value": "3 Листы гипсовые обшивочные (сухая штукатурка)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "10",
+          "value": 10,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,12",
+          "value": 0.12,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r005",
+      "source_row": 5,
+      "description": "4 Листы древесно-волокнистые жесткие 10 0,11",
+      "values": {
+        "c001": "4 Листы древесно-волокнистые жесткие",
+        "c002": 10,
+        "c003": 0.11
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "4 Листы древесно-волокнистые жесткие",
+          "value": "4 Листы древесно-волокнистые жесткие",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "10",
+          "value": 10,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,11",
+          "value": 0.11,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r006",
+      "source_row": 6,
+      "description": "5 То же, мягкие 12,5 0,05",
+      "values": {
+        "c001": "5 То же, мягкие",
+        "c002": 12.5,
+        "c003": 0.05
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "5 То же, мягкие",
+          "value": "5 То же, мягкие",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "12,5",
+          "value": 12.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,05",
+          "value": 0.05,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r007",
+      "source_row": 7,
+      "description": "6 Окраска горячим битумом за один раз 2 0,3",
+      "values": {
+        "c001": "6 Окраска горячим битумом за один раз",
+        "c002": 2,
+        "c003": 0.3
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "6 Окраска горячим битумом за один раз",
+          "value": "6 Окраска горячим битумом за один раз",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "2",
+          "value": 2,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,3",
+          "value": 0.3,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r008",
+      "source_row": 8,
+      "description": "7 То же, за два раза 4 0,48",
+      "values": {
+        "c001": "7 То же, за два раза",
+        "c002": 4,
+        "c003": 0.48
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "7 То же, за два раза",
+          "value": "7 То же, за два раза",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "4",
+          "value": 4,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,48",
+          "value": 0.48,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r009",
+      "source_row": 9,
+      "description": "8 Окраска масляная за два раза с предварительной шпатлевкой и грунтовкой - 0,64",
+      "values": {
+        "c001": "8 Окраска масляная за два раза с предварительной шпатлевкой и грунтовкой",
+        "c002": null,
+        "c003": 0.64
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "8 Окраска масляная за два раза с предварительной шпатлевкой и грунтовкой",
+          "value": "8 Окраска масляная за два раза с предварительной шпатлевкой и грунтовкой",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,64",
+          "value": 0.64,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r010",
+      "source_row": 10,
+      "description": "9 Окраска эмалевой краской - 0,48",
+      "values": {
+        "c001": "9 Окраска эмалевой краской",
+        "c002": null,
+        "c003": 0.48
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "9 Окраска эмалевой краской",
+          "value": "9 Окраска эмалевой краской",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,48",
+          "value": 0.48,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r011",
+      "source_row": 11,
+      "description": "10 Покрытие изольной мастикой за один раз 2 0,60",
+      "values": {
+        "c001": "10 Покрытие изольной мастикой за один раз",
+        "c002": 2,
+        "c003": 0.6
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "10 Покрытие изольной мастикой за один раз",
+          "value": "10 Покрытие изольной мастикой за один раз",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "2",
+          "value": 2,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,60",
+          "value": 0.6,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r012",
+      "source_row": 12,
+      "description": "11 Покрытие битумно-кукерсольной мастикой за один раз 1 0,64",
+      "values": {
+        "c001": "11 Покрытие битумно-кукерсольной мастикой за один раз",
+        "c002": 1,
+        "c003": 0.64
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "11 Покрытие битумно-кукерсольной мастикой за один раз",
+          "value": "11 Покрытие битумно-кукерсольной мастикой за один раз",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "1",
+          "value": 1,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,64",
+          "value": 0.64,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r013",
+      "source_row": 13,
+      "description": "12 То же, за два раза 2 1,1",
+      "values": {
+        "c001": "12 То же, за два раза",
+        "c002": 2,
+        "c003": 1.1
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "12 То же, за два раза",
+          "value": "12 То же, за два раза",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "2",
+          "value": 2,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "1,1",
+          "value": 1.1,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r014",
+      "source_row": 14,
+      "description": "13 Пергамин кровельный 0,4 0,33",
+      "values": {
+        "c001": "13 Пергамин кровельный",
+        "c002": 0.4,
+        "c003": 0.33
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "13 Пергамин кровельный",
+          "value": "13 Пергамин кровельный",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,4",
+          "value": 0.4,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,33",
+          "value": 0.33,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r015",
+      "source_row": 15,
+      "description": "14 Полиэтиленовая пленка 0,16 7,3",
+      "values": {
+        "c001": "14 Полиэтиленовая пленка",
+        "c002": 0.16,
+        "c003": 7.3
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "14 Полиэтиленовая пленка",
+          "value": "14 Полиэтиленовая пленка",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,16",
+          "value": 0.16,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "7,3",
+          "value": 7.3,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r016",
+      "source_row": 16,
+      "description": "15 Рубероид 1,5 1,1",
+      "values": {
+        "c001": "15 Рубероид",
+        "c002": 1.5,
+        "c003": 1.1
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "15 Рубероид",
+          "value": "15 Рубероид",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "1,5",
+          "value": 1.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "1,1",
+          "value": 1.1,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r017",
+      "source_row": 17,
+      "description": "16 Толь кровельный 1,9 0,4",
+      "values": {
+        "c001": "16 Толь кровельный",
+        "c002": 1.9,
+        "c003": 0.4
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "16 Толь кровельный",
+          "value": "16 Толь кровельный",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "1,9",
+          "value": 1.9,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,4",
+          "value": 0.4,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r018",
+      "source_row": 18,
+      "description": "17 Фанера клееная трехслойная 3 0,15",
+      "values": {
+        "c001": "17 Фанера клееная трехслойная",
+        "c002": 3,
+        "c003": 0.15
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "17 Фанера клееная трехслойная",
+          "value": "17 Фанера клееная трехслойная",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "3",
+          "value": 3,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,15",
+          "value": 0.15,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review_status": "machine_checked",
+  "review": {
+    "method": "Структурная выгрузка HTML и автоматическая проверка схемы",
+    "checked_at": "2026-11-27",
+    "source_cell_count": 54,
+    "extracted_cell_count": 54
+  },
+  "schema": "tables/tж-1.schema.json"
+}

@@ -1,0 +1,151 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.teplopoteri/SP230-2015/SP230-2015:TГ.89.schema.json",
+  "title": "Удельные потери теплоты, Вт/°C, через кронштейн с термомостом термическим сопротивлением 0,16 м 2 ·°C/Вт",
+  "description": "Таблица Г.89 «Удельные потери теплоты, Вт/°C, через кронштейн с термомостом термическим сопротивлением 0,16 м 2 ·°C/Вт». Документ: СП 230.1325800.2015. Строк: 3. Источник: HTML-таблица 123. Значения доступны для машиночитаемых запросов после проверки схемы.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "table_id",
+    "document_id",
+    "table_kind",
+    "columns",
+    "rows",
+    "review_status"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "table_id": {
+      "const": "SP230-2015:TГ.89"
+    },
+    "document_id": {
+      "const": "SP230-2015"
+    },
+    "number": {
+      "const": "Г.89"
+    },
+    "title": {
+      "const": "Удельные потери теплоты, Вт/°C, через кронштейн с термомостом термическим сопротивлением 0,16 м 2 ·°C/Вт"
+    },
+    "description": {
+      "type": "string",
+      "minLength": 20
+    },
+    "table_kind": {
+      "const": "normative"
+    },
+    "columns": {
+      "type": "array",
+      "minItems": 1
+    },
+    "header_rows": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 1
+      }
+    },
+    "rows": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "row_id",
+          "source_row",
+          "values",
+          "cells"
+        ],
+        "properties": {
+          "row_id": {
+            "enum": [
+              "r001",
+              "r002",
+              "r003",
+              "r004"
+            ]
+          },
+          "source_row": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "description": {
+            "type": "string"
+          },
+          "values": {
+            "type": "object",
+            "properties": {
+              "c001": {
+                "type": [
+                  "number",
+                  "integer",
+                  "string",
+                  "boolean",
+                  "null"
+                ]
+              },
+              "c002": {
+                "type": [
+                  "number",
+                  "integer",
+                  "string",
+                  "boolean",
+                  "null"
+                ]
+              },
+              "c003": {
+                "type": [
+                  "number",
+                  "integer",
+                  "string",
+                  "boolean",
+                  "null"
+                ]
+              },
+              "c004": {
+                "type": [
+                  "number",
+                  "integer",
+                  "string",
+                  "boolean",
+                  "null"
+                ]
+              }
+            },
+            "additionalProperties": false
+          },
+          "cells": {
+            "type": "array"
+          }
+        }
+      }
+    },
+    "review_status": {
+      "enum": [
+        "machine_checked",
+        "reviewed"
+      ]
+    },
+    "source": {
+      "type": "object"
+    },
+    "notes": {
+      "type": "array"
+    },
+    "applicability": {
+      "type": "string"
+    },
+    "continuation_possible": {
+      "type": "boolean"
+    },
+    "review": {
+      "type": "object"
+    },
+    "schema": {
+      "type": "string"
+    }
+  }
+}

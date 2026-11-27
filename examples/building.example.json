@@ -1,0 +1,158 @@
+{
+  "schema_version": "1.0",
+  "project": {
+    "name": "Демонстрационный смешанный этаж",
+    "address": "Учебный объект, не для проектного применения",
+    "building_category": "Многоквартирный дом со встроенными помещениями",
+    "outdoor_temp_c": -26.0,
+    "outdoor_temp_source": {
+      "type": "assumption",
+      "reference": "Условное значение для тестирования; в проекте заменить данными СП 131.13330.2025"
+    }
+  },
+  "materials": [
+    {
+      "id": "demo_concrete",
+      "name": "Учебный железобетон",
+      "lambda_w_mk": 2.0,
+      "operating_conditions": "B",
+      "source": {"type": "assumption", "reference": "Условная характеристика для контрольного примера"}
+    },
+    {
+      "id": "demo_insulation",
+      "name": "Учебный утеплитель",
+      "lambda_w_mk": 0.04,
+      "operating_conditions": "B",
+      "source": {"type": "assumption", "reference": "Условная характеристика для контрольного примера"}
+    }
+  ],
+  "constructions": [
+    {
+      "id": "wall_demo",
+      "name": "Учебная многослойная стена",
+      "mode": "layered",
+      "alpha_internal_id": "wall_floor_smooth_ceiling",
+      "alpha_external_id": "external_wall",
+      "thermal_uniformity": 0.7,
+      "thermal_uniformity_source": {"type": "assumption", "reference": "Условный коэффициент для контрольного примера"},
+      "layers": [
+        {"material_id": "demo_concrete", "thickness_m": 0.2},
+        {"material_id": "demo_insulation", "thickness_m": 0.1}
+      ]
+    },
+    {
+      "id": "window_demo",
+      "name": "Учебное окно",
+      "mode": "direct",
+      "r_reduced": 0.7,
+      "r_source": {"type": "assumption", "reference": "Условное сопротивление для контрольного примера"}
+    }
+  ],
+  "rooms": [
+    {
+      "id": "R101",
+      "name": "Жилая комната",
+      "category": "residential",
+      "section": "S1",
+      "floor": 1,
+      "area_m2": 18.0,
+      "height_m": 2.8,
+      "indoor_temp_c": 20.0,
+      "indoor_temp_source": {"type": "assumption", "reference": "Учебный режим; не является автоматической нормативной подстановкой"},
+      "ventilation": {"volume_flow_m3_h": 30.0, "supply_temp_c": -26.0, "source": {"type": "assumption", "reference": "Условный расход для контрольного примера"}},
+      "infiltration": {"mass_flow_kg_h": 0.0, "source": {"type": "assumption", "reference": "Условно не учитывается в контрольном примере"}},
+      "material_heating": {"value_w": 0.0, "source": {"type": "assumption", "reference": "Не применимо к контрольному примеру"}},
+      "internal_gains": {"value_w": 0.0, "source": {"type": "assumption", "reference": "Условно не учитываются в контрольном примере"}}
+    },
+    {
+      "id": "C101",
+      "name": "Коммерческое помещение",
+      "category": "commercial",
+      "section": "S1",
+      "floor": 1,
+      "area_m2": 60.0,
+      "height_m": 3.3,
+      "indoor_temp_c": 18.0,
+      "indoor_temp_source": {"type": "assumption", "reference": "Учебный режим коммерческого помещения"},
+      "ventilation": {"volume_flow_m3_h": 120.0, "supply_temp_c": -26.0, "source": {"type": "assumption", "reference": "Условный расход для контрольного примера"}},
+      "infiltration": {"mass_flow_kg_h": 5.0, "source": {"type": "assumption", "reference": "Условный массовый расход для контрольного примера"}},
+      "material_heating": {"value_w": 0.0, "source": {"type": "assumption", "reference": "Не применимо к контрольному примеру"}},
+      "internal_gains": {"value_w": 100.0, "source": {"type": "assumption", "reference": "Условные постоянные теплопоступления для контрольного примера"}}
+    },
+    {
+      "id": "P101",
+      "name": "Отапливаемая парковка",
+      "category": "parking_heated",
+      "section": "P1",
+      "floor": -1,
+      "area_m2": 250.0,
+      "height_m": 3.0,
+      "indoor_temp_c": 5.0,
+      "indoor_temp_source": {"type": "assumption", "reference": "Учебный режим парковки"},
+      "ventilation": {"volume_flow_m3_h": 500.0, "supply_temp_c": -26.0, "source": {"type": "assumption", "reference": "Условный расход для контрольного примера"}},
+      "infiltration": {"mass_flow_kg_h": 0.0, "source": {"type": "assumption", "reference": "Условно не учитывается в контрольном примере"}},
+      "material_heating": {"value_w": 0.0, "source": {"type": "assumption", "reference": "Не применимо к контрольному примеру"}},
+      "internal_gains": {"value_w": 0.0, "source": {"type": "assumption", "reference": "Условно не учитываются в контрольном примере"}}
+    }
+  ],
+  "enclosures": [
+    {
+      "id": "E101",
+      "room_id": "R101",
+      "name": "Наружная стена комнаты",
+      "construction_id": "wall_demo",
+      "adjacency": "outdoor",
+      "n": 1.0,
+      "n_source": {"type": "assumption", "reference": "Наружная стена контрольного примера"},
+      "length_m": 5.0,
+      "height_m": 2.8,
+      "geometry_source": {"type": "assumption", "reference": "Учебная геометрия"}
+    },
+    {
+      "id": "E201",
+      "room_id": "C101",
+      "name": "Наружная стена коммерческого помещения",
+      "construction_id": "wall_demo",
+      "adjacency": "outdoor",
+      "n": 1.0,
+      "n_source": {"type": "assumption", "reference": "Наружная стена контрольного примера"},
+      "length_m": 10.0,
+      "height_m": 3.3,
+      "geometry_source": {"type": "assumption", "reference": "Учебная геометрия"}
+    },
+    {
+      "id": "E301",
+      "room_id": "P101",
+      "name": "Наружная стена парковки",
+      "construction_id": "wall_demo",
+      "adjacency": "outdoor",
+      "n": 1.0,
+      "n_source": {"type": "assumption", "reference": "Наружная стена контрольного примера"},
+      "length_m": 20.0,
+      "height_m": 3.0,
+      "geometry_source": {"type": "assumption", "reference": "Учебная геометрия"}
+    }
+  ],
+  "openings": [
+    {
+      "id": "W101",
+      "enclosure_id": "E101",
+      "name": "Окно комнаты",
+      "construction_id": "window_demo",
+      "width_m": 1.5,
+      "height_m": 1.5,
+      "count": 1,
+      "geometry_source": {"type": "assumption", "reference": "Учебный проём"}
+    },
+    {
+      "id": "W201",
+      "enclosure_id": "E201",
+      "name": "Витрина",
+      "construction_id": "window_demo",
+      "width_m": 2.0,
+      "height_m": 2.0,
+      "count": 2,
+      "geometry_source": {"type": "assumption", "reference": "Учебный проём"}
+    }
+  ]
+}

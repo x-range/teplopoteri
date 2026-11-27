@@ -1,0 +1,569 @@
+{
+  "schema_version": "1.0",
+  "table_id": "SP50-2024:T14",
+  "document_id": "SP50-2024",
+  "number": "14",
+  "title": "тепловой энергии на отопление и вентиляцию малоэтажных жилых одноквартирных зданий, , Вт/(м 3 ·°C)",
+  "description": "Таблица 14 «тепловой энергии на отопление и вентиляцию малоэтажных жилых одноквартирных зданий, , Вт/(м 3 ·°C)». Документ: СП 50.13330.2024. Строк: 9. Источник: HTML-таблица 19. Значения доступны для машиночитаемых запросов после проверки схемы.",
+  "table_kind": "normative",
+  "applicability": "Применять с учётом описания, примечаний и пункта документа.",
+  "source": {
+    "document_url": "https://meganorm.ru/mega_doc/norm/pasport_forma/0/sp_50_13330_2024_svod_pravil_teplovaya_zashchita_zdaniy.html",
+    "html_table_index": 19,
+    "md": "references/normatives/sp-50-13330-2024.md",
+    "pdf": "references/normatives/pdf/sp-50-13330-2024.pdf",
+    "anchor": "Par1206",
+    "clause_title": "10.1 Показателем расхода тепловой энергии на отопление и вентиляцию жилого или общественного здания на стадии разработки проектной документации является удельная характеристика расхода тепловой энергии на отопление и вентиляцию здания, численно равная расходу тепловой энергии на 1 м 3 отапливаемого объема здания в единицу времени при перепаде температуры в 1 °C q от , Вт/(м 3 ·°C). Расчетное значение удельной характеристики расхода тепловой энергии на отопление и вентиляцию здания , Вт/(м 3 ·°C), определяется по приложению Б с учетом климатических условий района строительства, выбранных объемно-планировочных решений, ориентации здания, теплозащитных свойств ограждающих конструкций, принятой системы вентиляции здания, а также применения энергосберегающих технологий. Расчетное значение удельной характеристики расхода тепловой энергии на отопление и вентиляцию здания должно быть меньше или равно нормируемому значению , Вт/(м 3 ·°C):"
+  },
+  "columns": [
+    {
+      "id": "c001",
+      "title": "Площадь здания, м 2",
+      "type": "string"
+    },
+    {
+      "id": "c002",
+      "title": "С числом этажей",
+      "type": "string"
+    },
+    {
+      "id": "c003",
+      "title": "Столбец 3",
+      "type": "string"
+    },
+    {
+      "id": "c004",
+      "title": "Столбец 4",
+      "type": "string"
+    },
+    {
+      "id": "c005",
+      "title": "Столбец 5",
+      "type": "string"
+    }
+  ],
+  "header_rows": [
+    1
+  ],
+  "rows": [
+    {
+      "row_id": "r001",
+      "source_row": 1,
+      "description": "Площадь здания, м 2 С числом этажей",
+      "values": {
+        "c001": "Площадь здания, м 2",
+        "c002": "С числом этажей"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Площадь здания, м 2",
+          "value": "Площадь здания, м 2",
+          "value_type": "string",
+          "row_span": 2,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "С числом этажей",
+          "value": "С числом этажей",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 4
+        }
+      ]
+    },
+    {
+      "row_id": "r002",
+      "source_row": 2,
+      "description": "1 2 3 4",
+      "values": {
+        "c001": 1,
+        "c002": 2,
+        "c003": 3,
+        "c004": 4
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "1",
+          "value": 1,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "2",
+          "value": 2,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "3",
+          "value": 3,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "4",
+          "value": 4,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r003",
+      "source_row": 3,
+      "description": "50 0,579 - - -",
+      "values": {
+        "c001": 50,
+        "c002": 0.579,
+        "c003": null,
+        "c004": null,
+        "c005": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "50",
+          "value": 50,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,579",
+          "value": 0.579,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r004",
+      "source_row": 4,
+      "description": "100 0,517 0,558 - -",
+      "values": {
+        "c001": 100,
+        "c002": 0.517,
+        "c003": 0.558,
+        "c004": null,
+        "c005": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "100",
+          "value": 100,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,517",
+          "value": 0.517,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,558",
+          "value": 0.558,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r005",
+      "source_row": 5,
+      "description": "150 0,455 0,496 0,538 -",
+      "values": {
+        "c001": 150,
+        "c002": 0.455,
+        "c003": 0.496,
+        "c004": 0.538,
+        "c005": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "150",
+          "value": 150,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,455",
+          "value": 0.455,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,496",
+          "value": 0.496,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "0,538",
+          "value": 0.538,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r006",
+      "source_row": 6,
+      "description": "250 0,414 0,434 0,455 0,476",
+      "values": {
+        "c001": 250,
+        "c002": 0.414,
+        "c003": 0.434,
+        "c004": 0.455,
+        "c005": 0.476
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "250",
+          "value": 250,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,414",
+          "value": 0.414,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,434",
+          "value": 0.434,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "0,455",
+          "value": 0.455,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "0,476",
+          "value": 0.476,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r007",
+      "source_row": 7,
+      "description": "400 0,372 0,372 0,393 0,414",
+      "values": {
+        "c001": 400,
+        "c002": 0.372,
+        "c003": 0.372,
+        "c004": 0.393,
+        "c005": 0.414
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "400",
+          "value": 400,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,372",
+          "value": 0.372,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,372",
+          "value": 0.372,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "0,393",
+          "value": 0.393,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "0,414",
+          "value": 0.414,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r008",
+      "source_row": 8,
+      "description": "600 0,359 0,359 0,359 0,372",
+      "values": {
+        "c001": 600,
+        "c002": 0.359,
+        "c003": 0.359,
+        "c004": 0.359,
+        "c005": 0.372
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "600",
+          "value": 600,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,359",
+          "value": 0.359,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,359",
+          "value": 0.359,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "0,359",
+          "value": 0.359,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "0,372",
+          "value": 0.372,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r009",
+      "source_row": 9,
+      "description": "1000 и более 0,336 0,336 0,336 0,336",
+      "values": {
+        "c001": "1000 и более",
+        "c002": 0.336,
+        "c003": 0.336,
+        "c004": 0.336,
+        "c005": 0.336
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "1000 и более",
+          "value": "1000 и более",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,336",
+          "value": 0.336,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,336",
+          "value": 0.336,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "0,336",
+          "value": 0.336,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "0,336",
+          "value": 0.336,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r010",
+      "source_row": 10,
+      "description": "Примечание - При промежуточных значениях отапливаемой площади здания в интервале 50 - 1000 м 2 значения должны определяться линейной интерполяцией.",
+      "values": {
+        "c001": "Примечание - При промежуточных значениях отапливаемой площади здания в интервале 50 - 1000 м 2 значения должны определяться линейной интерполяцией."
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Примечание - При промежуточных значениях отапливаемой площади здания в интервале 50 - 1000 м 2 значения должны определяться линейной интерполяцией.",
+          "value": "Примечание - При промежуточных значениях отапливаемой площади здания в интервале 50 - 1000 м 2 значения должны определяться линейной интерполяцией.",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 5
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review_status": "machine_checked",
+  "review": {
+    "method": "Структурная выгрузка HTML и автоматическая проверка схемы",
+    "checked_at": "2026-11-27",
+    "source_cell_count": 42,
+    "extracted_cell_count": 42
+  },
+  "schema": "tables/t14.schema.json"
+}

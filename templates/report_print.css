@@ -1,0 +1,32 @@
+@page {
+  size: A4 landscape;
+  margin: 14mm 12mm 16mm 12mm;
+  @top-left { content: "Расчёт тепловых потерь"; color: #657789; font-size: 8pt; }
+  @bottom-right { content: "Страница " counter(page) " из " counter(pages); color: #657789; font-size: 8pt; }
+}
+* { box-sizing: border-box; }
+body { font-family: "DejaVu Sans", "Noto Sans", sans-serif; color: #243444; font-size: 10pt; line-height: 1.45; margin: 0; }
+h1 { color: #17324d; font-size: 25pt; margin: 0 0 4mm; }
+h2 { color: #17324d; font-size: 16pt; border-bottom: 2px solid #16857b; padding-bottom: 2mm; margin-top: 8mm; }
+h3 { color: #23618e; font-size: 12pt; }
+.subtitle { color: #657789; margin-bottom: 7mm; }
+.status { padding: 3mm 4mm; border-left: 4px solid #16857b; background: #e9f6f3; margin: 4mm 0; }
+.status.warning { border-left-color: #b77820; background: #fff0e0; }
+.status.failed { border-left-color: #b84742; background: #fde8e7; }
+.cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3mm; margin: 5mm 0; }
+.card { background: #eaf3f8; border-radius: 2mm; padding: 4mm; }
+.card .value { font-size: 17pt; color: #17324d; font-weight: 700; }
+.card .label { font-size: 8pt; color: #657789; }
+table { border-collapse: collapse; width: 100%; margin: 3mm 0 6mm; font-size: 8pt; }
+thead { display: table-header-group; }
+th { background: #17324d; color: white; text-align: left; padding: 2mm; }
+td { border-bottom: 1px solid #d8e0e6; padding: 1.7mm 2mm; vertical-align: top; }
+tr { break-inside: avoid; }
+.number { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.total { background: #e9f6f3; font-weight: 700; }
+.formula { font-family: "DejaVu Sans Mono", monospace; background: #f0f2f5; padding: 2mm 3mm; margin: 2mm 0; }
+.source { color: #657789; font-size: 8pt; }
+a { color: #23618e; text-decoration: none; overflow-wrap: anywhere; }
+ul { padding-left: 6mm; }
+.small { font-size: 8pt; color: #657789; }
+.page-break { break-before: page; }

@@ -1,0 +1,137 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.teplopoteri/SP50-2024/SP50-2024:T13.schema.json",
+  "title": "9.1 Поверхность пола жилых и общественных зданий, вспомогательных зданий и помещений промышленных предприятий и отапливаемых помещений производственных зданий (на участках с постоянными рабочими местами) должна иметь расчетный показатель теплоусвоения Y пол , Вт/(м 2 ·°C), не более нормируемой величины , установленной в таблице 13. Нормируемые значения показателя",
+  "description": "Таблица 13 «9.1 Поверхность пола жилых и общественных зданий, вспомогательных зданий и помещений промышленных предприятий и отапливаемых помещений производственных зданий (на участках с постоянными рабочими местами) должна иметь расчетный показатель теплоусвоения Y пол , Вт/(м 2 ·°C), не более нормируемой величины , установленной в таблице 13. Нормируемые значения показателя». Документ: СП 50.13330.2024. Строк: 7. Источник: HTML-таблица 18. Значения доступны для машиночитаемых запросов после проверки схемы.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "table_id",
+    "document_id",
+    "table_kind",
+    "columns",
+    "rows",
+    "review_status"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "table_id": {
+      "const": "SP50-2024:T13"
+    },
+    "document_id": {
+      "const": "SP50-2024"
+    },
+    "number": {
+      "const": "13"
+    },
+    "title": {
+      "const": "9.1 Поверхность пола жилых и общественных зданий, вспомогательных зданий и помещений промышленных предприятий и отапливаемых помещений производственных зданий (на участках с постоянными рабочими местами) должна иметь расчетный показатель теплоусвоения Y пол , Вт/(м 2 ·°C), не более нормируемой величины , установленной в таблице 13. Нормируемые значения показателя"
+    },
+    "description": {
+      "type": "string",
+      "minLength": 20
+    },
+    "table_kind": {
+      "const": "normative"
+    },
+    "columns": {
+      "type": "array",
+      "minItems": 1
+    },
+    "header_rows": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 1
+      }
+    },
+    "rows": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "row_id",
+          "source_row",
+          "values",
+          "cells"
+        ],
+        "properties": {
+          "row_id": {
+            "enum": [
+              "r001",
+              "r002",
+              "r003",
+              "r004",
+              "r005",
+              "r006",
+              "r007",
+              "r008"
+            ]
+          },
+          "source_row": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "description": {
+            "type": "string"
+          },
+          "values": {
+            "type": "object",
+            "properties": {
+              "c001": {
+                "type": [
+                  "number",
+                  "integer",
+                  "string",
+                  "boolean",
+                  "null"
+                ]
+              },
+              "c002": {
+                "type": [
+                  "number",
+                  "integer",
+                  "string",
+                  "boolean",
+                  "null"
+                ]
+              }
+            },
+            "additionalProperties": false
+          },
+          "cells": {
+            "type": "array"
+          }
+        }
+      }
+    },
+    "review_status": {
+      "enum": [
+        "machine_checked",
+        "reviewed"
+      ]
+    },
+    "source": {
+      "type": "object"
+    },
+    "notes": {
+      "type": "array"
+    },
+    "applicability": {
+      "type": "string"
+    },
+    "continuation_possible": {
+      "type": "boolean"
+    },
+    "review": {
+      "type": "object"
+    },
+    "schema": {
+      "type": "string"
+    }
+  }
+}

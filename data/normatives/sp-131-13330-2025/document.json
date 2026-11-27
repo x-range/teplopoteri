@@ -1,0 +1,610 @@
+{
+  "document_id": "SP131-2025",
+  "slug": "sp-131-13330-2025",
+  "designation": "СП 131.13330.2025",
+  "title": "Строительная климатология",
+  "edition": "Редакция от 08.08.2025",
+  "url": "https://meganorm.ru/mega_doc/norm_update_01112025/pravila/0/sp_131_13330_2025_svod_pravil_stroitelnaya_klimatologiya.html",
+  "md": "references/normatives/sp-131-13330-2025.md",
+  "pdf": "references/normatives/pdf/sp-131-13330-2025.pdf",
+  "schema_version": "1.0",
+  "source": {
+    "url": "https://meganorm.ru/mega_doc/norm_update_01112025/pravila/0/sp_131_13330_2025_svod_pravil_stroitelnaya_klimatologiya.html",
+    "html": "references/normatives/html/sp-131-13330-2025.html",
+    "html_sha256": "8999d3739596f9affcd0c5313cfaf0c04f8c32304e8abf6d066f6a60c8d9d406",
+    "md": "references/normatives/sp-131-13330-2025.md",
+    "pdf": "references/normatives/pdf/sp-131-13330-2025.pdf"
+  },
+  "tables": [
+    {
+      "table_id": "SP131-2025:T5.1",
+      "number": "5.1",
+      "title": "5 Климатические параметры холодного периода года Климатические параметры холодного периода года",
+      "description": "Таблица 5.1 «5 Климатические параметры холодного периода года Климатические параметры холодного периода года». Документ: СП 131.13330.2025. Строк: 640. Источник: HTML-таблица 1. Значения доступны для машиночитаемых запросов после проверки схемы.",
+      "table_kind": "normative",
+      "path": "tables/t5-1.json",
+      "schema": "tables/t5-1.schema.json",
+      "review_status": "machine_checked",
+      "row_count": 641,
+      "cell_count": 11132,
+      "sha256": "7111f143227e63f5550d84fab9b133495fad5f80f02c68d1250cb5c06c1c740a",
+      "clause_id": "Par55"
+    },
+    {
+      "table_id": "SP131-2025:T6.1",
+      "number": "6.1",
+      "title": "6 Климатические параметры теплого периода года Климатические параметры теплого периода года",
+      "description": "Таблица 6.1 «6 Климатические параметры теплого периода года Климатические параметры теплого периода года». Документ: СП 131.13330.2025. Строк: 637. Источник: HTML-таблица 2. Значения доступны для машиночитаемых запросов после проверки схемы.",
+      "table_kind": "normative",
+      "path": "tables/t6-1.json",
+      "schema": "tables/t6-1.schema.json",
+      "review_status": "machine_checked",
+      "row_count": 638,
+      "cell_count": 7262,
+      "sha256": "1a2a4ac1be2be9d2b7074bfe5478a73229e8c9e04ceff7a087020fadb78e6190",
+      "clause_id": "Par11198"
+    },
+    {
+      "table_id": "SP131-2025:T7.1",
+      "number": "7.1",
+      "title": "7 Средняя месячная и годовая температура воздуха Средняя месячная и годовая температура воздуха, °C",
+      "description": "Таблица 7.1 «7 Средняя месячная и годовая температура воздуха Средняя месячная и годовая температура воздуха, °C». Документ: СП 131.13330.2025. Строк: 637. Источник: HTML-таблица 3. Значения доступны для машиночитаемых запросов после проверки схемы.",
+      "table_kind": "normative",
+      "path": "tables/t7-1.json",
+      "schema": "tables/t7-1.schema.json",
+      "review_status": "machine_checked",
+      "row_count": 638,
+      "cell_count": 7814,
+      "sha256": "dfde687ce8e44b94f576319a0eb00920c412abda2ebedde854e73fd5405d828d",
+      "clause_id": "Par18467"
+    },
+    {
+      "table_id": "SP131-2025:T8.1",
+      "number": "8.1",
+      "title": "Максимальная суточная амплитуда температуры воздуха в июле, °C",
+      "description": "Таблица 8.1 «Максимальная суточная амплитуда температуры воздуха в июле, °C». Документ: СП 131.13330.2025. Строк: 41. Источник: HTML-таблица 4. Значения доступны для машиночитаемых запросов после проверки схемы.",
+      "table_kind": "normative",
+      "path": "tables/t8-1.json",
+      "schema": "tables/t8-1.schema.json",
+      "review_status": "machine_checked",
+      "row_count": 42,
+      "cell_count": 165,
+      "sha256": "de6288e23f9d870062c2f2f20113083eed0c9921eac720c0a3aecd8e385f8588",
+      "clause_id": "Par26284"
+    },
+    {
+      "table_id": "SP131-2025:T9.1",
+      "number": "9.1",
+      "title": "Средняя и максимальная суточная амплитуда температуры наружного воздуха, °C",
+      "description": "Таблица 9.1 «Средняя и максимальная суточная амплитуда температуры наружного воздуха, °C». Документ: СП 131.13330.2025. Строк: 638. Источник: HTML-таблица 5. Значения доступны для машиночитаемых запросов после проверки схемы.",
+      "table_kind": "normative",
+      "path": "tables/t9-1.json",
+      "schema": "tables/t9-1.schema.json",
+      "review_status": "machine_checked",
+      "row_count": 639,
+      "cell_count": 7263,
+      "sha256": "17d47bf2af4161cbc2ce70a52ab5ce5a88070124337e2480cb236b8571da39ce",
+      "clause_id": "Par26457"
+    },
+    {
+      "table_id": "SP131-2025:T10.1",
+      "number": "10.1",
+      "title": "10 Средняя месячная и годовая сумма осадков Средняя месячная и годовая сумма осадков, мм",
+      "description": "Таблица 10.1 «10 Средняя месячная и годовая сумма осадков Средняя месячная и годовая сумма осадков, мм». Документ: СП 131.13330.2025. Строк: 637. Источник: HTML-таблица 6. Значения доступны для машиночитаемых запросов после проверки схемы.",
+      "table_kind": "normative",
+      "path": "tables/t10-1.json",
+      "schema": "tables/t10-1.schema.json",
+      "review_status": "machine_checked",
+      "row_count": 638,
+      "cell_count": 7814,
+      "sha256": "7af5160798272a47d4bbdbd39229f226cad1552c0c7fc9285d5221d149c039d3",
+      "clause_id": "Par40340"
+    },
+    {
+      "table_id": "SP131-2025:T11.1",
+      "number": "11.1",
+      "title": "Среднее месячное и годовое парциальное давление водяного пара, гПа",
+      "description": "Таблица 11.1 «Среднее месячное и годовое парциальное давление водяного пара, гПа». Документ: СП 131.13330.2025. Строк: 637. Источник: HTML-таблица 7. Значения доступны для машиночитаемых запросов после проверки схемы.",
+      "table_kind": "normative",
+      "path": "tables/t11-1.json",
+      "schema": "tables/t11-1.schema.json",
+      "review_status": "machine_checked",
+      "row_count": 638,
+      "cell_count": 7814,
+      "sha256": "1ccdce34aace80d634c426d30eb3b5be5dc8ca76dd7b39ae00701a3630674709",
+      "clause_id": "Par48161"
+    },
+    {
+      "table_id": "SP131-2025:T12.1",
+      "number": "12.1",
+      "title": "12 Средняя месячная и годовая скорость ветра Средняя месячная и годовая скорость ветра, м/с",
+      "description": "Таблица 12.1 «12 Средняя месячная и годовая скорость ветра Средняя месячная и годовая скорость ветра, м/с». Документ: СП 131.13330.2025. Строк: 637. Источник: HTML-таблица 8. Значения доступны для машиночитаемых запросов после проверки схемы.",
+      "table_kind": "normative",
+      "path": "tables/t12-1.json",
+      "schema": "tables/t12-1.schema.json",
+      "review_status": "machine_checked",
+      "row_count": 638,
+      "cell_count": 7814,
+      "sha256": "a13387cf3814a65b1356e132d5e9648700224973bb8d299b89872af3363db8e8",
+      "clause_id": "Par55987"
+    },
+    {
+      "table_id": "SP131-2025:T13.1",
+      "number": "13.1",
+      "title": "Суммарная солнечная радиация (прямая и рассеянная) на горизонтальную поверхность при безоблачном небе, МДж/м 2",
+      "description": "Таблица 13.1 «Суммарная солнечная радиация (прямая и рассеянная) на горизонтальную поверхность при безоблачном небе, МДж/м 2». Документ: СП 131.13330.2025. Строк: 13. Источник: HTML-таблица 9. Значения доступны для машиночитаемых запросов после проверки схемы.",
+      "table_kind": "normative",
+      "path": "tables/t13-1.json",
+      "schema": "tables/t13-1.schema.json",
+      "review_status": "machine_checked",
+      "row_count": 14,
+      "cell_count": 118,
+      "sha256": "648101b03df94bf0fd656b706910e18f493e862b1c6c5753d174eda564c800c0",
+      "clause_id": "Par63804"
+    },
+    {
+      "table_id": "SP131-2025:T13.2",
+      "number": "13.2",
+      "title": "Суммарная солнечная радиация (прямая и рассеянная) на вертикальную поверхность при безоблачном небе, МДж/м 2",
+      "description": "Таблица 13.2 «Суммарная солнечная радиация (прямая и рассеянная) на вертикальную поверхность при безоблачном небе, МДж/м 2». Документ: СП 131.13330.2025. Строк: 74. Источник: HTML-таблица 10. Значения доступны для машиночитаемых запросов после проверки схемы.",
+      "table_kind": "normative",
+      "path": "tables/t13-2.json",
+      "schema": "tables/t13-2.schema.json",
+      "review_status": "machine_checked",
+      "row_count": 75,
+      "cell_count": 571,
+      "sha256": "93bcbd2e932a3a84683c3fdfc6d534011517ada5ed3165b0c87f22eaaf333a95",
+      "clause_id": "Par63804"
+    },
+    {
+      "table_id": "SP131-2025:T14.1",
+      "number": "14.1",
+      "title": "Суточный ход рассеянной и суммарной освещенности горизонтальной поверхности, клк",
+      "description": "Таблица 14.1 «Суточный ход рассеянной и суммарной освещенности горизонтальной поверхности, клк». Документ: СП 131.13330.2025. Строк: 14. Источник: HTML-таблица 11. Значения доступны для машиночитаемых запросов после проверки схемы.",
+      "table_kind": "normative",
+      "path": "tables/t14-1.json",
+      "schema": "tables/t14-1.schema.json",
+      "review_status": "machine_checked",
+      "row_count": 15,
+      "cell_count": 197,
+      "sha256": "835d049cd0c8f98f1d949dd538fb5712121001c71f48b60daa294fd4678f0498",
+      "clause_id": "Par64507"
+    },
+    {
+      "table_id": "SP131-2025:H012",
+      "number": null,
+      "title": "13 54",
+      "description": "Таблица без номера «13 54». Документ: СП 131.13330.2025. Строк: 14. Источник: HTML-таблица 12. Значения доступны для машиночитаемых запросов после проверки схемы.",
+      "table_kind": "normative",
+      "path": "tables/h012.json",
+      "schema": "tables/h012.schema.json",
+      "review_status": "machine_checked",
+      "row_count": 15,
+      "cell_count": 186,
+      "sha256": "5d9be61f083a233cd3f6c0f9f76c67e42079cc3f1f4378296ec174916cad7032",
+      "clause_id": "Par64507"
+    },
+    {
+      "table_id": "SP131-2025:H013",
+      "number": null,
+      "title": "XII Полярная ночь",
+      "description": "Таблица без номера «XII Полярная ночь». Документ: СП 131.13330.2025. Строк: 14. Источник: HTML-таблица 13. Значения доступны для машиночитаемых запросов после проверки схемы.",
+      "table_kind": "normative",
+      "path": "tables/h013.json",
+      "schema": "tables/h013.schema.json",
+      "review_status": "machine_checked",
+      "row_count": 15,
+      "cell_count": 197,
+      "sha256": "239321abd756a4b97701d458a8e366d8cc451ea8c4ed8e1f92535aaf03de564f",
+      "clause_id": "Par64507"
+    },
+    {
+      "table_id": "SP131-2025:H014",
+      "number": null,
+      "title": "15 27",
+      "description": "Таблица без номера «15 27». Документ: СП 131.13330.2025. Строк: 14. Источник: HTML-таблица 14. Значения доступны для машиночитаемых запросов после проверки схемы.",
+      "table_kind": "normative",
+      "path": "tables/h014.json",
+      "schema": "tables/h014.schema.json",
+      "review_status": "machine_checked",
+      "row_count": 15,
+      "cell_count": 171,
+      "sha256": "6e86cf102ff3b64bbcd98072415a91673969641506c62815edebb9f74a72f4c7",
+      "clause_id": "Par64507"
+    },
+    {
+      "table_id": "SP131-2025:H015",
+      "number": null,
+      "title": "XII Полярная ночь",
+      "description": "Таблица без номера «XII Полярная ночь». Документ: СП 131.13330.2025. Строк: 14. Источник: HTML-таблица 15. Значения доступны для машиночитаемых запросов после проверки схемы.",
+      "table_kind": "normative",
+      "path": "tables/h015.json",
+      "schema": "tables/h015.schema.json",
+      "review_status": "machine_checked",
+      "row_count": 15,
+      "cell_count": 197,
+      "sha256": "d93eda1794749e91397b067302e478bfa5773ed5fcaacc8a835aa529c6e516dc",
+      "clause_id": "Par64507"
+    },
+    {
+      "table_id": "SP131-2025:H016",
+      "number": null,
+      "title": "14 53",
+      "description": "Таблица без номера «14 53». Документ: СП 131.13330.2025. Строк: 14. Источник: HTML-таблица 16. Значения доступны для машиночитаемых запросов после проверки схемы.",
+      "table_kind": "normative",
+      "path": "tables/h016.json",
+      "schema": "tables/h016.schema.json",
+      "review_status": "machine_checked",
+      "row_count": 15,
+      "cell_count": 197,
+      "sha256": "e3ef843a60e4ed0cfb4038080b5179e73092394a4971842805242330c58d14d5",
+      "clause_id": "Par64507"
+    },
+    {
+      "table_id": "SP131-2025:H017",
+      "number": null,
+      "title": "14 52",
+      "description": "Таблица без номера «14 52». Документ: СП 131.13330.2025. Строк: 14. Источник: HTML-таблица 17. Значения доступны для машиночитаемых запросов после проверки схемы.",
+      "table_kind": "normative",
+      "path": "tables/h017.json",
+      "schema": "tables/h017.schema.json",
+      "review_status": "machine_checked",
+      "row_count": 15,
+      "cell_count": 197,
+      "sha256": "988338c63744aa5b930146680ae94133b4b16d7fe19aac052bdf7b5b75b18539",
+      "clause_id": "Par64507"
+    },
+    {
+      "table_id": "SP131-2025:H018",
+      "number": null,
+      "title": "14 53",
+      "description": "Таблица без номера «14 53». Документ: СП 131.13330.2025. Строк: 14. Источник: HTML-таблица 18. Значения доступны для машиночитаемых запросов после проверки схемы.",
+      "table_kind": "normative",
+      "path": "tables/h018.json",
+      "schema": "tables/h018.schema.json",
+      "review_status": "machine_checked",
+      "row_count": 15,
+      "cell_count": 184,
+      "sha256": "a616a0bbec8e3565c6bd0c436af2c51b6f1a6e5506765797047d8e0a24e83d06",
+      "clause_id": "Par64507"
+    },
+    {
+      "table_id": "SP131-2025:H019",
+      "number": null,
+      "title": "XII Полярная ночь",
+      "description": "Таблица без номера «XII Полярная ночь». Документ: СП 131.13330.2025. Строк: 15. Источник: HTML-таблица 19. Значения доступны для машиночитаемых запросов после проверки схемы.",
+      "table_kind": "normative",
+      "path": "tables/h019.json",
+      "schema": "tables/h019.schema.json",
+      "review_status": "machine_checked",
+      "row_count": 16,
+      "cell_count": 198,
+      "sha256": "41343182947c51e55579c99407bf64d59ca12df7ae6989ee08efe52d29ee1bcd",
+      "clause_id": "Par64507"
+    },
+    {
+      "table_id": "SP131-2025:T15.1",
+      "number": "15.1",
+      "title": "15 Высота солнца над горизонтом Значения высоты солнца над горизонтом (градусы)",
+      "description": "Таблица 15.1 «15 Высота солнца над горизонтом Значения высоты солнца над горизонтом (градусы)». Документ: СП 131.13330.2025. Строк: 17. Источник: HTML-таблица 20. Значения доступны для машиночитаемых запросов после проверки схемы.",
+      "table_kind": "normative",
+      "path": "tables/t15-1.json",
+      "schema": "tables/t15-1.schema.json",
+      "review_status": "machine_checked",
+      "row_count": 18,
+      "cell_count": 222,
+      "sha256": "fb700a42b76b48cafe536491fe8fdce1a371f353e3bb8c3e02990b24a397ed6b",
+      "clause_id": "Par67600"
+    },
+    {
+      "table_id": "SP131-2025:T16.1",
+      "number": "16.1",
+      "title": "16 Климатические параметры для проектирования отопления, вентиляции, кондиционирования и холодоснабжения Климатические параметры для определения параметров А и Б",
+      "description": "Таблица 16.1 «16 Климатические параметры для проектирования отопления, вентиляции, кондиционирования и холодоснабжения Климатические параметры для определения параметров А и Б». Документ: СП 131.13330.2025. Строк: 4. Источник: HTML-таблица 21. Значения доступны для машиночитаемых запросов после проверки схемы.",
+      "table_kind": "normative",
+      "path": "tables/t16-1.json",
+      "schema": "tables/t16-1.schema.json",
+      "review_status": "machine_checked",
+      "row_count": 5,
+      "cell_count": 38,
+      "sha256": "20e0f96eb15bfde2262ab9ab18f1ff16402ce2a29f4dc05d2046bd47b5e36261",
+      "clause_id": "Par67829"
+    },
+    {
+      "table_id": "SP131-2025:T16.2",
+      "number": "16.2",
+      "title": "наружного воздуха, г/кг, в теплый период года для проектирования систем холодоснабжения",
+      "description": "Таблица 16.2 «наружного воздуха, г/кг, в теплый период года для проектирования систем холодоснабжения». Документ: СП 131.13330.2025. Строк: 37. Источник: HTML-таблица 22. Значения доступны для машиночитаемых запросов после проверки схемы.",
+      "table_kind": "normative",
+      "path": "tables/t16-2.json",
+      "schema": "tables/t16-2.schema.json",
+      "review_status": "machine_checked",
+      "row_count": 38,
+      "cell_count": 149,
+      "sha256": "bf32d3a0b38f291cf164afe3d5c3ddd277fc158fd0c5d3e5e1b0fed5d821ac30",
+      "clause_id": "Par67876"
+    },
+    {
+      "table_id": "SP131-2025:TА.1",
+      "number": "А.1",
+      "title": "КЛИМАТИЧЕСКИЕ КРИТЕРИИ РАЙОНОВ ДЛЯ СТРОИТЕЛЬСТВА Климатические критерии районов для строительства",
+      "description": "Таблица А.1 «КЛИМАТИЧЕСКИЕ КРИТЕРИИ РАЙОНОВ ДЛЯ СТРОИТЕЛЬСТВА Климатические критерии районов для строительства». Документ: СП 131.13330.2025. Строк: 17. Источник: HTML-таблица 23. Значения доступны для машиночитаемых запросов после проверки схемы.",
+      "table_kind": "normative",
+      "path": "tables/tа-1.json",
+      "schema": "tables/tа-1.schema.json",
+      "review_status": "machine_checked",
+      "row_count": 18,
+      "cell_count": 91,
+      "sha256": "42dbd55328402bc41761c92043bcbc6e687cc66fa279fc8f0c46eb755fd15815",
+      "clause_id": "Par68041"
+    },
+    {
+      "table_id": "SP131-2025:TБ.1",
+      "number": "Б.1",
+      "title": "Климатическое районирование Б.11 Границы северной строительно-климатической зоны проведены по средней месячной температуре января ниже минус 20 °C за период 1972 - 2022 гг. По суровости климата на территории северной строительно-климатической зоны выделены подзоны с суровыми, наименее суровыми и наиболее суровыми условиями по следующим показателям: абсолютная минимальная температура воздуха, температура наиболее холодных суток и наиболее холодной пятидневки обеспеченностью 0,98 и 0,92, сумма средних суточных температур за отопительный период (таблица Б.1) .",
+      "description": "Таблица Б.1 «Климатическое районирование Б.11 Границы северной строительно-климатической зоны проведены по средней месячной температуре января ниже минус 20 °C за период 1972 - 2022 гг. По суровости климата на территории северной строительно-климатической зоны выделены подзоны с суровыми, наименее суровыми и наиболее суровыми условиями по следующим показателям: абсолютная минимальная температура воздуха, температура наиболее холодных суток и наиболее холодной пятидневки обеспеченностью 0,98 и 0,92, сумма средних суточных температур за отопительный период (таблица Б.1) .». Документ: СП 131.13330.2025. Строк: 9. Источник: HTML-таблица 24. Значения доступны для машиночитаемых запросов после проверки схемы.",
+      "table_kind": "normative",
+      "path": "tables/tб-1.json",
+      "schema": "tables/tб-1.schema.json",
+      "review_status": "machine_checked",
+      "row_count": 10,
+      "cell_count": 50,
+      "sha256": "376c64622cfb0cce5c8f68b1a64a8c6f56611b2835ab3c7505fa018688cfcc85",
+      "clause_id": "Par68255"
+    }
+  ],
+  "clauses": [
+    {
+      "clause_id": "Par55",
+      "number": null,
+      "title": "5 Климатические параметры холодного периода года",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par55",
+      "tables": [
+        {
+          "table_id": "SP131-2025:T5.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par11198",
+      "number": null,
+      "title": "Климатические параметры теплого периода года",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par11198",
+      "tables": [
+        {
+          "table_id": "SP131-2025:T6.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par18467",
+      "number": null,
+      "title": "Средняя месячная и годовая температура воздуха, °C",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par18467",
+      "tables": [
+        {
+          "table_id": "SP131-2025:T7.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par26284",
+      "number": null,
+      "title": "8 Максимальная суточная амплитуда температуры воздуха в июле",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par26284",
+      "tables": [
+        {
+          "table_id": "SP131-2025:T8.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par26457",
+      "number": null,
+      "title": "9 Средняя и максимальная суточная амплитуда температуры наружного воздуха",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par26457",
+      "tables": [
+        {
+          "table_id": "SP131-2025:T9.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par40340",
+      "number": null,
+      "title": "10 Средняя месячная и годовая сумма осадков",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par40340",
+      "tables": [
+        {
+          "table_id": "SP131-2025:T10.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par48161",
+      "number": null,
+      "title": "11 Среднее месячное и годовое парциальное давление водяного пара",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par48161",
+      "tables": [
+        {
+          "table_id": "SP131-2025:T11.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par55987",
+      "number": null,
+      "title": "Средняя месячная и годовая скорость ветра, м/с",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par55987",
+      "tables": [
+        {
+          "table_id": "SP131-2025:T12.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par63804",
+      "number": null,
+      "title": "13 Суммарная солнечная радиация (прямая и рассеянная)",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par63804",
+      "tables": [
+        {
+          "table_id": "SP131-2025:T13.1",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP131-2025:T13.2",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par64507",
+      "number": null,
+      "title": "14 Суточный ход рассеянной (числитель) и суммарной (знаменатель) освещенности горизонтальной поверхности",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par64507",
+      "tables": [
+        {
+          "table_id": "SP131-2025:T14.1",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP131-2025:H012",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP131-2025:H013",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP131-2025:H014",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP131-2025:H015",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP131-2025:H016",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP131-2025:H017",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP131-2025:H018",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP131-2025:H019",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par67600",
+      "number": null,
+      "title": "15 Высота солнца над горизонтом",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par67600",
+      "tables": [
+        {
+          "table_id": "SP131-2025:T15.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par67829",
+      "number": null,
+      "title": "16 Климатические параметры для проектирования отопления, вентиляции, кондиционирования и холодоснабжения",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par67829",
+      "tables": [
+        {
+          "table_id": "SP131-2025:T16.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par67876",
+      "number": null,
+      "title": "Удельная энтальпия, кДж/кг, и влагосодержание",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par67876",
+      "tables": [
+        {
+          "table_id": "SP131-2025:T16.2",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par68041",
+      "number": null,
+      "title": "Климатические критерии районов для строительства",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par68041",
+      "tables": [
+        {
+          "table_id": "SP131-2025:TА.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par68255",
+      "number": null,
+      "title": "Таблица Б.1",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par68255",
+      "tables": [
+        {
+          "table_id": "SP131-2025:TБ.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    }
+  ],
+  "coverage": {
+    "html_tables": 24,
+    "normative_tables": 24,
+    "layout_tables": 0,
+    "errors": 0
+  }
+}

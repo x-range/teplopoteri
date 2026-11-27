@@ -1,0 +1,1137 @@
+{
+  "schema_version": "1.0",
+  "table_id": "SP50-2024:TК.1",
+  "document_id": "SP50-2024",
+  "number": "К.1",
+  "title": "К.3 Удельная теплозащитная характеристика здания рассчитывается по формуле (Ж.1) : Детали расчета сведены в таблицу К.1.",
+  "description": "Таблица К.1 «К.3 Удельная теплозащитная характеристика здания рассчитывается по формуле (Ж.1) : Детали расчета сведены в таблицу К.1.». Документ: СП 50.13330.2024. Строк: 16. Источник: HTML-таблица 42. Значения доступны для машиночитаемых запросов после проверки схемы.",
+  "table_kind": "normative",
+  "applicability": "Применять с учётом описания, примечаний и пункта документа.",
+  "source": {
+    "document_url": "https://meganorm.ru/mega_doc/norm/pasport_forma/0/sp_50_13330_2024_svod_pravil_teplovaya_zashchita_zdaniy.html",
+    "html_table_index": 42,
+    "md": "references/normatives/sp-50-13330-2024.md",
+    "pdf": "references/normatives/pdf/sp-50-13330-2024.pdf",
+    "anchor": "Par2792",
+    "clause_title": "Таблица К.1"
+  },
+  "columns": [
+    {
+      "id": "c001",
+      "title": "Наименование фрагмента",
+      "type": "string"
+    },
+    {
+      "id": "c002",
+      "title": "n t , i",
+      "type": "string"
+    },
+    {
+      "id": "c003",
+      "title": "A ф, i , м 2",
+      "type": "string"
+    },
+    {
+      "id": "c004",
+      "title": ", (м 2 ·°C)/Вт",
+      "type": "string"
+    },
+    {
+      "id": "c005",
+      "title": ", Вт/°C",
+      "type": "string"
+    },
+    {
+      "id": "c006",
+      "title": "%",
+      "type": "string"
+    }
+  ],
+  "header_rows": [
+    1
+  ],
+  "rows": [
+    {
+      "row_id": "r001",
+      "source_row": 1,
+      "description": "Наименование фрагмента n t , i A ф, i , м 2 , (м 2 ·°C)/Вт , Вт/°C %",
+      "values": {
+        "c001": "Наименование фрагмента",
+        "c002": "n t , i",
+        "c003": "A ф, i , м 2",
+        "c004": ", (м 2 ·°C)/Вт",
+        "c005": ", Вт/°C",
+        "c006": "%"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Наименование фрагмента",
+          "value": "Наименование фрагмента",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "n t , i",
+          "value": "n t , i",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "A ф, i , м 2",
+          "value": "A ф, i , м 2",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": ", (м 2 ·°C)/Вт",
+          "value": ", (м 2 ·°C)/Вт",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": ", Вт/°C",
+          "value": ", Вт/°C",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "%",
+          "value": "%",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r002",
+      "source_row": 2,
+      "description": "Навесная фасадная система с основанием из керамзитобетона 1 3406 3,16 1078 16,9",
+      "values": {
+        "c001": "Навесная фасадная система с основанием из керамзитобетона",
+        "c002": 1,
+        "c003": 3406,
+        "c004": 3.16,
+        "c005": 1078,
+        "c006": 16.9
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Навесная фасадная система с основанием из керамзитобетона",
+          "value": "Навесная фасадная система с основанием из керамзитобетона",
+          "value_type": "string",
+          "row_span": 2,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "1",
+          "value": 1,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "3406",
+          "value": 3406,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "3,16",
+          "value": 3.16,
+          "value_type": "number",
+          "row_span": 2,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "1078",
+          "value": 1078,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "16,9",
+          "value": 16.9,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r003",
+      "source_row": 3,
+      "description": "0,913 503 145 2,3",
+      "values": {
+        "c001": 0.913,
+        "c002": 503,
+        "c003": 145,
+        "c004": 2.3
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "0,913",
+          "value": 0.913,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "503",
+          "value": 503,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "145",
+          "value": 145,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "2,3",
+          "value": 2.3,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r004",
+      "source_row": 4,
+      "description": "Навесная фасадная система с основанием из железобетона 1 608 3,34 182 2,8",
+      "values": {
+        "c001": "Навесная фасадная система с основанием из железобетона",
+        "c002": 1,
+        "c003": 608,
+        "c004": 3.34,
+        "c005": 182,
+        "c006": 2.8
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Навесная фасадная система с основанием из железобетона",
+          "value": "Навесная фасадная система с основанием из железобетона",
+          "value_type": "string",
+          "row_span": 2,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "1",
+          "value": 1,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "608",
+          "value": 608,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "3,34",
+          "value": 3.34,
+          "value_type": "number",
+          "row_span": 2,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "182",
+          "value": 182,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "2,8",
+          "value": 2.8,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r005",
+      "source_row": 5,
+      "description": "0,913 336 92 1,4",
+      "values": {
+        "c001": 0.913,
+        "c002": 336,
+        "c003": 92,
+        "c004": 1.4
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "0,913",
+          "value": 0.913,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "336",
+          "value": 336,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "92",
+          "value": 92,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "1,4",
+          "value": 1.4,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r006",
+      "source_row": 6,
+      "description": "Трехслойная стена по кладке из керамзитобетона 1 1783 3,19 559 8,8",
+      "values": {
+        "c001": "Трехслойная стена по кладке из керамзитобетона",
+        "c002": 1,
+        "c003": 1783,
+        "c004": 3.19,
+        "c005": 559,
+        "c006": 8.8
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Трехслойная стена по кладке из керамзитобетона",
+          "value": "Трехслойная стена по кладке из керамзитобетона",
+          "value_type": "string",
+          "row_span": 2,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "1",
+          "value": 1,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "1783",
+          "value": 1783,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "3,19",
+          "value": 3.19,
+          "value_type": "number",
+          "row_span": 2,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "559",
+          "value": 559,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "8,8",
+          "value": 8.8,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r007",
+      "source_row": 7,
+      "description": "0,913 55 16 0,3",
+      "values": {
+        "c001": 0.913,
+        "c002": 55,
+        "c003": 16,
+        "c004": 0.3
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "0,913",
+          "value": 0.913,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "55",
+          "value": 55,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "16",
+          "value": 16,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "0,3",
+          "value": 0.3,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r008",
+      "source_row": 8,
+      "description": "Трехслойная стена по монолитному железобетону 1 447 3,42 131 2,1",
+      "values": {
+        "c001": "Трехслойная стена по монолитному железобетону",
+        "c002": 1,
+        "c003": 447,
+        "c004": 3.42,
+        "c005": 131,
+        "c006": 2.1
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Трехслойная стена по монолитному железобетону",
+          "value": "Трехслойная стена по монолитному железобетону",
+          "value_type": "string",
+          "row_span": 2,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "1",
+          "value": 1,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "447",
+          "value": 447,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "3,42",
+          "value": 3.42,
+          "value_type": "number",
+          "row_span": 2,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "131",
+          "value": 131,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "2,1",
+          "value": 2.1,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r009",
+      "source_row": 9,
+      "description": "0,913 130 35 0,5",
+      "values": {
+        "c001": 0.913,
+        "c002": 130,
+        "c003": 35,
+        "c004": 0.5
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "0,913",
+          "value": 0.913,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "130",
+          "value": 130,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "35",
+          "value": 35,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "0,5",
+          "value": 0.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r010",
+      "source_row": 10,
+      "description": "Эксплуатируемая кровля 0,913 1296 5,55 213 3,3",
+      "values": {
+        "c001": "Эксплуатируемая кровля",
+        "c002": 0.913,
+        "c003": 1296,
+        "c004": 5.55,
+        "c005": 213,
+        "c006": 3.3
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Эксплуатируемая кровля",
+          "value": "Эксплуатируемая кровля",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,913",
+          "value": 0.913,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "1296",
+          "value": 1296,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "5,55",
+          "value": 5.55,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "213",
+          "value": 213,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "3,3",
+          "value": 3.3,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r011",
+      "source_row": 11,
+      "description": "Совмещенное кровельное покрытие 0,913 339 4,48 69 1,1",
+      "values": {
+        "c001": "Совмещенное кровельное покрытие",
+        "c002": 0.913,
+        "c003": 339,
+        "c004": 4.48,
+        "c005": 69,
+        "c006": 1.1
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Совмещенное кровельное покрытие",
+          "value": "Совмещенное кровельное покрытие",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,913",
+          "value": 0.913,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "339",
+          "value": 339,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "4,48",
+          "value": 4.48,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "69",
+          "value": 69,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "1,1",
+          "value": 1.1,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r012",
+      "source_row": 12,
+      "description": "Перекрытие над подвалом 0,519 1550 1,32 609 9,5",
+      "values": {
+        "c001": "Перекрытие над подвалом",
+        "c002": 0.519,
+        "c003": 1550,
+        "c004": 1.32,
+        "c005": 609,
+        "c006": 9.5
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Перекрытие над подвалом",
+          "value": "Перекрытие над подвалом",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,519",
+          "value": 0.519,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "1550",
+          "value": 1550,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "1,32",
+          "value": 1.32,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "609",
+          "value": 609,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "9,5",
+          "value": 9.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r013",
+      "source_row": 13,
+      "description": "Перекрытие над проездом 1 85 4,86 17 0,3",
+      "values": {
+        "c001": "Перекрытие над проездом",
+        "c002": 1,
+        "c003": 85,
+        "c004": 4.86,
+        "c005": 17,
+        "c006": 0.3
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Перекрытие над проездом",
+          "value": "Перекрытие над проездом",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "1",
+          "value": 1,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "85",
+          "value": 85,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "4,86",
+          "value": 4.86,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "17",
+          "value": 17,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "0,3",
+          "value": 0.3,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r014",
+      "source_row": 14,
+      "description": "Окна 1 1383 0,56 2470 38,7",
+      "values": {
+        "c001": "Окна",
+        "c002": 1,
+        "c003": 1383,
+        "c004": 0.56,
+        "c005": 2470,
+        "c006": 38.7
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Окна",
+          "value": "Окна",
+          "value_type": "string",
+          "row_span": 2,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "1",
+          "value": 1,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "1383",
+          "value": 1383,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "0,56",
+          "value": 0.56,
+          "value_type": "number",
+          "row_span": 2,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "2470",
+          "value": 2470,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "38,7",
+          "value": 38.7,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r015",
+      "source_row": 15,
+      "description": "0,913 430 701 11,0",
+      "values": {
+        "c001": 0.913,
+        "c002": 430,
+        "c003": 701,
+        "c004": 11.0
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "0,913",
+          "value": 0.913,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "430",
+          "value": 430,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "701",
+          "value": 701,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "11,0",
+          "value": 11.0,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r016",
+      "source_row": 16,
+      "description": "Входные двери 0,913 64 0,83 70 1,1",
+      "values": {
+        "c001": "Входные двери",
+        "c002": 0.913,
+        "c003": 64,
+        "c004": 0.83,
+        "c005": 70,
+        "c006": 1.1
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Входные двери",
+          "value": "Входные двери",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,913",
+          "value": 0.913,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "64",
+          "value": 64,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "0,83",
+          "value": 0.83,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "70",
+          "value": 70,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "1,1",
+          "value": 1.1,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r017",
+      "source_row": 17,
+      "description": "Сумма - 12415 - 6387 100",
+      "values": {
+        "c001": "Сумма",
+        "c002": null,
+        "c003": 12415,
+        "c004": null,
+        "c005": 6387,
+        "c006": 100
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Сумма",
+          "value": "Сумма",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "12415",
+          "value": 12415,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "6387",
+          "value": 6387,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "100",
+          "value": 100,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review_status": "machine_checked",
+  "review": {
+    "method": "Структурная выгрузка HTML и автоматическая проверка схемы",
+    "checked_at": "2026-11-27",
+    "source_cell_count": 92,
+    "extracted_cell_count": 92
+  },
+  "schema": "tables/tк-1.schema.json"
+}

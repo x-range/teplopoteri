@@ -1,0 +1,131 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.teplopoteri/SP60-2020/SP60-2020:H024.schema.json",
+  "title": "[14] Федеральный закон от 30 декабря 2020 г. N 492-ФЗ \"О биологической безопасности в Российской Федерации\" (позиция введена Изменением N 3 , утв. Приказом Минстроя России от 31.05.2024 N 365/пр)",
+  "description": "Таблица без номера «[14] Федеральный закон от 30 декабря 2020 г. N 492-ФЗ \"О биологической безопасности в Российской Федерации\" (позиция введена Изменением N 3 , утв. Приказом Минстроя России от 31.05.2024 N 365/пр)». Документ: СП 60.13330.2020. Строк: 1. Источник: HTML-таблица 24. Значения доступны для машиночитаемых запросов после проверки схемы.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "table_id",
+    "document_id",
+    "table_kind",
+    "columns",
+    "rows",
+    "review_status"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "table_id": {
+      "const": "SP60-2020:H024"
+    },
+    "document_id": {
+      "const": "SP60-2020"
+    },
+    "number": {
+      "const": null
+    },
+    "title": {
+      "const": "[14] Федеральный закон от 30 декабря 2020 г. N 492-ФЗ \"О биологической безопасности в Российской Федерации\" (позиция введена Изменением N 3 , утв. Приказом Минстроя России от 31.05.2024 N 365/пр)"
+    },
+    "description": {
+      "type": "string",
+      "minLength": 20
+    },
+    "table_kind": {
+      "const": "normative"
+    },
+    "columns": {
+      "type": "array",
+      "minItems": 1
+    },
+    "header_rows": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 1
+      }
+    },
+    "rows": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "row_id",
+          "source_row",
+          "values",
+          "cells"
+        ],
+        "properties": {
+          "row_id": {
+            "enum": [
+              "r001",
+              "r002"
+            ]
+          },
+          "source_row": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "description": {
+            "type": "string"
+          },
+          "values": {
+            "type": "object",
+            "properties": {
+              "c001": {
+                "type": [
+                  "number",
+                  "integer",
+                  "string",
+                  "boolean",
+                  "null"
+                ]
+              },
+              "c002": {
+                "type": [
+                  "number",
+                  "integer",
+                  "string",
+                  "boolean",
+                  "null"
+                ]
+              }
+            },
+            "additionalProperties": false
+          },
+          "cells": {
+            "type": "array"
+          }
+        }
+      }
+    },
+    "review_status": {
+      "enum": [
+        "machine_checked",
+        "reviewed"
+      ]
+    },
+    "source": {
+      "type": "object"
+    },
+    "notes": {
+      "type": "array"
+    },
+    "applicability": {
+      "type": "string"
+    },
+    "continuation_possible": {
+      "type": "boolean"
+    },
+    "review": {
+      "type": "object"
+    },
+    "schema": {
+      "type": "string"
+    }
+  }
+}

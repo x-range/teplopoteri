@@ -1,0 +1,6464 @@
+{
+  "schema_version": "1.0",
+  "table_id": "SP131-2025:T13.2",
+  "document_id": "SP131-2025",
+  "number": "13.2",
+  "title": "Суммарная солнечная радиация (прямая и рассеянная) на вертикальную поверхность при безоблачном небе, МДж/м 2",
+  "description": "Таблица 13.2 «Суммарная солнечная радиация (прямая и рассеянная) на вертикальную поверхность при безоблачном небе, МДж/м 2». Документ: СП 131.13330.2025. Строк: 74. Источник: HTML-таблица 10. Значения доступны для машиночитаемых запросов после проверки схемы.",
+  "table_kind": "normative",
+  "applicability": "Применять с учётом описания, примечаний и пункта документа.",
+  "source": {
+    "document_url": "https://meganorm.ru/mega_doc/norm_update_01112025/pravila/0/sp_131_13330_2025_svod_pravil_stroitelnaya_klimatologiya.html",
+    "html_table_index": 10,
+    "md": "references/normatives/sp-131-13330-2025.md",
+    "pdf": "references/normatives/pdf/sp-131-13330-2025.pdf",
+    "anchor": "Par63804",
+    "clause_title": "13 Суммарная солнечная радиация (прямая и рассеянная)"
+  },
+  "columns": [
+    {
+      "id": "c001",
+      "title": "Ориентация",
+      "type": "string"
+    },
+    {
+      "id": "c002",
+      "title": "Географическая широта, градус с.ш.",
+      "type": "string"
+    },
+    {
+      "id": "c003",
+      "title": "Столбец 3",
+      "type": "string"
+    },
+    {
+      "id": "c004",
+      "title": "Столбец 4",
+      "type": "string"
+    },
+    {
+      "id": "c005",
+      "title": "Столбец 5",
+      "type": "string"
+    },
+    {
+      "id": "c006",
+      "title": "Столбец 6",
+      "type": "string"
+    },
+    {
+      "id": "c007",
+      "title": "Столбец 7",
+      "type": "string"
+    },
+    {
+      "id": "c008",
+      "title": "Столбец 8",
+      "type": "string"
+    },
+    {
+      "id": "c009",
+      "title": "Столбец 9",
+      "type": "string"
+    }
+  ],
+  "header_rows": [
+    1
+  ],
+  "rows": [
+    {
+      "row_id": "r001",
+      "source_row": 1,
+      "description": "Ориентация Географическая широта, градус с.ш.",
+      "values": {
+        "c001": "Ориентация",
+        "c002": "Географическая широта, градус с.ш."
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Ориентация",
+          "value": "Ориентация",
+          "value_type": "string",
+          "row_span": 2,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Географическая широта, градус с.ш.",
+          "value": "Географическая широта, градус с.ш.",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 8
+        }
+      ]
+    },
+    {
+      "row_id": "r002",
+      "source_row": 2,
+      "description": "40 44 48 52 56 60 64 68",
+      "values": {
+        "c001": 40,
+        "c002": 44,
+        "c003": 48,
+        "c004": 52,
+        "c005": 56,
+        "c006": 60,
+        "c007": 64,
+        "c008": 68
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "40",
+          "value": 40,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "44",
+          "value": 44,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "48",
+          "value": 48,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "52",
+          "value": 52,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "56",
+          "value": 56,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "60",
+          "value": 60,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "64",
+          "value": 64,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "68",
+          "value": 68,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r003",
+      "source_row": 3,
+      "description": "1 2 3 4 5 6 7 8 9",
+      "values": {
+        "c001": 1,
+        "c002": 2,
+        "c003": 3,
+        "c004": 4,
+        "c005": 5,
+        "c006": 6,
+        "c007": 7,
+        "c008": 8,
+        "c009": 9
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "1",
+          "value": 1,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "2",
+          "value": 2,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "3",
+          "value": 3,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "4",
+          "value": 4,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "5",
+          "value": 5,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "6",
+          "value": 6,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "7",
+          "value": 7,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "8",
+          "value": 8,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "9",
+          "value": 9,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r004",
+      "source_row": 4,
+      "description": "Январь",
+      "values": {
+        "c001": "Январь"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Январь",
+          "value": "Январь",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 9
+        }
+      ]
+    },
+    {
+      "row_id": "r005",
+      "source_row": 5,
+      "description": "С 120 105 90 74 57 39 20 -",
+      "values": {
+        "c001": "С",
+        "c002": 120,
+        "c003": 105,
+        "c004": 90,
+        "c005": 74,
+        "c006": 57,
+        "c007": 39,
+        "c008": 20,
+        "c009": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "С",
+          "value": "С",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "120",
+          "value": 120,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "105",
+          "value": 105,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "90",
+          "value": 90,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "74",
+          "value": 74,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "57",
+          "value": 57,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "39",
+          "value": 39,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "20",
+          "value": 20,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r006",
+      "source_row": 6,
+      "description": "СВ/СЗ 125 109 92 75 57 39 20 -",
+      "values": {
+        "c001": "СВ/СЗ",
+        "c002": 125,
+        "c003": 109,
+        "c004": 92,
+        "c005": 75,
+        "c006": 57,
+        "c007": 39,
+        "c008": 20,
+        "c009": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "СВ/СЗ",
+          "value": "СВ/СЗ",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "125",
+          "value": 125,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "109",
+          "value": 109,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "92",
+          "value": 92,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "75",
+          "value": 75,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "57",
+          "value": 57,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "39",
+          "value": 39,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "20",
+          "value": 20,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r007",
+      "source_row": 7,
+      "description": "В/З 255 223 189 142 100 61 27 -",
+      "values": {
+        "c001": "В/З",
+        "c002": 255,
+        "c003": 223,
+        "c004": 189,
+        "c005": 142,
+        "c006": 100,
+        "c007": 61,
+        "c008": 27,
+        "c009": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "В/З",
+          "value": "В/З",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "255",
+          "value": 255,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "223",
+          "value": 223,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "189",
+          "value": 189,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "142",
+          "value": 142,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "100",
+          "value": 100,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "61",
+          "value": 61,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "27",
+          "value": 27,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r008",
+      "source_row": 8,
+      "description": "ЮВ/ЮЗ 453 467 413 340 259 170 72 -",
+      "values": {
+        "c001": "ЮВ/ЮЗ",
+        "c002": 453,
+        "c003": 467,
+        "c004": 413,
+        "c005": 340,
+        "c006": 259,
+        "c007": 170,
+        "c008": 72,
+        "c009": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "ЮВ/ЮЗ",
+          "value": "ЮВ/ЮЗ",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "453",
+          "value": 453,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "467",
+          "value": 467,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "413",
+          "value": 413,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "340",
+          "value": 340,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "259",
+          "value": 259,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "170",
+          "value": 170,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "72",
+          "value": 72,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r009",
+      "source_row": 9,
+      "description": "Ю 675 655 576 472 358 232 95 -",
+      "values": {
+        "c001": "Ю",
+        "c002": 675,
+        "c003": 655,
+        "c004": 576,
+        "c005": 472,
+        "c006": 358,
+        "c007": 232,
+        "c008": 95,
+        "c009": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Ю",
+          "value": "Ю",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "675",
+          "value": 675,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "655",
+          "value": 655,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "576",
+          "value": 576,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "472",
+          "value": 472,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "358",
+          "value": 358,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "232",
+          "value": 232,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "95",
+          "value": 95,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r010",
+      "source_row": 10,
+      "description": "Февраль",
+      "values": {
+        "c001": "Февраль"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Февраль",
+          "value": "Февраль",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 9
+        }
+      ]
+    },
+    {
+      "row_id": "r011",
+      "source_row": 11,
+      "description": "С 129 128 126 119 108 92 72 47",
+      "values": {
+        "c001": "С",
+        "c002": 129,
+        "c003": 128,
+        "c004": 126,
+        "c005": 119,
+        "c006": 108,
+        "c007": 92,
+        "c008": 72,
+        "c009": 47
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "С",
+          "value": "С",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "129",
+          "value": 129,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "128",
+          "value": 128,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "126",
+          "value": 126,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "119",
+          "value": 119,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "108",
+          "value": 108,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "92",
+          "value": 92,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "72",
+          "value": 72,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "47",
+          "value": 47,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r012",
+      "source_row": 12,
+      "description": "СВ/СЗ 147 146 140 130 116 97 75 49",
+      "values": {
+        "c001": "СВ/СЗ",
+        "c002": 147,
+        "c003": 146,
+        "c004": 140,
+        "c005": 130,
+        "c006": 116,
+        "c007": 97,
+        "c008": 75,
+        "c009": 49
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "СВ/СЗ",
+          "value": "СВ/СЗ",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "147",
+          "value": 147,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "146",
+          "value": 146,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "140",
+          "value": 140,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "130",
+          "value": 130,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "116",
+          "value": 116,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "97",
+          "value": 97,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "75",
+          "value": 75,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "49",
+          "value": 49,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r013",
+      "source_row": 13,
+      "description": "В/З 308 284 264 245 222 190 146 85",
+      "values": {
+        "c001": "В/З",
+        "c002": 308,
+        "c003": 284,
+        "c004": 264,
+        "c005": 245,
+        "c006": 222,
+        "c007": 190,
+        "c008": 146,
+        "c009": 85
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "В/З",
+          "value": "В/З",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "308",
+          "value": 308,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "284",
+          "value": 284,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "264",
+          "value": 264,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "245",
+          "value": 245,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "222",
+          "value": 222,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "190",
+          "value": 190,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "146",
+          "value": 146,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "85",
+          "value": 85,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r014",
+      "source_row": 14,
+      "description": "ЮВ/ЮЗ 455 454 453 444 415 365 295 205",
+      "values": {
+        "c001": "ЮВ/ЮЗ",
+        "c002": 455,
+        "c003": 454,
+        "c004": 453,
+        "c005": 444,
+        "c006": 415,
+        "c007": 365,
+        "c008": 295,
+        "c009": 205
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "ЮВ/ЮЗ",
+          "value": "ЮВ/ЮЗ",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "455",
+          "value": 455,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "454",
+          "value": 454,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "453",
+          "value": 453,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "444",
+          "value": 444,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "415",
+          "value": 415,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "365",
+          "value": 365,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "295",
+          "value": 295,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "205",
+          "value": 205,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r015",
+      "source_row": 15,
+      "description": "Ю 660 650 589 563 529 470 387 279",
+      "values": {
+        "c001": "Ю",
+        "c002": 660,
+        "c003": 650,
+        "c004": 589,
+        "c005": 563,
+        "c006": 529,
+        "c007": 470,
+        "c008": 387,
+        "c009": 279
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Ю",
+          "value": "Ю",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "660",
+          "value": 660,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "650",
+          "value": 650,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "589",
+          "value": 589,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "563",
+          "value": 563,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "529",
+          "value": 529,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "470",
+          "value": 470,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "387",
+          "value": 387,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "279",
+          "value": 279,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r016",
+      "source_row": 16,
+      "description": "Март",
+      "values": {
+        "c001": "Март"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Март",
+          "value": "Март",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 9
+        }
+      ]
+    },
+    {
+      "row_id": "r017",
+      "source_row": 17,
+      "description": "С 154 155 162 175 183 183 181 175",
+      "values": {
+        "c001": "С",
+        "c002": 154,
+        "c003": 155,
+        "c004": 162,
+        "c005": 175,
+        "c006": 183,
+        "c007": 183,
+        "c008": 181,
+        "c009": 175
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "С",
+          "value": "С",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "154",
+          "value": 154,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "155",
+          "value": 155,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "162",
+          "value": 162,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "175",
+          "value": 175,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "183",
+          "value": 183,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "183",
+          "value": 183,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "181",
+          "value": 181,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "175",
+          "value": 175,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r018",
+      "source_row": 18,
+      "description": "СВ/СЗ 190 206 221 235 240 236 222 198",
+      "values": {
+        "c001": "СВ/СЗ",
+        "c002": 190,
+        "c003": 206,
+        "c004": 221,
+        "c005": 235,
+        "c006": 240,
+        "c007": 236,
+        "c008": 222,
+        "c009": 198
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "СВ/СЗ",
+          "value": "СВ/СЗ",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "190",
+          "value": 190,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "206",
+          "value": 206,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "221",
+          "value": 221,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "235",
+          "value": 235,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "240",
+          "value": 240,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "236",
+          "value": 236,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "222",
+          "value": 222,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "198",
+          "value": 198,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r019",
+      "source_row": 19,
+      "description": "В/З 438 436 432 430 410 391 372 353",
+      "values": {
+        "c001": "В/З",
+        "c002": 438,
+        "c003": 436,
+        "c004": 432,
+        "c005": 430,
+        "c006": 410,
+        "c007": 391,
+        "c008": 372,
+        "c009": 353
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "В/З",
+          "value": "В/З",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "438",
+          "value": 438,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "436",
+          "value": 436,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "432",
+          "value": 432,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "430",
+          "value": 430,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "410",
+          "value": 410,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "391",
+          "value": 391,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "372",
+          "value": 372,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "353",
+          "value": 353,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r020",
+      "source_row": 20,
+      "description": "ЮВ/ЮЗ 520 534 580 609 623 620 601 566",
+      "values": {
+        "c001": "ЮВ/ЮЗ",
+        "c002": 520,
+        "c003": 534,
+        "c004": 580,
+        "c005": 609,
+        "c006": 623,
+        "c007": 620,
+        "c008": 601,
+        "c009": 566
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "ЮВ/ЮЗ",
+          "value": "ЮВ/ЮЗ",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "520",
+          "value": 520,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "534",
+          "value": 534,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "580",
+          "value": 580,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "609",
+          "value": 609,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "623",
+          "value": 623,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "620",
+          "value": 620,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "601",
+          "value": 601,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "566",
+          "value": 566,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r021",
+      "source_row": 21,
+      "description": "Ю 640 650 681 705 733 744 737 721",
+      "values": {
+        "c001": "Ю",
+        "c002": 640,
+        "c003": 650,
+        "c004": 681,
+        "c005": 705,
+        "c006": 733,
+        "c007": 744,
+        "c008": 737,
+        "c009": 721
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Ю",
+          "value": "Ю",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "640",
+          "value": 640,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "650",
+          "value": 650,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "681",
+          "value": 681,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "705",
+          "value": 705,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "733",
+          "value": 733,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "744",
+          "value": 744,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "737",
+          "value": 737,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "721",
+          "value": 721,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r022",
+      "source_row": 22,
+      "description": "Апрель",
+      "values": {
+        "c001": "Апрель"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Апрель",
+          "value": "Апрель",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 9
+        }
+      ]
+    },
+    {
+      "row_id": "r023",
+      "source_row": 23,
+      "description": "С 189 191 192 204 220 250 282 330",
+      "values": {
+        "c001": "С",
+        "c002": 189,
+        "c003": 191,
+        "c004": 192,
+        "c005": 204,
+        "c006": 220,
+        "c007": 250,
+        "c008": 282,
+        "c009": 330
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "С",
+          "value": "С",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "189",
+          "value": 189,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "191",
+          "value": 191,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "192",
+          "value": 192,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "204",
+          "value": 204,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "220",
+          "value": 220,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "250",
+          "value": 250,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "282",
+          "value": 282,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "330",
+          "value": 330,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r024",
+      "source_row": 24,
+      "description": "СВ/СЗ 259 260 270 287 312 340 370 402",
+      "values": {
+        "c001": "СВ/СЗ",
+        "c002": 259,
+        "c003": 260,
+        "c004": 270,
+        "c005": 287,
+        "c006": 312,
+        "c007": 340,
+        "c008": 370,
+        "c009": 402
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "СВ/СЗ",
+          "value": "СВ/СЗ",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "259",
+          "value": 259,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "260",
+          "value": 260,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "270",
+          "value": 270,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "287",
+          "value": 287,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "312",
+          "value": 312,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "340",
+          "value": 340,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "370",
+          "value": 370,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "402",
+          "value": 402,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r025",
+      "source_row": 25,
+      "description": "В/З 443 450 465 472 503 531 556 579",
+      "values": {
+        "c001": "В/З",
+        "c002": 443,
+        "c003": 450,
+        "c004": 465,
+        "c005": 472,
+        "c006": 503,
+        "c007": 531,
+        "c008": 556,
+        "c009": 579
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "В/З",
+          "value": "В/З",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "443",
+          "value": 443,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "450",
+          "value": 450,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "465",
+          "value": 465,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "472",
+          "value": 472,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "503",
+          "value": 503,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "531",
+          "value": 531,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "556",
+          "value": 556,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "579",
+          "value": 579,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r026",
+      "source_row": 26,
+      "description": "ЮВ/ЮЗ 510 525 568 604 652 693 727 755",
+      "values": {
+        "c001": "ЮВ/ЮЗ",
+        "c002": 510,
+        "c003": 525,
+        "c004": 568,
+        "c005": 604,
+        "c006": 652,
+        "c007": 693,
+        "c008": 727,
+        "c009": 755
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "ЮВ/ЮЗ",
+          "value": "ЮВ/ЮЗ",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "510",
+          "value": 510,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "525",
+          "value": 525,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "568",
+          "value": 568,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "604",
+          "value": 604,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "652",
+          "value": 652,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "693",
+          "value": 693,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "727",
+          "value": 727,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "755",
+          "value": 755,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r027",
+      "source_row": 27,
+      "description": "Ю 480 520 536 600 661 720 775 800",
+      "values": {
+        "c001": "Ю",
+        "c002": 480,
+        "c003": 520,
+        "c004": 536,
+        "c005": 600,
+        "c006": 661,
+        "c007": 720,
+        "c008": 775,
+        "c009": 800
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Ю",
+          "value": "Ю",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "480",
+          "value": 480,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "520",
+          "value": 520,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "536",
+          "value": 536,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "600",
+          "value": 600,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "661",
+          "value": 661,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "720",
+          "value": 720,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "775",
+          "value": 775,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "800",
+          "value": 800,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r028",
+      "source_row": 28,
+      "description": "Май",
+      "values": {
+        "c001": "Май"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Май",
+          "value": "Май",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 9
+        }
+      ]
+    },
+    {
+      "row_id": "r029",
+      "source_row": 29,
+      "description": "С 215 217 222 228 238 274 320 390",
+      "values": {
+        "c001": "С",
+        "c002": 215,
+        "c003": 217,
+        "c004": 222,
+        "c005": 228,
+        "c006": 238,
+        "c007": 274,
+        "c008": 320,
+        "c009": 390
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "С",
+          "value": "С",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "215",
+          "value": 215,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "217",
+          "value": 217,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "222",
+          "value": 222,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "228",
+          "value": 228,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "238",
+          "value": 238,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "274",
+          "value": 274,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "320",
+          "value": 320,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "390",
+          "value": 390,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r030",
+      "source_row": 30,
+      "description": "СВ/СЗ 342 343 349 349 366 401 452 520",
+      "values": {
+        "c001": "СВ/СЗ",
+        "c002": 342,
+        "c003": 343,
+        "c004": 349,
+        "c005": 349,
+        "c006": 366,
+        "c007": 401,
+        "c008": 452,
+        "c009": 520
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "СВ/СЗ",
+          "value": "СВ/СЗ",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "342",
+          "value": 342,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "343",
+          "value": 343,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "349",
+          "value": 349,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "349",
+          "value": 349,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "366",
+          "value": 366,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "401",
+          "value": 401,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "452",
+          "value": 452,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "520",
+          "value": 520,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r031",
+      "source_row": 31,
+      "description": "В/З 462 470 492 515 540 577 626 688",
+      "values": {
+        "c001": "В/З",
+        "c002": 462,
+        "c003": 470,
+        "c004": 492,
+        "c005": 515,
+        "c006": 540,
+        "c007": 577,
+        "c008": 626,
+        "c009": 688
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "В/З",
+          "value": "В/З",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "462",
+          "value": 462,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "470",
+          "value": 470,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "492",
+          "value": 492,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "515",
+          "value": 515,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "540",
+          "value": 540,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "577",
+          "value": 577,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "626",
+          "value": 626,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "688",
+          "value": 688,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r032",
+      "source_row": 32,
+      "description": "ЮВ/ЮЗ 500 525 533 556 593 644 709 789",
+      "values": {
+        "c001": "ЮВ/ЮЗ",
+        "c002": 500,
+        "c003": 525,
+        "c004": 533,
+        "c005": 556,
+        "c006": 593,
+        "c007": 644,
+        "c008": 709,
+        "c009": 789
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "ЮВ/ЮЗ",
+          "value": "ЮВ/ЮЗ",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "500",
+          "value": 500,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "525",
+          "value": 525,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "533",
+          "value": 533,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "556",
+          "value": 556,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "593",
+          "value": 593,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "644",
+          "value": 644,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "709",
+          "value": 709,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "789",
+          "value": 789,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r033",
+      "source_row": 33,
+      "description": "Ю 427 440 459 494 545 612 695 790",
+      "values": {
+        "c001": "Ю",
+        "c002": 427,
+        "c003": 440,
+        "c004": 459,
+        "c005": 494,
+        "c006": 545,
+        "c007": 612,
+        "c008": 695,
+        "c009": 790
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Ю",
+          "value": "Ю",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "427",
+          "value": 427,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "440",
+          "value": 440,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "459",
+          "value": 459,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "494",
+          "value": 494,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "545",
+          "value": 545,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "612",
+          "value": 612,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "695",
+          "value": 695,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "790",
+          "value": 790,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r034",
+      "source_row": 34,
+      "description": "Июнь",
+      "values": {
+        "c001": "Июнь"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Июнь",
+          "value": "Июнь",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 9
+        }
+      ]
+    },
+    {
+      "row_id": "r035",
+      "source_row": 35,
+      "description": "С 225 231 237 237 246 274 336 444",
+      "values": {
+        "c001": "С",
+        "c002": 225,
+        "c003": 231,
+        "c004": 237,
+        "c005": 237,
+        "c006": 246,
+        "c007": 274,
+        "c008": 336,
+        "c009": 444
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "С",
+          "value": "С",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "225",
+          "value": 225,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "231",
+          "value": 231,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "237",
+          "value": 237,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "237",
+          "value": 237,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "246",
+          "value": 246,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "274",
+          "value": 274,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "336",
+          "value": 336,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "444",
+          "value": 444,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r036",
+      "source_row": 36,
+      "description": "СВ/СЗ 419 391 376 375 388 414 455 510",
+      "values": {
+        "c001": "СВ/СЗ",
+        "c002": 419,
+        "c003": 391,
+        "c004": 376,
+        "c005": 375,
+        "c006": 388,
+        "c007": 414,
+        "c008": 455,
+        "c009": 510
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "СВ/СЗ",
+          "value": "СВ/СЗ",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "419",
+          "value": 419,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "391",
+          "value": 391,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "376",
+          "value": 376,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "375",
+          "value": 375,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "388",
+          "value": 388,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "414",
+          "value": 414,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "455",
+          "value": 455,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "510",
+          "value": 510,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r037",
+      "source_row": 37,
+      "description": "В/З 480 489 504 524 551 583 621 665",
+      "values": {
+        "c001": "В/З",
+        "c002": 480,
+        "c003": 489,
+        "c004": 504,
+        "c005": 524,
+        "c006": 551,
+        "c007": 583,
+        "c008": 621,
+        "c009": 665
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "В/З",
+          "value": "В/З",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "480",
+          "value": 480,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "489",
+          "value": 489,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "504",
+          "value": 504,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "524",
+          "value": 524,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "551",
+          "value": 551,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "583",
+          "value": 583,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "621",
+          "value": 621,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "665",
+          "value": 665,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r038",
+      "source_row": 38,
+      "description": "ЮВ/ЮЗ 455 473 503 529 571 614 658 704",
+      "values": {
+        "c001": "ЮВ/ЮЗ",
+        "c002": 455,
+        "c003": 473,
+        "c004": 503,
+        "c005": 529,
+        "c006": 571,
+        "c007": 614,
+        "c008": 658,
+        "c009": 704
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "ЮВ/ЮЗ",
+          "value": "ЮВ/ЮЗ",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "455",
+          "value": 455,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "473",
+          "value": 473,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "503",
+          "value": 503,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "529",
+          "value": 529,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "571",
+          "value": 571,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "614",
+          "value": 614,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "658",
+          "value": 658,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "704",
+          "value": 704,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r039",
+      "source_row": 39,
+      "description": "Ю 350 357 397 440 489 544 606 673",
+      "values": {
+        "c001": "Ю",
+        "c002": 350,
+        "c003": 357,
+        "c004": 397,
+        "c005": 440,
+        "c006": 489,
+        "c007": 544,
+        "c008": 606,
+        "c009": 673
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Ю",
+          "value": "Ю",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "350",
+          "value": 350,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "357",
+          "value": 357,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "397",
+          "value": 397,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "440",
+          "value": 440,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "489",
+          "value": 489,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "544",
+          "value": 544,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "606",
+          "value": 606,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "673",
+          "value": 673,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r040",
+      "source_row": 40,
+      "description": "Июль",
+      "values": {
+        "c001": "Июль"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Июль",
+          "value": "Июль",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 9
+        }
+      ]
+    },
+    {
+      "row_id": "r041",
+      "source_row": 41,
+      "description": "С 213 214 220 220 224 244 292 378",
+      "values": {
+        "c001": "С",
+        "c002": 213,
+        "c003": 214,
+        "c004": 220,
+        "c005": 220,
+        "c006": 224,
+        "c007": 244,
+        "c008": 292,
+        "c009": 378
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "С",
+          "value": "С",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "213",
+          "value": 213,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "214",
+          "value": 214,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "220",
+          "value": 220,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "220",
+          "value": 220,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "224",
+          "value": 224,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "244",
+          "value": 244,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "292",
+          "value": 292,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "378",
+          "value": 378,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r042",
+      "source_row": 42,
+      "description": "СВ/СЗ 358 354 357 355 366 391 429 480",
+      "values": {
+        "c001": "СВ/СЗ",
+        "c002": 358,
+        "c003": 354,
+        "c004": 357,
+        "c005": 355,
+        "c006": 366,
+        "c007": 391,
+        "c008": 429,
+        "c009": 480
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "СВ/СЗ",
+          "value": "СВ/СЗ",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "358",
+          "value": 358,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "354",
+          "value": 354,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "357",
+          "value": 357,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "355",
+          "value": 355,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "366",
+          "value": 366,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "391",
+          "value": 391,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "429",
+          "value": 429,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "480",
+          "value": 480,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r043",
+      "source_row": 43,
+      "description": "В/З 496 498 505 518 535 558 587 621",
+      "values": {
+        "c001": "В/З",
+        "c002": 496,
+        "c003": 498,
+        "c004": 505,
+        "c005": 518,
+        "c006": 535,
+        "c007": 558,
+        "c008": 587,
+        "c009": 621
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "В/З",
+          "value": "В/З",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "496",
+          "value": 496,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "498",
+          "value": 498,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "505",
+          "value": 505,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "518",
+          "value": 518,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "535",
+          "value": 535,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "558",
+          "value": 558,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "587",
+          "value": 587,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "621",
+          "value": 621,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r044",
+      "source_row": 44,
+      "description": "ЮВ/ЮЗ 461 480 504 532 564 601 642 687",
+      "values": {
+        "c001": "ЮВ/ЮЗ",
+        "c002": 461,
+        "c003": 480,
+        "c004": 504,
+        "c005": 532,
+        "c006": 564,
+        "c007": 601,
+        "c008": 642,
+        "c009": 687
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "ЮВ/ЮЗ",
+          "value": "ЮВ/ЮЗ",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "461",
+          "value": 461,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "480",
+          "value": 480,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "504",
+          "value": 504,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "532",
+          "value": 532,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "564",
+          "value": 564,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "601",
+          "value": 601,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "642",
+          "value": 642,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "687",
+          "value": 687,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r045",
+      "source_row": 45,
+      "description": "Ю 361 388 421 460 506 559 618 684",
+      "values": {
+        "c001": "Ю",
+        "c002": 361,
+        "c003": 388,
+        "c004": 421,
+        "c005": 460,
+        "c006": 506,
+        "c007": 559,
+        "c008": 618,
+        "c009": 684
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Ю",
+          "value": "Ю",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "361",
+          "value": 361,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "388",
+          "value": 388,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "421",
+          "value": 421,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "460",
+          "value": 460,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "506",
+          "value": 506,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "559",
+          "value": 559,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "618",
+          "value": 618,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "684",
+          "value": 684,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r046",
+      "source_row": 46,
+      "description": "Август",
+      "values": {
+        "c001": "Август"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Август",
+          "value": "Август",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 9
+        }
+      ]
+    },
+    {
+      "row_id": "r047",
+      "source_row": 47,
+      "description": "С 143 144 146 152 157 166 176 187",
+      "values": {
+        "c001": "С",
+        "c002": 143,
+        "c003": 144,
+        "c004": 146,
+        "c005": 152,
+        "c006": 157,
+        "c007": 166,
+        "c008": 176,
+        "c009": 187
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "С",
+          "value": "С",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "143",
+          "value": 143,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "144",
+          "value": 144,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "146",
+          "value": 146,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "152",
+          "value": 152,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "157",
+          "value": 157,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "166",
+          "value": 166,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "176",
+          "value": 176,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "187",
+          "value": 187,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r048",
+      "source_row": 48,
+      "description": "СВ/СЗ 269 269 269 270 272 277 287 302",
+      "values": {
+        "c001": "СВ/СЗ",
+        "c002": 269,
+        "c003": 269,
+        "c004": 269,
+        "c005": 270,
+        "c006": 272,
+        "c007": 277,
+        "c008": 287,
+        "c009": 302
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "СВ/СЗ",
+          "value": "СВ/СЗ",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "269",
+          "value": 269,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "269",
+          "value": 269,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "269",
+          "value": 269,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "270",
+          "value": 270,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "272",
+          "value": 272,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "277",
+          "value": 277,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "287",
+          "value": 287,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "302",
+          "value": 302,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r049",
+      "source_row": 49,
+      "description": "В/З 432 434 438 443 449 456 465 474",
+      "values": {
+        "c001": "В/З",
+        "c002": 432,
+        "c003": 434,
+        "c004": 438,
+        "c005": 443,
+        "c006": 449,
+        "c007": 456,
+        "c008": 465,
+        "c009": 474
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "В/З",
+          "value": "В/З",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "432",
+          "value": 432,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "434",
+          "value": 434,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "438",
+          "value": 438,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "443",
+          "value": 443,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "449",
+          "value": 449,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "456",
+          "value": 456,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "465",
+          "value": 465,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "474",
+          "value": 474,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r050",
+      "source_row": 50,
+      "description": "ЮВ/ЮЗ 484 497 513 531 551 573 598 625",
+      "values": {
+        "c001": "ЮВ/ЮЗ",
+        "c002": 484,
+        "c003": 497,
+        "c004": 513,
+        "c005": 531,
+        "c006": 551,
+        "c007": 573,
+        "c008": 598,
+        "c009": 625
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "ЮВ/ЮЗ",
+          "value": "ЮВ/ЮЗ",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "484",
+          "value": 484,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "497",
+          "value": 497,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "513",
+          "value": 513,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "531",
+          "value": 531,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "551",
+          "value": 551,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "573",
+          "value": 573,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "598",
+          "value": 598,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "625",
+          "value": 625,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r051",
+      "source_row": 51,
+      "description": "Ю 420 455 490 525 560 596 632 668",
+      "values": {
+        "c001": "Ю",
+        "c002": 420,
+        "c003": 455,
+        "c004": 490,
+        "c005": 525,
+        "c006": 560,
+        "c007": 596,
+        "c008": 632,
+        "c009": 668
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Ю",
+          "value": "Ю",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "420",
+          "value": 420,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "455",
+          "value": 455,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "490",
+          "value": 490,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "525",
+          "value": 525,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "560",
+          "value": 560,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "596",
+          "value": 596,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "632",
+          "value": 632,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "668",
+          "value": 668,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r052",
+      "source_row": 52,
+      "description": "Сентябрь",
+      "values": {
+        "c001": "Сентябрь"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Сентябрь",
+          "value": "Сентябрь",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 9
+        }
+      ]
+    },
+    {
+      "row_id": "r053",
+      "source_row": 53,
+      "description": "С 109 108 104 99 94 89 85 80",
+      "values": {
+        "c001": "С",
+        "c002": 109,
+        "c003": 108,
+        "c004": 104,
+        "c005": 99,
+        "c006": 94,
+        "c007": 89,
+        "c008": 85,
+        "c009": 80
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "С",
+          "value": "С",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "109",
+          "value": 109,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "108",
+          "value": 108,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "104",
+          "value": 104,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "99",
+          "value": 99,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "94",
+          "value": 94,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "89",
+          "value": 89,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "85",
+          "value": 85,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "80",
+          "value": 80,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r054",
+      "source_row": 54,
+      "description": "СВ/СЗ 205 192 180 171 162 155 150 145",
+      "values": {
+        "c001": "СВ/СЗ",
+        "c002": 205,
+        "c003": 192,
+        "c004": 180,
+        "c005": 171,
+        "c006": 162,
+        "c007": 155,
+        "c008": 150,
+        "c009": 145
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "СВ/СЗ",
+          "value": "СВ/СЗ",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "205",
+          "value": 205,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "192",
+          "value": 192,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "180",
+          "value": 180,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "171",
+          "value": 171,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "162",
+          "value": 162,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "155",
+          "value": 155,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "150",
+          "value": 150,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "145",
+          "value": 145,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r055",
+      "source_row": 55,
+      "description": "В/З 358 360 360 357 351 343 332 318",
+      "values": {
+        "c001": "В/З",
+        "c002": 358,
+        "c003": 360,
+        "c004": 360,
+        "c005": 357,
+        "c006": 351,
+        "c007": 343,
+        "c008": 332,
+        "c009": 318
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "В/З",
+          "value": "В/З",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "358",
+          "value": 358,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "360",
+          "value": 360,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "360",
+          "value": 360,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "357",
+          "value": 357,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "351",
+          "value": 351,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "343",
+          "value": 343,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "332",
+          "value": 332,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "318",
+          "value": 318,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r056",
+      "source_row": 56,
+      "description": "ЮВ/ЮЗ 479 484 503 520 533 543 550 554",
+      "values": {
+        "c001": "ЮВ/ЮЗ",
+        "c002": 479,
+        "c003": 484,
+        "c004": 503,
+        "c005": 520,
+        "c006": 533,
+        "c007": 543,
+        "c008": 550,
+        "c009": 554
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "ЮВ/ЮЗ",
+          "value": "ЮВ/ЮЗ",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "479",
+          "value": 479,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "484",
+          "value": 484,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "503",
+          "value": 503,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "520",
+          "value": 520,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "533",
+          "value": 533,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "543",
+          "value": 543,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "550",
+          "value": 550,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "554",
+          "value": 554,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r057",
+      "source_row": 57,
+      "description": "Ю 510 530 550 571 592 614 636 659",
+      "values": {
+        "c001": "Ю",
+        "c002": 510,
+        "c003": 530,
+        "c004": 550,
+        "c005": 571,
+        "c006": 592,
+        "c007": 614,
+        "c008": 636,
+        "c009": 659
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Ю",
+          "value": "Ю",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "510",
+          "value": 510,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "530",
+          "value": 530,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "550",
+          "value": 550,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "571",
+          "value": 571,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "592",
+          "value": 592,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "614",
+          "value": 614,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "636",
+          "value": 636,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "659",
+          "value": 659,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r058",
+      "source_row": 58,
+      "description": "Октябрь",
+      "values": {
+        "c001": "Октябрь"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Октябрь",
+          "value": "Октябрь",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 9
+        }
+      ]
+    },
+    {
+      "row_id": "r059",
+      "source_row": 59,
+      "description": "С 86 85 84 85 83 78 71 62",
+      "values": {
+        "c001": "С",
+        "c002": 86,
+        "c003": 85,
+        "c004": 84,
+        "c005": 85,
+        "c006": 83,
+        "c007": 78,
+        "c008": 71,
+        "c009": 62
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "С",
+          "value": "С",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "86",
+          "value": 86,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "85",
+          "value": 85,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "84",
+          "value": 84,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "85",
+          "value": 85,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "83",
+          "value": 83,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "78",
+          "value": 78,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "71",
+          "value": 71,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "62",
+          "value": 62,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r060",
+      "source_row": 60,
+      "description": "СВ/СЗ 116 116 114 110 104 95 84 70",
+      "values": {
+        "c001": "СВ/СЗ",
+        "c002": 116,
+        "c003": 116,
+        "c004": 114,
+        "c005": 110,
+        "c006": 104,
+        "c007": 95,
+        "c008": 84,
+        "c009": 70
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "СВ/СЗ",
+          "value": "СВ/СЗ",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "116",
+          "value": 116,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "116",
+          "value": 116,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "114",
+          "value": 114,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "110",
+          "value": 110,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "104",
+          "value": 104,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "95",
+          "value": 95,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "84",
+          "value": 84,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "70",
+          "value": 70,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r061",
+      "source_row": 61,
+      "description": "В/З 301 291 277 260 240 217 191 161",
+      "values": {
+        "c001": "В/З",
+        "c002": 301,
+        "c003": 291,
+        "c004": 277,
+        "c005": 260,
+        "c006": 240,
+        "c007": 217,
+        "c008": 191,
+        "c009": 161
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "В/З",
+          "value": "В/З",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "301",
+          "value": 301,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "291",
+          "value": 291,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "277",
+          "value": 277,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "260",
+          "value": 260,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "240",
+          "value": 240,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "217",
+          "value": 217,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "191",
+          "value": 191,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "161",
+          "value": 161,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r062",
+      "source_row": 62,
+      "description": "ЮВ/ЮЗ 480 490 499 499 485 459 419 365",
+      "values": {
+        "c001": "ЮВ/ЮЗ",
+        "c002": 480,
+        "c003": 490,
+        "c004": 499,
+        "c005": 499,
+        "c006": 485,
+        "c007": 459,
+        "c008": 419,
+        "c009": 365
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "ЮВ/ЮЗ",
+          "value": "ЮВ/ЮЗ",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "480",
+          "value": 480,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "490",
+          "value": 490,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "499",
+          "value": 499,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "499",
+          "value": 499,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "485",
+          "value": 485,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "459",
+          "value": 459,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "419",
+          "value": 419,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "365",
+          "value": 365,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r063",
+      "source_row": 63,
+      "description": "Ю 624 623 621 612 593 562 521 469",
+      "values": {
+        "c001": "Ю",
+        "c002": 624,
+        "c003": 623,
+        "c004": 621,
+        "c005": 612,
+        "c006": 593,
+        "c007": 562,
+        "c008": 521,
+        "c009": 469
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Ю",
+          "value": "Ю",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "624",
+          "value": 624,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "623",
+          "value": 623,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "621",
+          "value": 621,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "612",
+          "value": 612,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "593",
+          "value": 593,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "562",
+          "value": 562,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "521",
+          "value": 521,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "469",
+          "value": 469,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r064",
+      "source_row": 64,
+      "description": "Ноябрь",
+      "values": {
+        "c001": "Ноябрь"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Ноябрь",
+          "value": "Ноябрь",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 9
+        }
+      ]
+    },
+    {
+      "row_id": "r065",
+      "source_row": 65,
+      "description": "С 79 78 74 68 59 47 33 11",
+      "values": {
+        "c001": "С",
+        "c002": 79,
+        "c003": 78,
+        "c004": 74,
+        "c005": 68,
+        "c006": 59,
+        "c007": 47,
+        "c008": 33,
+        "c009": 11
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "С",
+          "value": "С",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "79",
+          "value": 79,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "78",
+          "value": 78,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "74",
+          "value": 74,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "68",
+          "value": 68,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "59",
+          "value": 59,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "47",
+          "value": 47,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "33",
+          "value": 33,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "11",
+          "value": 11,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r066",
+      "source_row": 66,
+      "description": "СВ/СЗ 88 85 79 71 61 48 34 13",
+      "values": {
+        "c001": "СВ/СЗ",
+        "c002": 88,
+        "c003": 85,
+        "c004": 79,
+        "c005": 71,
+        "c006": 61,
+        "c007": 48,
+        "c008": 34,
+        "c009": 13
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "СВ/СЗ",
+          "value": "СВ/СЗ",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "88",
+          "value": 88,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "85",
+          "value": 85,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "79",
+          "value": 79,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "71",
+          "value": 71,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "61",
+          "value": 61,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "48",
+          "value": 48,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "34",
+          "value": 34,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "13",
+          "value": 13,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r067",
+      "source_row": 67,
+      "description": "В/З 230 210 187 160 128 92 53 14",
+      "values": {
+        "c001": "В/З",
+        "c002": 230,
+        "c003": 210,
+        "c004": 187,
+        "c005": 160,
+        "c006": 128,
+        "c007": 92,
+        "c008": 53,
+        "c009": 14
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "В/З",
+          "value": "В/З",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "230",
+          "value": 230,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "210",
+          "value": 210,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "187",
+          "value": 187,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "160",
+          "value": 160,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "128",
+          "value": 128,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "92",
+          "value": 92,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "53",
+          "value": 53,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "14",
+          "value": 14,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r068",
+      "source_row": 68,
+      "description": "ЮВ/ЮЗ 415 412 396 375 323 242 131 26",
+      "values": {
+        "c001": "ЮВ/ЮЗ",
+        "c002": 415,
+        "c003": 412,
+        "c004": 396,
+        "c005": 375,
+        "c006": 323,
+        "c007": 242,
+        "c008": 131,
+        "c009": 26
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "ЮВ/ЮЗ",
+          "value": "ЮВ/ЮЗ",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "415",
+          "value": 415,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "412",
+          "value": 412,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "396",
+          "value": 396,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "375",
+          "value": 375,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "323",
+          "value": 323,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "242",
+          "value": 242,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "131",
+          "value": 131,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "26",
+          "value": 26,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r069",
+      "source_row": 69,
+      "description": "Ю 636 617 542 509 436 324 171 32",
+      "values": {
+        "c001": "Ю",
+        "c002": 636,
+        "c003": 617,
+        "c004": 542,
+        "c005": 509,
+        "c006": 436,
+        "c007": 324,
+        "c008": 171,
+        "c009": 32
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Ю",
+          "value": "Ю",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "636",
+          "value": 636,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "617",
+          "value": 617,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "542",
+          "value": 542,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "509",
+          "value": 509,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "436",
+          "value": 436,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "324",
+          "value": 324,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "171",
+          "value": 171,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "32",
+          "value": 32,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r070",
+      "source_row": 70,
+      "description": "Декабрь",
+      "values": {
+        "c001": "Декабрь"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Декабрь",
+          "value": "Декабрь",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 9
+        }
+      ]
+    },
+    {
+      "row_id": "r071",
+      "source_row": 71,
+      "description": "С 78 76 71 56 40 20 4 -",
+      "values": {
+        "c001": "С",
+        "c002": 78,
+        "c003": 76,
+        "c004": 71,
+        "c005": 56,
+        "c006": 40,
+        "c007": 20,
+        "c008": 4,
+        "c009": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "С",
+          "value": "С",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "78",
+          "value": 78,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "76",
+          "value": 76,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "71",
+          "value": 71,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "56",
+          "value": 56,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "40",
+          "value": 40,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "20",
+          "value": 20,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "4",
+          "value": 4,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r072",
+      "source_row": 72,
+      "description": "СВ/СЗ 86 83 76 62 44 25 8 -",
+      "values": {
+        "c001": "СВ/СЗ",
+        "c002": 86,
+        "c003": 83,
+        "c004": 76,
+        "c005": 62,
+        "c006": 44,
+        "c007": 25,
+        "c008": 8,
+        "c009": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "СВ/СЗ",
+          "value": "СВ/СЗ",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "86",
+          "value": 86,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "83",
+          "value": 83,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "76",
+          "value": 76,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "62",
+          "value": 62,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "44",
+          "value": 44,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "25",
+          "value": 25,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "8",
+          "value": 8,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r073",
+      "source_row": 73,
+      "description": "В/З 188 187 173 132 81 34 10 -",
+      "values": {
+        "c001": "В/З",
+        "c002": 188,
+        "c003": 187,
+        "c004": 173,
+        "c005": 132,
+        "c006": 81,
+        "c007": 34,
+        "c008": 10,
+        "c009": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "В/З",
+          "value": "В/З",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "188",
+          "value": 188,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "187",
+          "value": 187,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "173",
+          "value": 173,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "132",
+          "value": 132,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "81",
+          "value": 81,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "34",
+          "value": 34,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "10",
+          "value": 10,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r074",
+      "source_row": 74,
+      "description": "ЮВ/ЮЗ 410 409 370 282 194 116 40 -",
+      "values": {
+        "c001": "ЮВ/ЮЗ",
+        "c002": 410,
+        "c003": 409,
+        "c004": 370,
+        "c005": 282,
+        "c006": 194,
+        "c007": 116,
+        "c008": 40,
+        "c009": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "ЮВ/ЮЗ",
+          "value": "ЮВ/ЮЗ",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "410",
+          "value": 410,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "409",
+          "value": 409,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "370",
+          "value": 370,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "282",
+          "value": 282,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "194",
+          "value": 194,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "116",
+          "value": 116,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "40",
+          "value": 40,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r075",
+      "source_row": 75,
+      "description": "Ю 650 609 497 380 260 141 22 -",
+      "values": {
+        "c001": "Ю",
+        "c002": 650,
+        "c003": 609,
+        "c004": 497,
+        "c005": 380,
+        "c006": 260,
+        "c007": 141,
+        "c008": 22,
+        "c009": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Ю",
+          "value": "Ю",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "650",
+          "value": 650,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "609",
+          "value": 609,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "497",
+          "value": 497,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "380",
+          "value": 380,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "260",
+          "value": 260,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "141",
+          "value": 141,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "22",
+          "value": 22,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review_status": "machine_checked",
+  "review": {
+    "method": "Структурная выгрузка HTML и автоматическая проверка схемы",
+    "checked_at": "2026-11-27",
+    "source_cell_count": 571,
+    "extracted_cell_count": 571
+  },
+  "schema": "tables/t13-2.schema.json"
+}

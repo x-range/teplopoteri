@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "source": {
+    "document_id": "SP60-2020",
+    "document": "СП 60.13330.2020 «Отопление, вентиляция и кондиционирование воздуха»",
+    "clauses": ["А.3", "А.5", "формулы А.5-А.7"],
+    "url": "https://base.garant.ru/400536193/10ed0f917186039eb157d3ba4f962ee5/",
+    "checked_at": "2026-11-26"
+  },
+  "specific_heat_kj_kgk": 1.0,
+  "hour_conversion_w": 0.28,
+  "density_numerator": 353.0,
+  "density_temperature_offset_c": 273.0,
+  "density_formula": "rho = 353 / (273 + t)"
+}

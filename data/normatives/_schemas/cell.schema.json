@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.teplopoteri/cell.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "column_id",
+    "source_column",
+    "text",
+    "value",
+    "value_type",
+    "row_span",
+    "col_span"
+  ],
+  "properties": {
+    "column_id": {
+      "type": "string"
+    },
+    "source_column": {
+      "type": "string",
+      "pattern": "^c[0-9]{3}$"
+    },
+    "text": {
+      "type": "string"
+    },
+    "value": {
+      "type": [
+        "number",
+        "integer",
+        "string",
+        "boolean",
+        "null"
+      ]
+    },
+    "value_type": {
+      "enum": [
+        "number",
+        "integer",
+        "string",
+        "boolean",
+        "empty",
+        "not_applicable"
+      ]
+    },
+    "row_span": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "col_span": {
+      "type": "integer",
+      "minimum": 1
+    }
+  }
+}

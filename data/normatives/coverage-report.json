@@ -1,0 +1,40 @@
+{
+  "generated_at": "2026-11-27",
+  "documents": [
+    {
+      "document_id": "SP50-2024",
+      "html_tables": 46,
+      "normative_tables": 41,
+      "layout_tables": 5,
+      "errors": 0
+    },
+    {
+      "document_id": "SP60-2020",
+      "html_tables": 24,
+      "normative_tables": 19,
+      "layout_tables": 5,
+      "errors": 0
+    },
+    {
+      "document_id": "SP131-2025",
+      "html_tables": 24,
+      "normative_tables": 24,
+      "layout_tables": 0,
+      "errors": 0
+    },
+    {
+      "document_id": "SP230-2015",
+      "html_tables": 200,
+      "normative_tables": 197,
+      "layout_tables": 3,
+      "errors": 0
+    }
+  ],
+  "totals": {
+    "tables": 294,
+    "normative": 281,
+    "layout": 13,
+    "cells": 70314,
+    "errors": 0
+  }
+}

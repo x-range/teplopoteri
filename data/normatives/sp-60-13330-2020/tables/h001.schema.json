@@ -1,0 +1,148 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.teplopoteri/SP60-2020/SP60-2020:H001.schema.json",
+  "title": "Heating, ventilation and air conditioning СП 60.13330.2020",
+  "description": "Таблица без номера «Heating, ventilation and air conditioning СП 60.13330.2020». Документ: СП 60.13330.2020. Строк: 0. Источник: HTML-таблица 1. Оформительская таблица, не предназначена для расчётных запросов.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "table_id",
+    "document_id",
+    "table_kind",
+    "columns",
+    "rows",
+    "review_status"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "table_id": {
+      "const": "SP60-2020:H001"
+    },
+    "document_id": {
+      "const": "SP60-2020"
+    },
+    "number": {
+      "const": null
+    },
+    "title": {
+      "const": "Heating, ventilation and air conditioning СП 60.13330.2020"
+    },
+    "description": {
+      "type": "string",
+      "minLength": 20
+    },
+    "table_kind": {
+      "const": "layout"
+    },
+    "columns": {
+      "type": "array",
+      "minItems": 1
+    },
+    "header_rows": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 1
+      }
+    },
+    "rows": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "row_id",
+          "source_row",
+          "values",
+          "cells"
+        ],
+        "properties": {
+          "row_id": {
+            "enum": [
+              "r001"
+            ]
+          },
+          "source_row": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "description": {
+            "type": "string"
+          },
+          "values": {
+            "type": "object",
+            "properties": {
+              "c001": {
+                "type": [
+                  "number",
+                  "integer",
+                  "string",
+                  "boolean",
+                  "null"
+                ]
+              },
+              "c002": {
+                "type": [
+                  "number",
+                  "integer",
+                  "string",
+                  "boolean",
+                  "null"
+                ]
+              },
+              "c003": {
+                "type": [
+                  "number",
+                  "integer",
+                  "string",
+                  "boolean",
+                  "null"
+                ]
+              },
+              "c004": {
+                "type": [
+                  "number",
+                  "integer",
+                  "string",
+                  "boolean",
+                  "null"
+                ]
+              }
+            },
+            "additionalProperties": false
+          },
+          "cells": {
+            "type": "array"
+          }
+        }
+      }
+    },
+    "review_status": {
+      "enum": [
+        "machine_checked",
+        "reviewed"
+      ]
+    },
+    "source": {
+      "type": "object"
+    },
+    "notes": {
+      "type": "array"
+    },
+    "applicability": {
+      "type": "string"
+    },
+    "continuation_possible": {
+      "type": "boolean"
+    },
+    "review": {
+      "type": "object"
+    },
+    "schema": {
+      "type": "string"
+    }
+  }
+}

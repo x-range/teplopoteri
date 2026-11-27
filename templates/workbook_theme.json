@@ -1,0 +1,17 @@
+{
+  "font": "Aptos",
+  "colors": {
+    "navy": "#17324D",
+    "blue": "#23618E",
+    "teal": "#16857B",
+    "light_blue": "#EAF3F8",
+    "light_teal": "#E9F6F3",
+    "input": "#FFF6D8",
+    "normative": "#F0F2F5",
+    "warning": "#FFF0E0",
+    "error": "#FDE8E7",
+    "white": "#FFFFFF",
+    "text": "#243444",
+    "muted": "#657789"
+  }
+}

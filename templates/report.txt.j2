@@ -1,0 +1,57 @@
+РАСЧЁТ ТЕПЛОВЫХ ПОТЕРЬ
+{{ result.project.name }}
+{% if result.project.address %}{{ result.project.address }}
+{% endif %}
+Методика: {{ result.method.name }}
+Проверка формул: {{ result.verification.status }} — {{ result.verification.message }}
+
+ИТОГО
+Нагрузка: {{ result.summary.total_heat_w|round(1) }} Вт ({{ result.summary.total_heat_kw|round(4) }} кВт)
+Трансмиссия: {{ result.summary.transmission_heat_w|round(1) }} Вт
+Вентиляция: {{ result.summary.ventilation_heat_w|round(1) }} Вт
+Инфильтрация: {{ result.summary.infiltration_heat_w|round(1) }} Вт
+Нагрев материалов: {{ result.summary.material_heating_w|round(1) }} Вт
+Бытовые поступления (вычитаются): {{ result.summary.internal_gains_w|round(1) }} Вт
+
+{% if report_detail == 'summary' %}Методика: {{ result.method.name }}; {{ result.method.formula_A1 }}. Полная ведомость находится в XLSX.
+{% endif %}
+{% if report_detail != 'summary' %}ФОРМУЛЫ
+{% for key, formula in result.method.items() if key.startswith('formula_') %}{{ formula }}
+{% endfor %}
+ПОМЕЩЕНИЯ
+{% for room in result.rooms %}{{ room.id }} | {{ room.name }} | {{ room.category_name }} | площадь {{ room.area_m2|round(2) }} м² | t {{ room.indoor_temp_c|round(1) }} °C
+  Трансмиссия {{ room.transmission_heat_w|round(1) }} Вт; вентиляция {{ room.ventilation_heat_w|round(1) }} Вт; инфильтрация {{ room.infiltration_heat_w|round(1) }} Вт; материалы {{ room.material_heating_w|round(1) }} Вт; бытовые поступления {{ room.internal_gains_w|round(1) }} Вт
+  ИТОГО {{ room.total_heat_w|round(1) }} Вт
+{% endfor %}
+КОНСТРУКЦИИ
+{% for item in result.constructions %}{{ item.id }} | {{ item.name }} | Rпр {{ item.r_reduced|round(4) }} м²·°C/Вт | {{ item.source }}
+{% for layer in item.layers %}  Слой {{ layer.number }}: {{ layer.material_name }}, δ {{ layer.thickness_m }} м, λ {{ layer.lambda_w_mk }}, R {{ layer.resistance|round(4) }}; {{ layer.source }}
+{% endfor %}{% endfor %}
+ОГРАЖДЕНИЯ
+{% for row in result.enclosures %}{{ row.id }} / {{ row.room_id }} | {{ row.name }} | нетто {{ row.net_area_m2|round(2) }} м² | Rпр {{ row.r_reduced|round(4) }} | Δt {{ row.delta_t|round(2) }} °C | Q {{ row.heat_loss_w|round(1) }} Вт
+{% endfor %}
+ПРОЁМЫ
+{% for row in result.openings %}{{ row.id }} / {{ row.enclosure_id }} | {{ row.name }} | площадь {{ row.area_m2|round(2) }} м² | Rпр {{ row.r_reduced|round(4) }} | Q {{ row.heat_loss_w|round(1) }} Вт
+{% endfor %}
+{% endif %}
+{% if report_detail == 'full' %}НАГРУЗКИ ПО СЕКЦИЯМ И ЭТАЖАМ
+{% for label, groups in [('Секция', result.by_section), ('Этаж', result.by_floor)] %}{% for row in groups %}{{ label }} {{ row.name }} | помещений {{ row.room_count }} | площадь {{ row.area_m2|round(2) }} м² | итого {{ row.total_heat_w|round(1) }} Вт
+{% endfor %}{% endfor %}
+ПРОВЕРКА
+{{ result.verification.status }} — {{ result.verification.message }}
+{% if dxf_report %}DXF: {{ dxf_report.source_file }}; {{ dxf_report.units }}; {{ dxf_report.status }}
+{% for warning in dxf_report.warnings %}- {{ warning }}
+{% endfor %}{% endif %}
+{% endif %}
+НОРМАТИВНЫЕ ИСТОЧНИКИ
+{% for document in documents %}{{ document.designation }} — {{ document.title }}. {{ document.get('url', document.reference) }}
+{% endfor %}
+ПРЕДУПРЕЖДЕНИЯ
+{% if result.warnings %}{% for warning in result.warnings %}- {{ warning }}
+{% endfor %}{% else %}- Отсутствуют
+{% endif %}
+ДОПУЩЕНИЯ
+{% if report_detail == 'full' %}{% for item in assumptions %}- {{ item.path }}: {{ item.reference }}
+{% endfor %}{% else %}Явных допущений: {{ assumptions|length }}. Полный перечень находится в XLSX.
+{% endif %}
+Проверка исходных данных, действующих редакций и применимости методики остаётся обязанностью специалиста.

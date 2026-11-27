@@ -1,0 +1,1976 @@
+{
+  "schema_version": "1.0",
+  "table_id": "SP50-2024:TЕ.1",
+  "document_id": "SP50-2024",
+  "number": "Е.1",
+  "title": "Коэффициент поглощения солнечной радиации материалом наружной поверхности ограждающей конструкции",
+  "description": "Таблица Е.1 «Коэффициент поглощения солнечной радиации материалом наружной поверхности ограждающей конструкции». Документ: СП 50.13330.2024. Строк: 52. Источник: HTML-таблица 35. Значения доступны для машиночитаемых запросов после проверки схемы.",
+  "table_kind": "normative",
+  "applicability": "Применять с учётом описания, примечаний и пункта документа.",
+  "source": {
+    "document_url": "https://meganorm.ru/mega_doc/norm/pasport_forma/0/sp_50_13330_2024_svod_pravil_teplovaya_zashchita_zdaniy.html",
+    "html_table_index": 35,
+    "md": "references/normatives/sp-50-13330-2024.md",
+    "pdf": "references/normatives/pdf/sp-50-13330-2024.pdf",
+    "anchor": "Par2207",
+    "clause_title": "Коэффициент поглощения солнечной радиации"
+  },
+  "columns": [
+    {
+      "id": "c001",
+      "title": "N п.п.",
+      "type": "string"
+    },
+    {
+      "id": "c002",
+      "title": "Цвет (наиболее близкий оттенок)",
+      "type": "string"
+    },
+    {
+      "id": "c003",
+      "title": "Коэффициент поглощения солнечной радиации",
+      "type": "string"
+    }
+  ],
+  "header_rows": [
+    1
+  ],
+  "rows": [
+    {
+      "row_id": "r001",
+      "source_row": 1,
+      "description": "N п.п. Цвет (наиболее близкий оттенок) Коэффициент поглощения солнечной радиации",
+      "values": {
+        "c001": "N п.п.",
+        "c002": "Цвет (наиболее близкий оттенок)",
+        "c003": "Коэффициент поглощения солнечной радиации"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "N п.п.",
+          "value": "N п.п.",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Цвет (наиболее близкий оттенок)",
+          "value": "Цвет (наиболее близкий оттенок)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Коэффициент поглощения солнечной радиации",
+          "value": "Коэффициент поглощения солнечной радиации",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r002",
+      "source_row": 2,
+      "description": "Фасадная штукатурка для СФТК",
+      "values": {
+        "c001": "Фасадная штукатурка для СФТК"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Фасадная штукатурка для СФТК",
+          "value": "Фасадная штукатурка для СФТК",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 3
+        }
+      ]
+    },
+    {
+      "row_id": "r003",
+      "source_row": 3,
+      "description": "1 Розовый 0,4",
+      "values": {
+        "c001": 1,
+        "c002": "Розовый",
+        "c003": 0.4
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "1",
+          "value": 1,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Розовый",
+          "value": "Розовый",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,4",
+          "value": 0.4,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r004",
+      "source_row": 4,
+      "description": "2 Желтый 0,3",
+      "values": {
+        "c001": 2,
+        "c002": "Желтый",
+        "c003": 0.3
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "2",
+          "value": 2,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Желтый",
+          "value": "Желтый",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,3",
+          "value": 0.3,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r005",
+      "source_row": 5,
+      "description": "3 Голубой 0,4",
+      "values": {
+        "c001": 3,
+        "c002": "Голубой",
+        "c003": 0.4
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "3",
+          "value": 3,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Голубой",
+          "value": "Голубой",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,4",
+          "value": 0.4,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r006",
+      "source_row": 6,
+      "description": "4 Белый 0,1",
+      "values": {
+        "c001": 4,
+        "c002": "Белый",
+        "c003": 0.1
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "4",
+          "value": 4,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Белый",
+          "value": "Белый",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,1",
+          "value": 0.1,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r007",
+      "source_row": 7,
+      "description": "Фасадная краска для СФТК",
+      "values": {
+        "c001": "Фасадная краска для СФТК"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Фасадная краска для СФТК",
+          "value": "Фасадная краска для СФТК",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 3
+        }
+      ]
+    },
+    {
+      "row_id": "r008",
+      "source_row": 8,
+      "description": "5 Серый 0,5",
+      "values": {
+        "c001": 5,
+        "c002": "Серый",
+        "c003": 0.5
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "5",
+          "value": 5,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Серый",
+          "value": "Серый",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,5",
+          "value": 0.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r009",
+      "source_row": 9,
+      "description": "6 Светло-серый 0,3",
+      "values": {
+        "c001": 6,
+        "c002": "Светло-серый",
+        "c003": 0.3
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "6",
+          "value": 6,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Светло-серый",
+          "value": "Светло-серый",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,3",
+          "value": 0.3,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r010",
+      "source_row": 10,
+      "description": "7 Желтый 0,3",
+      "values": {
+        "c001": 7,
+        "c002": "Желтый",
+        "c003": 0.3
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "7",
+          "value": 7,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Желтый",
+          "value": "Желтый",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,3",
+          "value": 0.3,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r011",
+      "source_row": 11,
+      "description": "8 Светло-желтый 0,2",
+      "values": {
+        "c001": 8,
+        "c002": "Светло-желтый",
+        "c003": 0.2
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "8",
+          "value": 8,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Светло-желтый",
+          "value": "Светло-желтый",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,2",
+          "value": 0.2,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r012",
+      "source_row": 12,
+      "description": "9 Светло-оранжевый 0,3",
+      "values": {
+        "c001": 9,
+        "c002": "Светло-оранжевый",
+        "c003": 0.3
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "9",
+          "value": 9,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Светло-оранжевый",
+          "value": "Светло-оранжевый",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,3",
+          "value": 0.3,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r013",
+      "source_row": 13,
+      "description": "10 Светло-персиковый 0,3",
+      "values": {
+        "c001": 10,
+        "c002": "Светло-персиковый",
+        "c003": 0.3
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "10",
+          "value": 10,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Светло-персиковый",
+          "value": "Светло-персиковый",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,3",
+          "value": 0.3,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r014",
+      "source_row": 14,
+      "description": "11 Светло-фиолетовый 0,8",
+      "values": {
+        "c001": 11,
+        "c002": "Светло-фиолетовый",
+        "c003": 0.8
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "11",
+          "value": 11,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Светло-фиолетовый",
+          "value": "Светло-фиолетовый",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,8",
+          "value": 0.8,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r015",
+      "source_row": 15,
+      "description": "12 Светло-сиреневый 0,6",
+      "values": {
+        "c001": 12,
+        "c002": "Светло-сиреневый",
+        "c003": 0.6
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "12",
+          "value": 12,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Светло-сиреневый",
+          "value": "Светло-сиреневый",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,6",
+          "value": 0.6,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r016",
+      "source_row": 16,
+      "description": "13 Розово-коричневый 0,6",
+      "values": {
+        "c001": 13,
+        "c002": "Розово-коричневый",
+        "c003": 0.6
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "13",
+          "value": 13,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Розово-коричневый",
+          "value": "Розово-коричневый",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,6",
+          "value": 0.6,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r017",
+      "source_row": 17,
+      "description": "14 Светло-розовый 0,4",
+      "values": {
+        "c001": 14,
+        "c002": "Светло-розовый",
+        "c003": 0.4
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "14",
+          "value": 14,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Светло-розовый",
+          "value": "Светло-розовый",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,4",
+          "value": 0.4,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r018",
+      "source_row": 18,
+      "description": "15 Серый 0,8",
+      "values": {
+        "c001": 15,
+        "c002": "Серый",
+        "c003": 0.8
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "15",
+          "value": 15,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Серый",
+          "value": "Серый",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,8",
+          "value": 0.8,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r019",
+      "source_row": 19,
+      "description": "16 Розовый 0,3",
+      "values": {
+        "c001": 16,
+        "c002": "Розовый",
+        "c003": 0.3
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "16",
+          "value": 16,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Розовый",
+          "value": "Розовый",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,3",
+          "value": 0.3,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r020",
+      "source_row": 20,
+      "description": "17 Синий 0,5",
+      "values": {
+        "c001": 17,
+        "c002": "Синий",
+        "c003": 0.5
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "17",
+          "value": 17,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Синий",
+          "value": "Синий",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,5",
+          "value": 0.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r021",
+      "source_row": 21,
+      "description": "18 Голубой 0,4",
+      "values": {
+        "c001": 18,
+        "c002": "Голубой",
+        "c003": 0.4
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "18",
+          "value": 18,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Голубой",
+          "value": "Голубой",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,4",
+          "value": 0.4,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r022",
+      "source_row": 22,
+      "description": "19 Морской волны 0,5",
+      "values": {
+        "c001": 19,
+        "c002": "Морской волны",
+        "c003": 0.5
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "19",
+          "value": 19,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Морской волны",
+          "value": "Морской волны",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,5",
+          "value": 0.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r023",
+      "source_row": 23,
+      "description": "20 Светло-бирюзовый 0,4",
+      "values": {
+        "c001": 20,
+        "c002": "Светло-бирюзовый",
+        "c003": 0.4
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "20",
+          "value": 20,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Светло-бирюзовый",
+          "value": "Светло-бирюзовый",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,4",
+          "value": 0.4,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r024",
+      "source_row": 24,
+      "description": "21 Синий 0,6",
+      "values": {
+        "c001": 21,
+        "c002": "Синий",
+        "c003": 0.6
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "21",
+          "value": 21,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Синий",
+          "value": "Синий",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,6",
+          "value": 0.6,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r025",
+      "source_row": 25,
+      "description": "22 Темно-голубой 0,5",
+      "values": {
+        "c001": 22,
+        "c002": "Темно-голубой",
+        "c003": 0.5
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "22",
+          "value": 22,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Темно-голубой",
+          "value": "Темно-голубой",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,5",
+          "value": 0.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r026",
+      "source_row": 26,
+      "description": "23 Зеленый 0,5",
+      "values": {
+        "c001": 23,
+        "c002": "Зеленый",
+        "c003": 0.5
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "23",
+          "value": 23,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Зеленый",
+          "value": "Зеленый",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,5",
+          "value": 0.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r027",
+      "source_row": 27,
+      "description": "24 Светло-зеленый 0,4",
+      "values": {
+        "c001": 24,
+        "c002": "Светло-зеленый",
+        "c003": 0.4
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "24",
+          "value": 24,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Светло-зеленый",
+          "value": "Светло-зеленый",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,4",
+          "value": 0.4,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r028",
+      "source_row": 28,
+      "description": "25 Салатовый 0,4",
+      "values": {
+        "c001": 25,
+        "c002": "Салатовый",
+        "c003": 0.4
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "25",
+          "value": 25,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Салатовый",
+          "value": "Салатовый",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,4",
+          "value": 0.4,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r029",
+      "source_row": 29,
+      "description": "26 Светло-салатовый 0,3",
+      "values": {
+        "c001": 26,
+        "c002": "Светло-салатовый",
+        "c003": 0.3
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "26",
+          "value": 26,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Светло-салатовый",
+          "value": "Светло-салатовый",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,3",
+          "value": 0.3,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r030",
+      "source_row": 30,
+      "description": "27 Красно-коричневый 0,8",
+      "values": {
+        "c001": 27,
+        "c002": "Красно-коричневый",
+        "c003": 0.8
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "27",
+          "value": 27,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Красно-коричневый",
+          "value": "Красно-коричневый",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,8",
+          "value": 0.8,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r031",
+      "source_row": 31,
+      "description": "28 Темно-зеленый 0,7",
+      "values": {
+        "c001": 28,
+        "c002": "Темно-зеленый",
+        "c003": 0.7
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "28",
+          "value": 28,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Темно-зеленый",
+          "value": "Темно-зеленый",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,7",
+          "value": 0.7,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r032",
+      "source_row": 32,
+      "description": "29 Темно-серый 0,9",
+      "values": {
+        "c001": 29,
+        "c002": "Темно-серый",
+        "c003": 0.9
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "29",
+          "value": 29,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Темно-серый",
+          "value": "Темно-серый",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,9",
+          "value": 0.9,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r033",
+      "source_row": 33,
+      "description": "30 Черный 0,9",
+      "values": {
+        "c001": 30,
+        "c002": "Черный",
+        "c003": 0.9
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "30",
+          "value": 30,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Черный",
+          "value": "Черный",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,9",
+          "value": 0.9,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r034",
+      "source_row": 34,
+      "description": "Кирпич керамический лицевой и цементно-песчаный раствор",
+      "values": {
+        "c001": "Кирпич керамический лицевой и цементно-песчаный раствор"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Кирпич керамический лицевой и цементно-песчаный раствор",
+          "value": "Кирпич керамический лицевой и цементно-песчаный раствор",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 3
+        }
+      ]
+    },
+    {
+      "row_id": "r035",
+      "source_row": 35,
+      "description": "31 M100 <*> 0,5",
+      "values": {
+        "c001": 31,
+        "c002": "M100 <*>",
+        "c003": 0.5
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "31",
+          "value": 31,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "M100 <*>",
+          "value": "M100 <*>",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,5",
+          "value": 0.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r036",
+      "source_row": 36,
+      "description": "32 M200 <*> 0,4",
+      "values": {
+        "c001": 32,
+        "c002": "M200 <*>",
+        "c003": 0.4
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "32",
+          "value": 32,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "M200 <*>",
+          "value": "M200 <*>",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,4",
+          "value": 0.4,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r037",
+      "source_row": 37,
+      "description": "33 M500 <*> 0,3",
+      "values": {
+        "c001": 33,
+        "c002": "M500 <*>",
+        "c003": 0.3
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "33",
+          "value": 33,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "M500 <*>",
+          "value": "M500 <*>",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,3",
+          "value": 0.3,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r038",
+      "source_row": 38,
+      "description": "34 Цементно-песчаный раствор N 1 0,6",
+      "values": {
+        "c001": 34,
+        "c002": "Цементно-песчаный раствор N 1",
+        "c003": 0.6
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "34",
+          "value": 34,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Цементно-песчаный раствор N 1",
+          "value": "Цементно-песчаный раствор N 1",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,6",
+          "value": 0.6,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r039",
+      "source_row": 39,
+      "description": "Керамогранитные панели",
+      "values": {
+        "c001": "Керамогранитные панели"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Керамогранитные панели",
+          "value": "Керамогранитные панели",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 3
+        }
+      ]
+    },
+    {
+      "row_id": "r040",
+      "source_row": 40,
+      "description": "35 Белый 0,4",
+      "values": {
+        "c001": 35,
+        "c002": "Белый",
+        "c003": 0.4
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "35",
+          "value": 35,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Белый",
+          "value": "Белый",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,4",
+          "value": 0.4,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r041",
+      "source_row": 41,
+      "description": "36 Светло-бежевый 0,3",
+      "values": {
+        "c001": 36,
+        "c002": "Светло-бежевый",
+        "c003": 0.3
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "36",
+          "value": 36,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Светло-бежевый",
+          "value": "Светло-бежевый",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,3",
+          "value": 0.3,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r042",
+      "source_row": 42,
+      "description": "37 Светло-зеленый 0,5",
+      "values": {
+        "c001": 37,
+        "c002": "Светло-зеленый",
+        "c003": 0.5
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "37",
+          "value": 37,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Светло-зеленый",
+          "value": "Светло-зеленый",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,5",
+          "value": 0.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r043",
+      "source_row": 43,
+      "description": "Композитный материал",
+      "values": {
+        "c001": "Композитный материал"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Композитный материал",
+          "value": "Композитный материал",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 3
+        }
+      ]
+    },
+    {
+      "row_id": "r044",
+      "source_row": 44,
+      "description": "38 Черно-бело-бежевый 0,7",
+      "values": {
+        "c001": 38,
+        "c002": "Черно-бело-бежевый",
+        "c003": 0.7
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "38",
+          "value": 38,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Черно-бело-бежевый",
+          "value": "Черно-бело-бежевый",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,7",
+          "value": 0.7,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r045",
+      "source_row": 45,
+      "description": "39 Темно-красный 0,6",
+      "values": {
+        "c001": 39,
+        "c002": "Темно-красный",
+        "c003": 0.6
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "39",
+          "value": 39,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Темно-красный",
+          "value": "Темно-красный",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,6",
+          "value": 0.6,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r046",
+      "source_row": 46,
+      "description": "40 Металлический 0,4",
+      "values": {
+        "c001": 40,
+        "c002": "Металлический",
+        "c003": 0.4
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "40",
+          "value": 40,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Металлический",
+          "value": "Металлический",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,4",
+          "value": 0.4,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r047",
+      "source_row": 47,
+      "description": "41 Серый 0,5",
+      "values": {
+        "c001": 41,
+        "c002": "Серый",
+        "c003": 0.5
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "41",
+          "value": 41,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Серый",
+          "value": "Серый",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,5",
+          "value": 0.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r048",
+      "source_row": 48,
+      "description": "42 Белый 0,3",
+      "values": {
+        "c001": 42,
+        "c002": "Белый",
+        "c003": 0.3
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "42",
+          "value": 42,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Белый",
+          "value": "Белый",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,3",
+          "value": 0.3,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r049",
+      "source_row": 49,
+      "description": "Оконные профили",
+      "values": {
+        "c001": "Оконные профили"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Оконные профили",
+          "value": "Оконные профили",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 3
+        }
+      ]
+    },
+    {
+      "row_id": "r050",
+      "source_row": 50,
+      "description": "43 Синий 0,9",
+      "values": {
+        "c001": 43,
+        "c002": "Синий",
+        "c003": 0.9
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "43",
+          "value": 43,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Синий",
+          "value": "Синий",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,9",
+          "value": 0.9,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r051",
+      "source_row": 51,
+      "description": "44 Темно-серый 0,9",
+      "values": {
+        "c001": 44,
+        "c002": "Темно-серый",
+        "c003": 0.9
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "44",
+          "value": 44,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Темно-серый",
+          "value": "Темно-серый",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,9",
+          "value": 0.9,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r052",
+      "source_row": 52,
+      "description": "45 Белый 0,3",
+      "values": {
+        "c001": 45,
+        "c002": "Белый",
+        "c003": 0.3
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "45",
+          "value": 45,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Белый",
+          "value": "Белый",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,3",
+          "value": 0.3,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r053",
+      "source_row": 53,
+      "description": "<*> Марка прочности по ГОСТ 530 .",
+      "values": {
+        "c001": "<*> Марка прочности по ГОСТ 530 ."
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "<*> Марка прочности по ГОСТ 530 .",
+          "value": "<*> Марка прочности по ГОСТ 530 .",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 3
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review_status": "machine_checked",
+  "review": {
+    "method": "Структурная выгрузка HTML и автоматическая проверка схемы",
+    "checked_at": "2026-11-27",
+    "source_cell_count": 145,
+    "extracted_cell_count": 145
+  },
+  "schema": "tables/tе-1.schema.json"
+}

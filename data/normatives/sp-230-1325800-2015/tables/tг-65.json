@@ -1,0 +1,328 @@
+{
+  "schema_version": "1.0",
+  "table_id": "SP230-2015:TГ.65",
+  "document_id": "SP230-2015",
+  "number": "Г.65",
+  "title": "Удельные потери теплоты , Вт/(м·°C), для выпуклого угла стен из ЛСТК с дополнительным утеплением",
+  "description": "Таблица Г.65 «Удельные потери теплоты , Вт/(м·°C), для выпуклого угла стен из ЛСТК с дополнительным утеплением». Документ: СП 230.1325800.2015. Строк: 5. Источник: HTML-таблица 99. Значения доступны для машиночитаемых запросов после проверки схемы.",
+  "table_kind": "normative",
+  "applicability": "Применять с учётом описания, примечаний и пункта документа.",
+  "source": {
+    "document_url": "https://meganorm.ru/mega_doc/norm/pravila/0/sp_230_1325800_2015_svod_pravil_konstruktsii.html",
+    "html_table_index": 99,
+    "md": "references/normatives/sp-230-1325800.md",
+    "pdf": "references/normatives/pdf/sp-230-1325800-2015.pdf",
+    "anchor": "Par4876",
+    "clause_title": "Удельные потери теплоты , Вт/(м·°C),"
+  },
+  "columns": [
+    {
+      "id": "c001",
+      "title": "Столбец 1",
+      "type": "string"
+    },
+    {
+      "id": "c002",
+      "title": "Столбец 2",
+      "type": "string"
+    },
+    {
+      "id": "c003",
+      "title": "d ут , мм",
+      "type": "string"
+    },
+    {
+      "id": "c004",
+      "title": "Столбец 4",
+      "type": "string"
+    }
+  ],
+  "header_rows": [
+    1
+  ],
+  "rows": [
+    {
+      "row_id": "r001",
+      "source_row": 1,
+      "description": "d ут , мм",
+      "values": {
+        "c001": null,
+        "c002": null,
+        "c003": "d ут , мм"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 6,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 2,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "d ут , мм",
+          "value": "d ут , мм",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 3
+        }
+      ]
+    },
+    {
+      "row_id": "r002",
+      "source_row": 2,
+      "description": "120 150 200",
+      "values": {
+        "c001": 120,
+        "c002": 150,
+        "c003": 200
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "120",
+          "value": 120,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "150",
+          "value": 150,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "200",
+          "value": 200,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r003",
+      "source_row": 3,
+      "description": "d доп = 50 мм d пр* = 0,7 мм 0,039 0,033 0,030",
+      "values": {
+        "c001": "d доп = 50 мм d пр* = 0,7 мм",
+        "c002": 0.039,
+        "c003": 0.033,
+        "c004": 0.03
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "d доп = 50 мм d пр* = 0,7 мм",
+          "value": "d доп = 50 мм d пр* = 0,7 мм",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,039",
+          "value": 0.039,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,033",
+          "value": 0.033,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "0,030",
+          "value": 0.03,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r004",
+      "source_row": 4,
+      "description": "d доп = 50 мм d пр* = 1,0 мм 0,039 0,033 0,030",
+      "values": {
+        "c001": "d доп = 50 мм d пр* = 1,0 мм",
+        "c002": 0.039,
+        "c003": 0.033,
+        "c004": 0.03
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "d доп = 50 мм d пр* = 1,0 мм",
+          "value": "d доп = 50 мм d пр* = 1,0 мм",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,039",
+          "value": 0.039,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,033",
+          "value": 0.033,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "0,030",
+          "value": 0.03,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r005",
+      "source_row": 5,
+      "description": "d доп = 100 мм d пр* = 0,7 мм 0,018 0,016 0,015",
+      "values": {
+        "c001": "d доп = 100 мм d пр* = 0,7 мм",
+        "c002": 0.018,
+        "c003": 0.016,
+        "c004": 0.015
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "d доп = 100 мм d пр* = 0,7 мм",
+          "value": "d доп = 100 мм d пр* = 0,7 мм",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,018",
+          "value": 0.018,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,016",
+          "value": 0.016,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "0,015",
+          "value": 0.015,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r006",
+      "source_row": 6,
+      "description": "d доп = 100 мм d пр* = 1,0 мм 0,019 0,016 0,015",
+      "values": {
+        "c001": "d доп = 100 мм d пр* = 1,0 мм",
+        "c002": 0.019,
+        "c003": 0.016,
+        "c004": 0.015
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "d доп = 100 мм d пр* = 1,0 мм",
+          "value": "d доп = 100 мм d пр* = 1,0 мм",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,019",
+          "value": 0.019,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,016",
+          "value": 0.016,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "0,015",
+          "value": 0.015,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review_status": "machine_checked",
+  "review": {
+    "method": "Структурная выгрузка HTML и автоматическая проверка схемы",
+    "checked_at": "2026-11-27",
+    "source_cell_count": 22,
+    "extracted_cell_count": 22
+  },
+  "schema": "tables/tг-65.schema.json"
+}

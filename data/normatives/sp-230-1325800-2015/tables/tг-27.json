@@ -1,0 +1,483 @@
+{
+  "schema_version": "1.0",
+  "table_id": "SP230-2015:TГ.27",
+  "document_id": "SP230-2015",
+  "number": "Г.27",
+  "title": "- теплопроводность камня , Вт/(м·°C). Удельные потери теплоты , Вт/(м·°C), для угла кладки",
+  "description": "Таблица Г.27 «- теплопроводность камня , Вт/(м·°C). Удельные потери теплоты , Вт/(м·°C), для угла кладки». Документ: СП 230.1325800.2015. Строк: 10. Источник: HTML-таблица 57. Значения доступны для машиночитаемых запросов после проверки схемы.",
+  "table_kind": "normative",
+  "applicability": "Применять с учётом описания, примечаний и пункта документа.",
+  "source": {
+    "document_url": "https://meganorm.ru/mega_doc/norm/pravila/0/sp_230_1325800_2015_svod_pravil_konstruktsii.html",
+    "html_table_index": 57,
+    "md": "references/normatives/sp-230-1325800.md",
+    "pdf": "references/normatives/pdf/sp-230-1325800-2015.pdf",
+    "anchor": "Par3100",
+    "clause_title": "Удельные потери теплоты , Вт/(м·°C), для угла кладки"
+  },
+  "columns": [
+    {
+      "id": "c001",
+      "title": "Столбец 1",
+      "type": "string"
+    },
+    {
+      "id": "c002",
+      "title": "Выпуклый угол",
+      "type": "string"
+    },
+    {
+      "id": "c003",
+      "title": "Столбец 3",
+      "type": "string"
+    },
+    {
+      "id": "c004",
+      "title": "Столбец 4",
+      "type": "string"
+    }
+  ],
+  "header_rows": [
+    1
+  ],
+  "rows": [
+    {
+      "row_id": "r001",
+      "source_row": 1,
+      "description": "Выпуклый угол",
+      "values": {
+        "c001": null,
+        "c002": "Выпуклый угол"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 10,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Выпуклый угол",
+          "value": "Выпуклый угол",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 4
+        }
+      ]
+    },
+    {
+      "row_id": "r002",
+      "source_row": 2,
+      "description": "",
+      "values": {
+        "c001": null,
+        "c002": null,
+        "c003": null,
+        "c004": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r003",
+      "source_row": 3,
+      "description": "d кл = 200 0,051 0,085 0,136",
+      "values": {
+        "c001": "d кл = 200",
+        "c002": 0.051,
+        "c003": 0.085,
+        "c004": 0.136
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "d кл = 200",
+          "value": "d кл = 200",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,051",
+          "value": 0.051,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,085",
+          "value": 0.085,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "0,136",
+          "value": 0.136,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r004",
+      "source_row": 4,
+      "description": "d кл = 300 0,052 0,088 0,143",
+      "values": {
+        "c001": "d кл = 300",
+        "c002": 0.052,
+        "c003": 0.088,
+        "c004": 0.143
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "d кл = 300",
+          "value": "d кл = 300",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,052",
+          "value": 0.052,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,088",
+          "value": 0.088,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "0,143",
+          "value": 0.143,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r005",
+      "source_row": 5,
+      "description": "d кл = 500 0,053 0,092 0,153",
+      "values": {
+        "c001": "d кл = 500",
+        "c002": 0.053,
+        "c003": 0.092,
+        "c004": 0.153
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "d кл = 500",
+          "value": "d кл = 500",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,053",
+          "value": 0.053,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,092",
+          "value": 0.092,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "0,153",
+          "value": 0.153,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r006",
+      "source_row": 6,
+      "description": "",
+      "values": {
+        "c001": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 4
+        }
+      ]
+    },
+    {
+      "row_id": "r007",
+      "source_row": 7,
+      "description": "Вогнутый угол",
+      "values": {
+        "c001": "Вогнутый угол"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Вогнутый угол",
+          "value": "Вогнутый угол",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 4
+        }
+      ]
+    },
+    {
+      "row_id": "r008",
+      "source_row": 8,
+      "description": "d кл = 200 -0,149 -0,26 -0,421",
+      "values": {
+        "c001": "d кл = 200",
+        "c002": -0.149,
+        "c003": -0.26,
+        "c004": -0.421
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "d кл = 200",
+          "value": "d кл = 200",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "-0,149",
+          "value": -0.149,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "-0,26",
+          "value": -0.26,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "-0,421",
+          "value": -0.421,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r009",
+      "source_row": 9,
+      "description": "d кл = 300 -0,146 -0,257 -0,427",
+      "values": {
+        "c001": "d кл = 300",
+        "c002": -0.146,
+        "c003": -0.257,
+        "c004": -0.427
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "d кл = 300",
+          "value": "d кл = 300",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "-0,146",
+          "value": -0.146,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "-0,257",
+          "value": -0.257,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "-0,427",
+          "value": -0.427,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r010",
+      "source_row": 10,
+      "description": "d кл = 500 -0,144 -0,256 -0,436",
+      "values": {
+        "c001": "d кл = 500",
+        "c002": -0.144,
+        "c003": -0.256,
+        "c004": -0.436
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "d кл = 500",
+          "value": "d кл = 500",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "-0,144",
+          "value": -0.144,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "-0,256",
+          "value": -0.256,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "-0,436",
+          "value": -0.436,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r011",
+      "source_row": 11,
+      "description": "Примечание - Как видно из настоящей таблицы, определяющее влияние на удельные потери теплоты через узел оказывает теплопроводность внутреннего слоя. Причем удельные потери теплоты зависят от теплопроводности внутреннего слоя почти прямопропорционально. На основании этого замечания можно понять, почему для стен с внутренним утеплением учет углов стен при расчетах приведенного сопротивления теплопередаче несущественен.",
+      "values": {
+        "c001": "Примечание - Как видно из настоящей таблицы, определяющее влияние на удельные потери теплоты через узел оказывает теплопроводность внутреннего слоя. Причем удельные потери теплоты зависят от теплопроводности внутреннего слоя почти прямопропорционально. На основании этого замечания можно понять, почему для стен с внутренним утеплением учет углов стен при расчетах приведенного сопротивления теплопередаче несущественен."
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Примечание - Как видно из настоящей таблицы, определяющее влияние на удельные потери теплоты через узел оказывает теплопроводность внутреннего слоя. Причем удельные потери теплоты зависят от теплопроводности внутреннего слоя почти прямопропорционально. На основании этого замечания можно понять, почему для стен с внутренним утеплением учет углов стен при расчетах приведенного сопротивления теплопередаче несущественен.",
+          "value": "Примечание - Как видно из настоящей таблицы, определяющее влияние на удельные потери теплоты через узел оказывает теплопроводность внутреннего слоя. Причем удельные потери теплоты зависят от теплопроводности внутреннего слоя почти прямопропорционально. На основании этого замечания можно понять, почему для стен с внутренним утеплением учет углов стен при расчетах приведенного сопротивления теплопередаче несущественен.",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 5
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review_status": "machine_checked",
+  "review": {
+    "method": "Структурная выгрузка HTML и автоматическая проверка схемы",
+    "checked_at": "2026-11-27",
+    "source_cell_count": 33,
+    "extracted_cell_count": 33
+  },
+  "schema": "tables/tг-27.schema.json"
+}

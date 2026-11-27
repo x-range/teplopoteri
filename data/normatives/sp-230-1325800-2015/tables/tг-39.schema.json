@@ -1,0 +1,167 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.teplopoteri/SP230-2015/SP230-2015:TГ.39.schema.json",
+  "title": "особо легкого и ячеистого бетонов или крупноформатных камней с облицовкой кирпичом",
+  "description": "Таблица Г.39 «особо легкого и ячеистого бетонов или крупноформатных камней с облицовкой кирпичом». Документ: СП 230.1325800.2015. Строк: 19. Источник: HTML-таблица 71. Значения доступны для машиночитаемых запросов после проверки схемы.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "table_id",
+    "document_id",
+    "table_kind",
+    "columns",
+    "rows",
+    "review_status"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "table_id": {
+      "const": "SP230-2015:TГ.39"
+    },
+    "document_id": {
+      "const": "SP230-2015"
+    },
+    "number": {
+      "const": "Г.39"
+    },
+    "title": {
+      "const": "особо легкого и ячеистого бетонов или крупноформатных камней с облицовкой кирпичом"
+    },
+    "description": {
+      "type": "string",
+      "minLength": 20
+    },
+    "table_kind": {
+      "const": "normative"
+    },
+    "columns": {
+      "type": "array",
+      "minItems": 1
+    },
+    "header_rows": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 1
+      }
+    },
+    "rows": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "row_id",
+          "source_row",
+          "values",
+          "cells"
+        ],
+        "properties": {
+          "row_id": {
+            "enum": [
+              "r001",
+              "r002",
+              "r003",
+              "r004",
+              "r005",
+              "r006",
+              "r007",
+              "r008",
+              "r009",
+              "r010",
+              "r011",
+              "r012",
+              "r013",
+              "r014",
+              "r015",
+              "r016",
+              "r017",
+              "r018",
+              "r019",
+              "r020"
+            ]
+          },
+          "source_row": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "description": {
+            "type": "string"
+          },
+          "values": {
+            "type": "object",
+            "properties": {
+              "c001": {
+                "type": [
+                  "number",
+                  "integer",
+                  "string",
+                  "boolean",
+                  "null"
+                ]
+              },
+              "c002": {
+                "type": [
+                  "number",
+                  "integer",
+                  "string",
+                  "boolean",
+                  "null"
+                ]
+              },
+              "c003": {
+                "type": [
+                  "number",
+                  "integer",
+                  "string",
+                  "boolean",
+                  "null"
+                ]
+              },
+              "c004": {
+                "type": [
+                  "number",
+                  "integer",
+                  "string",
+                  "boolean",
+                  "null"
+                ]
+              }
+            },
+            "additionalProperties": false
+          },
+          "cells": {
+            "type": "array"
+          }
+        }
+      }
+    },
+    "review_status": {
+      "enum": [
+        "machine_checked",
+        "reviewed"
+      ]
+    },
+    "source": {
+      "type": "object"
+    },
+    "notes": {
+      "type": "array"
+    },
+    "applicability": {
+      "type": "string"
+    },
+    "continuation_possible": {
+      "type": "boolean"
+    },
+    "review": {
+      "type": "object"
+    },
+    "schema": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,1231 @@
+{
+  "schema_version": "1.0",
+  "table_id": "SP60-2020:TН.1",
+  "document_id": "SP60-2020",
+  "number": "Н.1",
+  "title": "Приложение Н ПРЕДЕЛЫ ОГНЕСТОЙКОСТИ ТРАНЗИТНЫХ ВОЗДУХОВОДОВ",
+  "description": "Таблица Н.1 «Приложение Н ПРЕДЕЛЫ ОГНЕСТОЙКОСТИ ТРАНЗИТНЫХ ВОЗДУХОВОДОВ». Документ: СП 60.13330.2020. Строк: 12. Источник: HTML-таблица 22. Значения доступны для машиночитаемых запросов после проверки схемы.",
+  "table_kind": "normative",
+  "applicability": "Применять с учётом описания, примечаний и пункта документа.",
+  "source": {
+    "document_url": "https://meganorm.ru/mega_doc/norm_update_01082026/metodika/0/sp_60_13330_2020_svod_pravil_otoplenie_ventilyatsiya_i.html",
+    "html_table_index": 22,
+    "md": "references/normatives/sp-60-13330-2020.md",
+    "pdf": "references/normatives/pdf/sp-60-13330-2020.pdf",
+    "anchor": "Par2753",
+    "clause_title": "ПРЕДЕЛЫ ОГНЕСТОЙКОСТИ ТРАНЗИТНЫХ ВОЗДУХОВОДОВ"
+  },
+  "columns": [
+    {
+      "id": "c001",
+      "title": "Помещения, обслуживаемые системой вентиляции",
+      "type": "string"
+    },
+    {
+      "id": "c002",
+      "title": "Предел огнестойкости EI, мин, при прокладке транзитных воздуховодов и коллекторов через помещения",
+      "type": "string"
+    },
+    {
+      "id": "c003",
+      "title": "Столбец 3",
+      "type": "string"
+    },
+    {
+      "id": "c004",
+      "title": "Столбец 4",
+      "type": "string"
+    },
+    {
+      "id": "c005",
+      "title": "Столбец 5",
+      "type": "string"
+    },
+    {
+      "id": "c006",
+      "title": "Столбец 6",
+      "type": "string"
+    },
+    {
+      "id": "c007",
+      "title": "Столбец 7",
+      "type": "string"
+    },
+    {
+      "id": "c008",
+      "title": "Столбец 8",
+      "type": "string"
+    },
+    {
+      "id": "c009",
+      "title": "Столбец 9",
+      "type": "string"
+    },
+    {
+      "id": "c010",
+      "title": "Столбец 10",
+      "type": "string"
+    }
+  ],
+  "header_rows": [
+    1
+  ],
+  "rows": [
+    {
+      "row_id": "r001",
+      "source_row": 1,
+      "description": "Помещения, обслуживаемые системой вентиляции Предел огнестойкости EI, мин, при прокладке транзитных воздуховодов и коллекторов через помещения",
+      "values": {
+        "c001": "Помещения, обслуживаемые системой вентиляции",
+        "c002": "Предел огнестойкости EI, мин, при прокладке транзитных воздуховодов и коллекторов через помещения"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Помещения, обслуживаемые системой вентиляции",
+          "value": "Помещения, обслуживаемые системой вентиляции",
+          "value_type": "string",
+          "row_span": 3,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Предел огнестойкости EI, мин, при прокладке транзитных воздуховодов и коллекторов через помещения",
+          "value": "Предел огнестойкости EI, мин, при прокладке транзитных воздуховодов и коллекторов через помещения",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 9
+        }
+      ]
+    },
+    {
+      "row_id": "r002",
+      "source_row": 2,
+      "description": "Складские и кладовые категорий А, Б, В1 - В4 и горючих материалов Производственные категорий Коридора производственного здания Общественные и административные Бытовые (санузлы, душевые, умывальные, бани и т.п.) Технического этажа, коридора (кроме коридора производственного здания) Жилые",
+      "values": {
+        "c001": "Складские и кладовые категорий А, Б, В1 - В4 и горючих материалов",
+        "c002": "Производственные категорий",
+        "c003": "Коридора производственного здания",
+        "c004": "Общественные и административные",
+        "c005": "Бытовые (санузлы, душевые, умывальные, бани и т.п.)",
+        "c006": "Технического этажа, коридора (кроме коридора производственного здания)",
+        "c007": "Жилые"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Складские и кладовые категорий А, Б, В1 - В4 и горючих материалов",
+          "value": "Складские и кладовые категорий А, Б, В1 - В4 и горючих материалов",
+          "value_type": "string",
+          "row_span": 2,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Производственные категорий",
+          "value": "Производственные категорий",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 3
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Коридора производственного здания",
+          "value": "Коридора производственного здания",
+          "value_type": "string",
+          "row_span": 2,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "Общественные и административные",
+          "value": "Общественные и административные",
+          "value_type": "string",
+          "row_span": 2,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "Бытовые (санузлы, душевые, умывальные, бани и т.п.)",
+          "value": "Бытовые (санузлы, душевые, умывальные, бани и т.п.)",
+          "value_type": "string",
+          "row_span": 2,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "Технического этажа, коридора (кроме коридора производственного здания)",
+          "value": "Технического этажа, коридора (кроме коридора производственного здания)",
+          "value_type": "string",
+          "row_span": 2,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "Жилые",
+          "value": "Жилые",
+          "value_type": "string",
+          "row_span": 2,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r003",
+      "source_row": 3,
+      "description": "А, Б или В1 - В4 Г Д",
+      "values": {
+        "c001": "А, Б или В1 - В4",
+        "c002": "Г",
+        "c003": "Д"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "А, Б или В1 - В4",
+          "value": "А, Б или В1 - В4",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Г",
+          "value": "Г",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Д",
+          "value": "Д",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r004",
+      "source_row": 4,
+      "description": "Склады и кладовые категорий А, Б, В1 - В4, тамбур-шлюзы при помещениях категорий А и Б, а также местные отсосы взрывопожароопасных смесей 30 ---- 30 30 ---- 30 30 ---- 30 30 ---- 30 30 ---- 30 НД НД 30 НД",
+      "values": {
+        "c001": "Склады и кладовые категорий А, Б, В1 - В4, тамбур-шлюзы при помещениях категорий А и Б, а также местные отсосы взрывопожароопасных смесей",
+        "c002": "30 ---- 30",
+        "c003": "30 ---- 30",
+        "c004": "30 ---- 30",
+        "c005": "30 ---- 30",
+        "c006": "30 ---- 30",
+        "c007": "НД",
+        "c008": "НД",
+        "c009": 30,
+        "c010": "НД"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Склады и кладовые категорий А, Б, В1 - В4, тамбур-шлюзы при помещениях категорий А и Б, а также местные отсосы взрывопожароопасных смесей",
+          "value": "Склады и кладовые категорий А, Б, В1 - В4, тамбур-шлюзы при помещениях категорий А и Б, а также местные отсосы взрывопожароопасных смесей",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "30 ---- 30",
+          "value": "30 ---- 30",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "30 ---- 30",
+          "value": "30 ---- 30",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "30 ---- 30",
+          "value": "30 ---- 30",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "30 ---- 30",
+          "value": "30 ---- 30",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "30 ---- 30",
+          "value": "30 ---- 30",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "НД",
+          "value": "НД",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "НД",
+          "value": "НД",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "30",
+          "value": 30,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c010",
+          "source_column": "c010",
+          "text": "НД",
+          "value": "НД",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r005",
+      "source_row": 5,
+      "description": "Производственные категорий А, Б или В1 - В4 30 ---- 30 15 ---- 30 15 ---- 30 15 ---- 30 15 ---- 30 15 <2> -------- 30 15 ---- 30 15 ---- 30 НД",
+      "values": {
+        "c001": "Производственные категорий А, Б или В1 - В4",
+        "c002": "30 ---- 30",
+        "c003": "15 ---- 30",
+        "c004": "15 ---- 30",
+        "c005": "15 ---- 30",
+        "c006": "15 ---- 30",
+        "c007": "15 <2> -------- 30",
+        "c008": "15 ---- 30",
+        "c009": "15 ---- 30",
+        "c010": "НД"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Производственные категорий А, Б или В1 - В4",
+          "value": "Производственные категорий А, Б или В1 - В4",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "30 ---- 30",
+          "value": "30 ---- 30",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "15 ---- 30",
+          "value": "15 ---- 30",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "15 ---- 30",
+          "value": "15 ---- 30",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "15 ---- 30",
+          "value": "15 ---- 30",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "15 ---- 30",
+          "value": "15 ---- 30",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "15 <2> -------- 30",
+          "value": "15 <2> -------- 30",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "15 ---- 30",
+          "value": "15 ---- 30",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "15 ---- 30",
+          "value": "15 ---- 30",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c010",
+          "source_column": "c010",
+          "text": "НД",
+          "value": "НД",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r006",
+      "source_row": 6,
+      "description": "Производственные категории Г 30 ---- 30 15 ---- 30 НН НН 15 ---- 30 <1> 30 ---- 30 15 ---- 30 15 ---- 30 НД",
+      "values": {
+        "c001": "Производственные категории Г",
+        "c002": "30 ---- 30",
+        "c003": "15 ---- 30",
+        "c004": "НН",
+        "c005": "НН",
+        "c006": "15 ---- 30 <1>",
+        "c007": "30 ---- 30",
+        "c008": "15 ---- 30",
+        "c009": "15 ---- 30",
+        "c010": "НД"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Производственные категории Г",
+          "value": "Производственные категории Г",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "30 ---- 30",
+          "value": "30 ---- 30",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "15 ---- 30",
+          "value": "15 ---- 30",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "НН",
+          "value": "НН",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "НН",
+          "value": "НН",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "15 ---- 30 <1>",
+          "value": "15 ---- 30 <1>",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "30 ---- 30",
+          "value": "30 ---- 30",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "15 ---- 30",
+          "value": "15 ---- 30",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "15 ---- 30",
+          "value": "15 ---- 30",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c010",
+          "source_column": "c010",
+          "text": "НД",
+          "value": "НД",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r007",
+      "source_row": 7,
+      "description": "Производственные категории Д 30 ---- 30 15 ---- 30 НН НН НН ------- 30 <1> 15 ------- 30 <1> НН ---- 30 НН ---- 30 НД",
+      "values": {
+        "c001": "Производственные категории Д",
+        "c002": "30 ---- 30",
+        "c003": "15 ---- 30",
+        "c004": "НН",
+        "c005": "НН",
+        "c006": "НН ------- 30 <1>",
+        "c007": "15 ------- 30 <1>",
+        "c008": "НН ---- 30",
+        "c009": "НН ---- 30",
+        "c010": "НД"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Производственные категории Д",
+          "value": "Производственные категории Д",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "30 ---- 30",
+          "value": "30 ---- 30",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "15 ---- 30",
+          "value": "15 ---- 30",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "НН",
+          "value": "НН",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "НН",
+          "value": "НН",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "НН ------- 30 <1>",
+          "value": "НН ------- 30 <1>",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "15 ------- 30 <1>",
+          "value": "15 ------- 30 <1>",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "НН ---- 30",
+          "value": "НН ---- 30",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "НН ---- 30",
+          "value": "НН ---- 30",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c010",
+          "source_column": "c010",
+          "text": "НД",
+          "value": "НД",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r008",
+      "source_row": 8,
+      "description": "Коридор производственного здания 30 ---- 30 15 ---- 30 НН ------- 30 <1> НН ------- 30 <1> НН ------- 30 <1> НН ------- 30 <1> НН ------- 30 <1> НН ------- 30 <1> НД",
+      "values": {
+        "c001": "Коридор производственного здания",
+        "c002": "30 ---- 30",
+        "c003": "15 ---- 30",
+        "c004": "НН ------- 30 <1>",
+        "c005": "НН ------- 30 <1>",
+        "c006": "НН ------- 30 <1>",
+        "c007": "НН ------- 30 <1>",
+        "c008": "НН ------- 30 <1>",
+        "c009": "НН ------- 30 <1>",
+        "c010": "НД"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Коридор производственного здания",
+          "value": "Коридор производственного здания",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "30 ---- 30",
+          "value": "30 ---- 30",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "15 ---- 30",
+          "value": "15 ---- 30",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "НН ------- 30 <1>",
+          "value": "НН ------- 30 <1>",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "НН ------- 30 <1>",
+          "value": "НН ------- 30 <1>",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "НН ------- 30 <1>",
+          "value": "НН ------- 30 <1>",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "НН ------- 30 <1>",
+          "value": "НН ------- 30 <1>",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "НН ------- 30 <1>",
+          "value": "НН ------- 30 <1>",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "НН ------- 30 <1>",
+          "value": "НН ------- 30 <1>",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c010",
+          "source_column": "c010",
+          "text": "НД",
+          "value": "НД",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r009",
+      "source_row": 9,
+      "description": "Общественные и административно-бытовые здания НД 15 <2> -------- 30 30 ---- 30 НН ------- 30 <1> НН ------- 30 <1> НН ------- 30 <1> НН ------- 30 <1> НН ------- 30 <1> НД",
+      "values": {
+        "c001": "Общественные и административно-бытовые здания",
+        "c002": "НД",
+        "c003": "15 <2> -------- 30",
+        "c004": "30 ---- 30",
+        "c005": "НН ------- 30 <1>",
+        "c006": "НН ------- 30 <1>",
+        "c007": "НН ------- 30 <1>",
+        "c008": "НН ------- 30 <1>",
+        "c009": "НН ------- 30 <1>",
+        "c010": "НД"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Общественные и административно-бытовые здания",
+          "value": "Общественные и административно-бытовые здания",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "НД",
+          "value": "НД",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "15 <2> -------- 30",
+          "value": "15 <2> -------- 30",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "30 ---- 30",
+          "value": "30 ---- 30",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "НН ------- 30 <1>",
+          "value": "НН ------- 30 <1>",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "НН ------- 30 <1>",
+          "value": "НН ------- 30 <1>",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "НН ------- 30 <1>",
+          "value": "НН ------- 30 <1>",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "НН ------- 30 <1>",
+          "value": "НН ------- 30 <1>",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "НН ------- 30 <1>",
+          "value": "НН ------- 30 <1>",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c010",
+          "source_column": "c010",
+          "text": "НД",
+          "value": "НД",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r010",
+      "source_row": 10,
+      "description": "Бытовые (санузлы, душевые, умывальные, бани и т.п.) 30 ---- 30 15 ---- 30 15 ---- 30 НН ------- 30 <1> НН ------- 30 <1> НН ------- 30 <1> НН ------- 30 <1> НН ---- 30 НД",
+      "values": {
+        "c001": "Бытовые (санузлы, душевые, умывальные, бани и т.п.)",
+        "c002": "30 ---- 30",
+        "c003": "15 ---- 30",
+        "c004": "15 ---- 30",
+        "c005": "НН ------- 30 <1>",
+        "c006": "НН ------- 30 <1>",
+        "c007": "НН ------- 30 <1>",
+        "c008": "НН ------- 30 <1>",
+        "c009": "НН ---- 30",
+        "c010": "НД"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Бытовые (санузлы, душевые, умывальные, бани и т.п.)",
+          "value": "Бытовые (санузлы, душевые, умывальные, бани и т.п.)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "30 ---- 30",
+          "value": "30 ---- 30",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "15 ---- 30",
+          "value": "15 ---- 30",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "15 ---- 30",
+          "value": "15 ---- 30",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "НН ------- 30 <1>",
+          "value": "НН ------- 30 <1>",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "НН ------- 30 <1>",
+          "value": "НН ------- 30 <1>",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "НН ------- 30 <1>",
+          "value": "НН ------- 30 <1>",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "НН ------- 30 <1>",
+          "value": "НН ------- 30 <1>",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "НН ---- 30",
+          "value": "НН ---- 30",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c010",
+          "source_column": "c010",
+          "text": "НД",
+          "value": "НД",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r011",
+      "source_row": 11,
+      "description": "Коридор (кроме производственных зданий) НД НД НД НН ------- 30 <1> НН ------- 30 <1> НН ------- 30 <1> НН ------- 30 <1> НН ---- 30 НН ---- 30",
+      "values": {
+        "c001": "Коридор (кроме производственных зданий)",
+        "c002": "НД",
+        "c003": "НД",
+        "c004": "НД",
+        "c005": "НН ------- 30 <1>",
+        "c006": "НН ------- 30 <1>",
+        "c007": "НН ------- 30 <1>",
+        "c008": "НН ------- 30 <1>",
+        "c009": "НН ---- 30",
+        "c010": "НН ---- 30"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Коридор (кроме производственных зданий)",
+          "value": "Коридор (кроме производственных зданий)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "НД",
+          "value": "НД",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "НД",
+          "value": "НД",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "НД",
+          "value": "НД",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "НН ------- 30 <1>",
+          "value": "НН ------- 30 <1>",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "НН ------- 30 <1>",
+          "value": "НН ------- 30 <1>",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "НН ------- 30 <1>",
+          "value": "НН ------- 30 <1>",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "НН ------- 30 <1>",
+          "value": "НН ------- 30 <1>",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "НН ---- 30",
+          "value": "НН ---- 30",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c010",
+          "source_column": "c010",
+          "text": "НН ---- 30",
+          "value": "НН ---- 30",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r012",
+      "source_row": 12,
+      "description": "Жилые НД НД НД НН ------- 30 <1> НН ------- 30 <1> НН ------- 30 <1> НН ------- 30 <1> НН ---- 30 НН ---- 30",
+      "values": {
+        "c001": "Жилые",
+        "c002": "НД",
+        "c003": "НД",
+        "c004": "НД",
+        "c005": "НН ------- 30 <1>",
+        "c006": "НН ------- 30 <1>",
+        "c007": "НН ------- 30 <1>",
+        "c008": "НН ------- 30 <1>",
+        "c009": "НН ---- 30",
+        "c010": "НН ---- 30"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Жилые",
+          "value": "Жилые",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "НД",
+          "value": "НД",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "НД",
+          "value": "НД",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "НД",
+          "value": "НД",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "НН ------- 30 <1>",
+          "value": "НН ------- 30 <1>",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "НН ------- 30 <1>",
+          "value": "НН ------- 30 <1>",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "НН ------- 30 <1>",
+          "value": "НН ------- 30 <1>",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "НН ------- 30 <1>",
+          "value": "НН ------- 30 <1>",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "НН ---- 30",
+          "value": "НН ---- 30",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c010",
+          "source_column": "c010",
+          "text": "НН ---- 30",
+          "value": "НН ---- 30",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r013",
+      "source_row": 13,
+      "description": "<1> EI 15 - в зданиях III или IV степени огнестойкости. <2> Не допускается прокладка воздуховодов из помещений категорий А и Б. Обозначения \"НД\" - не допускается прокладка транзитных воздуховодов. \"НН\" - не нормируется предел огнестойкости транзитных воздуховодов. Значения предела огнестойкости приведены в настоящей таблице в виде дроби: в числителе - на обслуживаемом этаже; в знаменателе - вне обслуживаемого этажа. Воздуховоды, прокладываемые через различные помещения этажа, должны быть выполне",
+      "values": {
+        "c001": "<1> EI 15 - в зданиях III или IV степени огнестойкости. <2> Не допускается прокладка воздуховодов из помещений категорий А и Б. Обозначения \"НД\" - не допускается прокладка транзитных воздуховодов. \"НН\" - не нормируется предел огнестойкости транзитных воздуховодов. Значения предела огнестойкости приведены в настоящей таблице в виде дроби: в числителе - на обслуживаемом этаже; в знаменателе - вне обслуживаемого этажа. Воздуховоды, прокладываемые через различные помещения этажа, должны быть выполнены с одинаково большим пределом огнестойкости."
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "<1> EI 15 - в зданиях III или IV степени огнестойкости. <2> Не допускается прокладка воздуховодов из помещений категорий А и Б. Обозначения \"НД\" - не допускается прокладка транзитных воздуховодов. \"НН\" - не нормируется предел огнестойкости транзитных воздуховодов. Значения предела огнестойкости приведены в настоящей таблице в виде дроби: в числителе - на обслуживаемом этаже; в знаменателе - вне обслуживаемого этажа. Воздуховоды, прокладываемые через различные помещения этажа, должны быть выполнены с одинаково большим пределом огнестойкости.",
+          "value": "<1> EI 15 - в зданиях III или IV степени огнестойкости. <2> Не допускается прокладка воздуховодов из помещений категорий А и Б. Обозначения \"НД\" - не допускается прокладка транзитных воздуховодов. \"НН\" - не нормируется предел огнестойкости транзитных воздуховодов. Значения предела огнестойкости приведены в настоящей таблице в виде дроби: в числителе - на обслуживаемом этаже; в знаменателе - вне обслуживаемого этажа. Воздуховоды, прокладываемые через различные помещения этажа, должны быть выполнены с одинаково большим пределом огнестойкости.",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 10
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review_status": "machine_checked",
+  "review": {
+    "method": "Структурная выгрузка HTML и автоматическая проверка схемы",
+    "checked_at": "2026-11-27",
+    "source_cell_count": 103,
+    "extracted_cell_count": 103
+  },
+  "schema": "tables/tн-1.schema.json"
+}

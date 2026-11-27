@@ -1,0 +1,168 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.teplopoteri/SP50-2024/SP50-2024:TГ.1.schema.json",
+  "title": "- теплопроводность материала слоя при условиях эксплуатации конструкции А или Б, Вт/(м 2 ·°C), определяемая для теплоизоляционных материалов по СП 345.1325800.2017 (приложение Д) , для других материалов принимаемая по приложению М настоящего свода правил; - коэффициент условий эксплуатации слоя материала, доли ед., определяемый для теплоизоляционных материалов по СП 345.1325800.2017 (приложение Е) . При отсутствии данных принимается равным 1.",
+  "description": "Таблица Г.1 «- теплопроводность материала слоя при условиях эксплуатации конструкции А или Б, Вт/(м 2 ·°C), определяемая для теплоизоляционных материалов по СП 345.1325800.2017 (приложение Д) , для других материалов принимаемая по приложению М настоящего свода правил; - коэффициент условий эксплуатации слоя материала, доли ед., определяемый для теплоизоляционных материалов по СП 345.1325800.2017 (приложение Е) . При отсутствии данных принимается равным 1.». Документ: СП 50.13330.2024. Строк: 11. Источник: HTML-таблица 30. Значения доступны для машиночитаемых запросов после проверки схемы.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "table_id",
+    "document_id",
+    "table_kind",
+    "columns",
+    "rows",
+    "review_status"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "table_id": {
+      "const": "SP50-2024:TГ.1"
+    },
+    "document_id": {
+      "const": "SP50-2024"
+    },
+    "number": {
+      "const": "Г.1"
+    },
+    "title": {
+      "const": "- теплопроводность материала слоя при условиях эксплуатации конструкции А или Б, Вт/(м 2 ·°C), определяемая для теплоизоляционных материалов по СП 345.1325800.2017 (приложение Д) , для других материалов принимаемая по приложению М настоящего свода правил; - коэффициент условий эксплуатации слоя материала, доли ед., определяемый для теплоизоляционных материалов по СП 345.1325800.2017 (приложение Е) . При отсутствии данных принимается равным 1."
+    },
+    "description": {
+      "type": "string",
+      "minLength": 20
+    },
+    "table_kind": {
+      "const": "normative"
+    },
+    "columns": {
+      "type": "array",
+      "minItems": 1
+    },
+    "header_rows": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 1
+      }
+    },
+    "rows": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "row_id",
+          "source_row",
+          "values",
+          "cells"
+        ],
+        "properties": {
+          "row_id": {
+            "enum": [
+              "r001",
+              "r002",
+              "r003",
+              "r004",
+              "r005",
+              "r006",
+              "r007",
+              "r008",
+              "r009",
+              "r010",
+              "r011",
+              "r012"
+            ]
+          },
+          "source_row": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "description": {
+            "type": "string"
+          },
+          "values": {
+            "type": "object",
+            "properties": {
+              "c001": {
+                "type": [
+                  "number",
+                  "integer",
+                  "string",
+                  "boolean",
+                  "null"
+                ]
+              },
+              "c002": {
+                "type": [
+                  "number",
+                  "integer",
+                  "string",
+                  "boolean",
+                  "null"
+                ]
+              },
+              "c003": {
+                "type": [
+                  "number",
+                  "integer",
+                  "string",
+                  "boolean",
+                  "null"
+                ]
+              },
+              "c004": {
+                "type": [
+                  "number",
+                  "integer",
+                  "string",
+                  "boolean",
+                  "null"
+                ]
+              },
+              "c005": {
+                "type": [
+                  "number",
+                  "integer",
+                  "string",
+                  "boolean",
+                  "null"
+                ]
+              }
+            },
+            "additionalProperties": false
+          },
+          "cells": {
+            "type": "array"
+          }
+        }
+      }
+    },
+    "review_status": {
+      "enum": [
+        "machine_checked",
+        "reviewed"
+      ]
+    },
+    "source": {
+      "type": "object"
+    },
+    "notes": {
+      "type": "array"
+    },
+    "applicability": {
+      "type": "string"
+    },
+    "continuation_possible": {
+      "type": "boolean"
+    },
+    "review": {
+      "type": "object"
+    },
+    "schema": {
+      "type": "string"
+    }
+  }
+}

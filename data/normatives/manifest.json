@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "checked_at": "2026-11-26",
+  "documents": [
+    {
+      "id": "SP50-2024",
+      "designation": "СП 50.13330.2024",
+      "title": "Тепловая защита зданий",
+      "approved_by": "Приказ Минстроя России от 15.05.2024 № 327/пр",
+      "effective_from": "2024-06-16",
+      "reference": "references/normatives/sp-50-13330-2024.md",
+      "document_index": "data/normatives/sp-50-13330-2024/document.json",
+      "clauses": "data/normatives/sp-50-13330-2024/clauses.json",
+      "tables_index": "data/normatives/sp-50-13330-2024/tables/index.json",
+      "document_schema": "data/normatives/sp-50-13330-2024/document.schema.json",
+      "full_text": true,
+      "pdf": "references/normatives/pdf/sp-50-13330-2024.pdf",
+      "url": "https://meganorm.ru/mega_doc/norm/pasport_forma/0/sp_50_13330_2024_svod_pravil_teplovaya_zashchita_zdaniy.html"
+    },
+    {
+      "id": "SP60-2020",
+      "designation": "СП 60.13330.2020",
+      "title": "Отопление, вентиляция и кондиционирование воздуха",
+      "edition_note": "Редакция от 26.05.2026 с изменениями № 1–6",
+      "reference": "references/normatives/sp-60-13330-2020.md",
+      "document_index": "data/normatives/sp-60-13330-2020/document.json",
+      "clauses": "data/normatives/sp-60-13330-2020/clauses.json",
+      "tables_index": "data/normatives/sp-60-13330-2020/tables/index.json",
+      "document_schema": "data/normatives/sp-60-13330-2020/document.schema.json",
+      "full_text": true,
+      "pdf": "references/normatives/pdf/sp-60-13330-2020.pdf",
+      "change_6_pdf": "references/normatives/pdf/sp-60-13330-2020-change-6.pdf",
+      "url": "https://meganorm.ru/mega_doc/norm_update_01082026/metodika/0/sp_60_13330_2020_svod_pravil_otoplenie_ventilyatsiya_i.html",
+      "official_change_registry": "https://protect.gost.ru/sp/changesdetails/25d65837-dfb6-408b-948f-e7f254851ded"
+    },
+    {
+      "id": "SP131-2025",
+      "designation": "СП 131.13330.2025",
+      "title": "Строительная климатология",
+      "approved_by": "Приказ Минстроя России от 08.08.2025 № 470/пр",
+      "effective_from": "2025-09-09",
+      "reference": "references/normatives/sp-131-13330-2025.md",
+      "document_index": "data/normatives/sp-131-13330-2025/document.json",
+      "clauses": "data/normatives/sp-131-13330-2025/clauses.json",
+      "tables_index": "data/normatives/sp-131-13330-2025/tables/index.json",
+      "document_schema": "data/normatives/sp-131-13330-2025/document.schema.json",
+      "full_text": true,
+      "pdf": "references/normatives/pdf/sp-131-13330-2025.pdf",
+      "url": "https://meganorm.ru/mega_doc/norm_update_01112025/pravila/0/sp_131_13330_2025_svod_pravil_stroitelnaya_klimatologiya.html",
+      "official_registry": "https://protect.gost.ru/sp/details/0634a74e-9f91-4571-82a8-b04c3a9b6c99"
+    },
+    {
+      "id": "SP230",
+      "designation": "СП 230.1325800.2015",
+      "title": "Конструкции ограждающие зданий. Характеристики теплотехнических неоднородностей",
+      "edition_note": "Редакция от 12.12.2022 с изменениями № 1–2",
+      "reference": "references/normatives/sp-230-1325800.md",
+      "document_index": "data/normatives/sp-230-1325800-2015/document.json",
+      "clauses": "data/normatives/sp-230-1325800-2015/clauses.json",
+      "tables_index": "data/normatives/sp-230-1325800-2015/tables/index.json",
+      "document_schema": "data/normatives/sp-230-1325800-2015/document.schema.json",
+      "full_text": true,
+      "pdf_base_edition": "references/normatives/pdf/sp-230-1325800-2015.pdf",
+      "url": "https://meganorm.ru/mega_doc/norm/pravila/0/sp_230_1325800_2015_svod_pravil_konstruktsii.html"
+    }
+  ]
+}

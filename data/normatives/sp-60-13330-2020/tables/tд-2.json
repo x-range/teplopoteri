@@ -1,0 +1,387 @@
+{
+  "schema_version": "1.0",
+  "table_id": "SP60-2020:TД.2",
+  "document_id": "SP60-2020",
+  "number": "Д.2",
+  "title": "t н - нормируемая температура воздуха, °C, в обслуживаемой зоне или на рабочих местах в рабочей зоне помещения; , - допустимые отклонения температуры воздуха, °C, в струе приточного воздуха от нормируемой температуры воздуха в обслуживаемой или рабочей зоне, принимают по таблице Д.2.",
+  "description": "Таблица Д.2 «t н - нормируемая температура воздуха, °C, в обслуживаемой зоне или на рабочих местах в рабочей зоне помещения; , - допустимые отклонения температуры воздуха, °C, в струе приточного воздуха от нормируемой температуры воздуха в обслуживаемой или рабочей зоне, принимают по таблице Д.2.». Документ: СП 60.13330.2020. Строк: 6. Источник: HTML-таблица 8. Значения доступны для машиночитаемых запросов после проверки схемы.",
+  "table_kind": "normative",
+  "applicability": "Применять с учётом описания, примечаний и пункта документа.",
+  "source": {
+    "document_url": "https://meganorm.ru/mega_doc/norm_update_01082026/metodika/0/sp_60_13330_2020_svod_pravil_otoplenie_ventilyatsiya_i.html",
+    "html_table_index": 8,
+    "md": "references/normatives/sp-60-13330-2020.md",
+    "pdf": "references/normatives/pdf/sp-60-13330-2020.pdf",
+    "anchor": "Par1979",
+    "clause_title": "Таблица Д.2"
+  },
+  "columns": [
+    {
+      "id": "c001",
+      "title": "Параметры микроклимата",
+      "type": "string"
+    },
+    {
+      "id": "c002",
+      "title": "Помещения",
+      "type": "string"
+    },
+    {
+      "id": "c003",
+      "title": "Допустимые отклонения температуры воздуха, °C",
+      "type": "string"
+    },
+    {
+      "id": "c004",
+      "title": "Столбец 4",
+      "type": "string"
+    },
+    {
+      "id": "c005",
+      "title": "Столбец 5",
+      "type": "string"
+    },
+    {
+      "id": "c006",
+      "title": "Столбец 6",
+      "type": "string"
+    }
+  ],
+  "header_rows": [
+    1
+  ],
+  "rows": [
+    {
+      "row_id": "r001",
+      "source_row": 1,
+      "description": "Параметры микроклимата Помещения Допустимые отклонения температуры воздуха, °C",
+      "values": {
+        "c001": "Параметры микроклимата",
+        "c002": "Помещения",
+        "c003": "Допустимые отклонения температуры воздуха, °C"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Параметры микроклимата",
+          "value": "Параметры микроклимата",
+          "value_type": "string",
+          "row_span": 4,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Помещения",
+          "value": "Помещения",
+          "value_type": "string",
+          "row_span": 4,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Допустимые отклонения температуры воздуха, °C",
+          "value": "Допустимые отклонения температуры воздуха, °C",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 4
+        }
+      ]
+    },
+    {
+      "row_id": "r002",
+      "source_row": 2,
+      "description": "при восполнении недостатков теплоты в помещении при ассимиляции избытков теплоты в помещении",
+      "values": {
+        "c001": "при восполнении недостатков теплоты в помещении",
+        "c002": "при ассимиляции избытков теплоты в помещении"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "при восполнении недостатков теплоты в помещении",
+          "value": "при восполнении недостатков теплоты в помещении",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 2
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "при ассимиляции избытков теплоты в помещении",
+          "value": "при ассимиляции избытков теплоты в помещении",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 2
+        }
+      ]
+    },
+    {
+      "row_id": "r003",
+      "source_row": 3,
+      "description": "Размещение людей",
+      "values": {
+        "c001": "Размещение людей"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Размещение людей",
+          "value": "Размещение людей",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 4
+        }
+      ]
+    },
+    {
+      "row_id": "r004",
+      "source_row": 4,
+      "description": "в зоне прямого воздействия и обратного потока приточной струи вне зоны прямого воздействия и обратного потока приточной струи в зоне прямого воздействия приточной струи вне зоны прямого воздействия приточной струи",
+      "values": {
+        "c001": "в зоне прямого воздействия и обратного потока приточной струи",
+        "c002": "вне зоны прямого воздействия и обратного потока приточной струи",
+        "c003": "в зоне прямого воздействия приточной струи",
+        "c004": "вне зоны прямого воздействия приточной струи"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "в зоне прямого воздействия и обратного потока приточной струи",
+          "value": "в зоне прямого воздействия и обратного потока приточной струи",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "вне зоны прямого воздействия и обратного потока приточной струи",
+          "value": "вне зоны прямого воздействия и обратного потока приточной струи",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "в зоне прямого воздействия приточной струи",
+          "value": "в зоне прямого воздействия приточной струи",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "вне зоны прямого воздействия приточной струи",
+          "value": "вне зоны прямого воздействия приточной струи",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r005",
+      "source_row": 5,
+      "description": "Допустимые Жилые, общественные и административно-бытовые 3 3,5 1,5 2",
+      "values": {
+        "c001": "Допустимые",
+        "c002": "Жилые, общественные и административно-бытовые",
+        "c003": 3,
+        "c004": 3.5,
+        "c005": 1.5,
+        "c006": 2
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Допустимые",
+          "value": "Допустимые",
+          "value_type": "string",
+          "row_span": 3,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Жилые, общественные и административно-бытовые",
+          "value": "Жилые, общественные и административно-бытовые",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "3",
+          "value": 3,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "3,5",
+          "value": 3.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "1,5",
+          "value": 1.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "2",
+          "value": 2,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r006",
+      "source_row": 6,
+      "description": "Производственные 5 6 2 2,5",
+      "values": {
+        "c001": "Производственные",
+        "c002": 5,
+        "c003": 6,
+        "c004": 2,
+        "c005": 2.5
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Производственные",
+          "value": "Производственные",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "5",
+          "value": 5,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "6",
+          "value": 6,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "2",
+          "value": 2,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "2,5",
+          "value": 2.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r007",
+      "source_row": 7,
+      "description": "Любые, за исключением помещений, к которым предъявляются специальные технологические требования 1 1,5 1 1,5",
+      "values": {
+        "c001": "Любые, за исключением помещений, к которым предъявляются специальные технологические требования",
+        "c002": 1,
+        "c003": 1.5,
+        "c004": 1,
+        "c005": 1.5
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Любые, за исключением помещений, к которым предъявляются специальные технологические требования",
+          "value": "Любые, за исключением помещений, к которым предъявляются специальные технологические требования",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "1",
+          "value": 1,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "1,5",
+          "value": 1.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "1",
+          "value": 1,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "1,5",
+          "value": 1.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review_status": "machine_checked",
+  "review": {
+    "method": "Структурная выгрузка HTML и автоматическая проверка схемы",
+    "checked_at": "2026-11-27",
+    "source_cell_count": 26,
+    "extracted_cell_count": 26
+  },
+  "schema": "tables/tд-2.schema.json"
+}

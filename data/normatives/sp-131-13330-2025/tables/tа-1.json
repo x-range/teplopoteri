@@ -1,0 +1,1136 @@
+{
+  "schema_version": "1.0",
+  "table_id": "SP131-2025:TА.1",
+  "document_id": "SP131-2025",
+  "number": "А.1",
+  "title": "КЛИМАТИЧЕСКИЕ КРИТЕРИИ РАЙОНОВ ДЛЯ СТРОИТЕЛЬСТВА Климатические критерии районов для строительства",
+  "description": "Таблица А.1 «КЛИМАТИЧЕСКИЕ КРИТЕРИИ РАЙОНОВ ДЛЯ СТРОИТЕЛЬСТВА Климатические критерии районов для строительства». Документ: СП 131.13330.2025. Строк: 17. Источник: HTML-таблица 23. Значения доступны для машиночитаемых запросов после проверки схемы.",
+  "table_kind": "normative",
+  "applicability": "Применять с учётом описания, примечаний и пункта документа.",
+  "source": {
+    "document_url": "https://meganorm.ru/mega_doc/norm_update_01112025/pravila/0/sp_131_13330_2025_svod_pravil_stroitelnaya_klimatologiya.html",
+    "html_table_index": 23,
+    "md": "references/normatives/sp-131-13330-2025.md",
+    "pdf": "references/normatives/pdf/sp-131-13330-2025.pdf",
+    "anchor": "Par68041",
+    "clause_title": "Климатические критерии районов для строительства"
+  },
+  "columns": [
+    {
+      "id": "c001",
+      "title": "Климатические районы",
+      "type": "string"
+    },
+    {
+      "id": "c002",
+      "title": "Климатические подрайоны",
+      "type": "string"
+    },
+    {
+      "id": "c003",
+      "title": "Средняя месячная температура воздуха в январе, °C (таблица 7.1)",
+      "type": "string"
+    },
+    {
+      "id": "c004",
+      "title": "Средняя скорость ветра за три зимних месяца, м/с (таблица 12.1)",
+      "type": "string"
+    },
+    {
+      "id": "c005",
+      "title": "Максимальная из средних месячных температур воздуха, °C (таблица 7.1)",
+      "type": "string"
+    },
+    {
+      "id": "c006",
+      "title": "Средняя месячная относительная влажность воздуха наиболее теплого месяца, % (таблица 6.1)",
+      "type": "string"
+    }
+  ],
+  "header_rows": [
+    1
+  ],
+  "rows": [
+    {
+      "row_id": "r001",
+      "source_row": 1,
+      "description": "Климатические районы Климатические подрайоны Средняя месячная температура воздуха в январе, °C (таблица 7.1) Средняя скорость ветра за три зимних месяца, м/с (таблица 12.1) Максимальная из средних месячных температур воздуха, °C (таблица 7.1) Средняя месячная относительная влажность воздуха наиболее теплого месяца, % (таблица 6.1)",
+      "values": {
+        "c001": "Климатические районы",
+        "c002": "Климатические подрайоны",
+        "c003": "Средняя месячная температура воздуха в январе, °C (таблица 7.1)",
+        "c004": "Средняя скорость ветра за три зимних месяца, м/с (таблица 12.1)",
+        "c005": "Максимальная из средних месячных температур воздуха, °C (таблица 7.1)",
+        "c006": "Средняя месячная относительная влажность воздуха наиболее теплого месяца, % (таблица 6.1)"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Климатические районы",
+          "value": "Климатические районы",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Климатические подрайоны",
+          "value": "Климатические подрайоны",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Средняя месячная температура воздуха в январе, °C (таблица 7.1)",
+          "value": "Средняя месячная температура воздуха в январе, °C (таблица 7.1)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "Средняя скорость ветра за три зимних месяца, м/с (таблица 12.1)",
+          "value": "Средняя скорость ветра за три зимних месяца, м/с (таблица 12.1)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "Максимальная из средних месячных температур воздуха, °C (таблица 7.1)",
+          "value": "Максимальная из средних месячных температур воздуха, °C (таблица 7.1)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "Средняя месячная относительная влажность воздуха наиболее теплого месяца, % (таблица 6.1)",
+          "value": "Средняя месячная относительная влажность воздуха наиболее теплого месяца, % (таблица 6.1)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r002",
+      "source_row": 2,
+      "description": "I IА От -32 и ниже - От +4 до +19 -",
+      "values": {
+        "c001": "I",
+        "c002": "IА",
+        "c003": "От -32 и ниже",
+        "c004": null,
+        "c005": "От +4 до +19",
+        "c006": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "I",
+          "value": "I",
+          "value_type": "string",
+          "row_span": 5,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "IА",
+          "value": "IА",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "От -32 и ниже",
+          "value": "От -32 и ниже",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "От +4 до +19",
+          "value": "От +4 до +19",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r003",
+      "source_row": 3,
+      "description": "IБ От -28 и ниже 5 и более От 0 до +13 Более 75",
+      "values": {
+        "c001": "IБ",
+        "c002": "От -28 и ниже",
+        "c003": "5 и более",
+        "c004": "От 0 до +13",
+        "c005": "Более 75"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "IБ",
+          "value": "IБ",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "От -28 и ниже",
+          "value": "От -28 и ниже",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "5 и более",
+          "value": "5 и более",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "От 0 до +13",
+          "value": "От 0 до +13",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "Более 75",
+          "value": "Более 75",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r004",
+      "source_row": 4,
+      "description": "IВ От -14 до -28 - От +12 до +21 -",
+      "values": {
+        "c001": "IВ",
+        "c002": "От -14 до -28",
+        "c003": null,
+        "c004": "От +12 до +21",
+        "c005": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "IВ",
+          "value": "IВ",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "От -14 до -28",
+          "value": "От -14 до -28",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "От +12 до +21",
+          "value": "От +12 до +21",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r005",
+      "source_row": 5,
+      "description": "IГ От -14 до -28 5 и более От 0 до +14 Более 75",
+      "values": {
+        "c001": "IГ",
+        "c002": "От -14 до -28",
+        "c003": "5 и более",
+        "c004": "От 0 до +14",
+        "c005": "Более 75"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "IГ",
+          "value": "IГ",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "От -14 до -28",
+          "value": "От -14 до -28",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "5 и более",
+          "value": "5 и более",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "От 0 до +14",
+          "value": "От 0 до +14",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "Более 75",
+          "value": "Более 75",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r006",
+      "source_row": 6,
+      "description": "IД От -14 до -32 - От +10 до +20 -",
+      "values": {
+        "c001": "IД",
+        "c002": "От -14 до -32",
+        "c003": null,
+        "c004": "От +10 до +20",
+        "c005": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "IД",
+          "value": "IД",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "От -14 до -32",
+          "value": "От -14 до -32",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "От +10 до +20",
+          "value": "От +10 до +20",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r007",
+      "source_row": 7,
+      "description": "II IIА От -4 до -14 5 и более От +8 до +12 Более 75",
+      "values": {
+        "c001": "II",
+        "c002": "IIА",
+        "c003": "От -4 до -14",
+        "c004": "5 и более",
+        "c005": "От +8 до +12",
+        "c006": "Более 75"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "II",
+          "value": "II",
+          "value_type": "string",
+          "row_span": 4,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "IIА",
+          "value": "IIА",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "От -4 до -14",
+          "value": "От -4 до -14",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "5 и более",
+          "value": "5 и более",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "От +8 до +12",
+          "value": "От +8 до +12",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "Более 75",
+          "value": "Более 75",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r008",
+      "source_row": 8,
+      "description": "IIБ От -3 до -5 5 и более От +12 до +21 Более 75",
+      "values": {
+        "c001": "IIБ",
+        "c002": "От -3 до -5",
+        "c003": "5 и более",
+        "c004": "От +12 до +21",
+        "c005": "Более 75"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "IIБ",
+          "value": "IIБ",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "От -3 до -5",
+          "value": "От -3 до -5",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "5 и более",
+          "value": "5 и более",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "От +12 до +21",
+          "value": "От +12 до +21",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "Более 75",
+          "value": "Более 75",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r009",
+      "source_row": 9,
+      "description": "IIВ От -4 до -14 - От +12 до +21 -",
+      "values": {
+        "c001": "IIВ",
+        "c002": "От -4 до -14",
+        "c003": null,
+        "c004": "От +12 до +21",
+        "c005": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "IIВ",
+          "value": "IIВ",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "От -4 до -14",
+          "value": "От -4 до -14",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "От +12 до +21",
+          "value": "От +12 до +21",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r010",
+      "source_row": 10,
+      "description": "IIГ От -5 до -14 5 и более От +12 до +21 Более 75",
+      "values": {
+        "c001": "IIГ",
+        "c002": "От -5 до -14",
+        "c003": "5 и более",
+        "c004": "От +12 до +21",
+        "c005": "Более 75"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "IIГ",
+          "value": "IIГ",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "От -5 до -14",
+          "value": "От -5 до -14",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "5 и более",
+          "value": "5 и более",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "От +12 до +21",
+          "value": "От +12 до +21",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "Более 75",
+          "value": "Более 75",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r011",
+      "source_row": 11,
+      "description": "III IIIА От -14 до -20 - От +21 до +25 -",
+      "values": {
+        "c001": "III",
+        "c002": "IIIА",
+        "c003": "От -14 до -20",
+        "c004": null,
+        "c005": "От +21 до +25",
+        "c006": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "III",
+          "value": "III",
+          "value_type": "string",
+          "row_span": 3,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "IIIА",
+          "value": "IIIА",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "От -14 до -20",
+          "value": "От -14 до -20",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "От +21 до +25",
+          "value": "От +21 до +25",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r012",
+      "source_row": 12,
+      "description": "IIIБ От -5 до +2 - От +21 до +25 -",
+      "values": {
+        "c001": "IIIБ",
+        "c002": "От -5 до +2",
+        "c003": null,
+        "c004": "От +21 до +25",
+        "c005": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "IIIБ",
+          "value": "IIIБ",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "От -5 до +2",
+          "value": "От -5 до +2",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "От +21 до +25",
+          "value": "От +21 до +25",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r013",
+      "source_row": 13,
+      "description": "IIIВ От -5 до -14 - От +21 до +25 -",
+      "values": {
+        "c001": "IIIВ",
+        "c002": "От -5 до -14",
+        "c003": null,
+        "c004": "От +21 до +25",
+        "c005": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "IIIВ",
+          "value": "IIIВ",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "От -5 до -14",
+          "value": "От -5 до -14",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "От +21 до +25",
+          "value": "От +21 до +25",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r014",
+      "source_row": 14,
+      "description": "IV IVА От -10 до +2 - От +28 и выше -",
+      "values": {
+        "c001": "IV",
+        "c002": "IVА",
+        "c003": "От -10 до +2",
+        "c004": null,
+        "c005": "От +28 и выше",
+        "c006": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "IV",
+          "value": "IV",
+          "value_type": "string",
+          "row_span": 4,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "IVА",
+          "value": "IVА",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "От -10 до +2",
+          "value": "От -10 до +2",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "От +28 и выше",
+          "value": "От +28 и выше",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r015",
+      "source_row": 15,
+      "description": "IVБ От +2 до +6 - От +22 до +28 50 и более в 15 ч",
+      "values": {
+        "c001": "IVБ",
+        "c002": "От +2 до +6",
+        "c003": null,
+        "c004": "От +22 до +28",
+        "c005": "50 и более в 15 ч"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "IVБ",
+          "value": "IVБ",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "От +2 до +6",
+          "value": "От +2 до +6",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "От +22 до +28",
+          "value": "От +22 до +28",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "50 и более в 15 ч",
+          "value": "50 и более в 15 ч",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r016",
+      "source_row": 16,
+      "description": "IVВ От 0 до +2 - От +25 до +28 -",
+      "values": {
+        "c001": "IVВ",
+        "c002": "От 0 до +2",
+        "c003": null,
+        "c004": "От +25 до +28",
+        "c005": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "IVВ",
+          "value": "IVВ",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "От 0 до +2",
+          "value": "От 0 до +2",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "От +25 до +28",
+          "value": "От +25 до +28",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r017",
+      "source_row": 17,
+      "description": "IVГ От -15 до 0 - От +25 до +28 -",
+      "values": {
+        "c001": "IVГ",
+        "c002": "От -15 до 0",
+        "c003": null,
+        "c004": "От +25 до +28",
+        "c005": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "IVГ",
+          "value": "IVГ",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "От -15 до 0",
+          "value": "От -15 до 0",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "От +25 до +28",
+          "value": "От +25 до +28",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r018",
+      "source_row": 18,
+      "description": "Примечание - Климатический подрайон IД характеризуется продолжительностью холодного периода года (со средней суточной температурой воздуха ниже 0 °C) 190 дней в году и более.",
+      "values": {
+        "c001": "Примечание - Климатический подрайон IД характеризуется продолжительностью холодного периода года (со средней суточной температурой воздуха ниже 0 °C) 190 дней в году и более."
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Примечание - Климатический подрайон IД характеризуется продолжительностью холодного периода года (со средней суточной температурой воздуха ниже 0 °C) 190 дней в году и более.",
+          "value": "Примечание - Климатический подрайон IД характеризуется продолжительностью холодного периода года (со средней суточной температурой воздуха ниже 0 °C) 190 дней в году и более.",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 6
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review_status": "machine_checked",
+  "review": {
+    "method": "Структурная выгрузка HTML и автоматическая проверка схемы",
+    "checked_at": "2026-11-27",
+    "source_cell_count": 91,
+    "extracted_cell_count": 91
+  },
+  "schema": "tables/tа-1.schema.json"
+}

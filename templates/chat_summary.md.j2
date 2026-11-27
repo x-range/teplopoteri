@@ -1,0 +1,25 @@
+## Расчёт теплопотерь: {{ result.project.name }}
+
+**Итоговая нагрузка: {{ result.summary.total_heat_kw|round(3) }} кВт** ({{ result.summary.total_heat_w|round(1) }} Вт).
+
+- Трансмиссия через ограждения: {{ result.summary.transmission_heat_w|round(1) }} Вт.
+- Вентиляция: {{ result.summary.ventilation_heat_w|round(1) }} Вт.
+- Инфильтрация: {{ result.summary.infiltration_heat_w|round(1) }} Вт.
+- Нагрев вносимых материалов: {{ result.summary.material_heating_w|round(1) }} Вт.
+- Бытовые теплопоступления вычтены: {{ result.summary.internal_gains_w|round(1) }} Вт.
+- Помещений: {{ result.summary.room_count }}; площадь: {{ result.summary.area_m2|round(2) }} м².
+
+Нагрузки по функциональным группам:
+{% for row in result.by_category %}- {{ row.name }}: {{ (row.total_heat_w / 1000)|round(3) }} кВт.
+{% endfor %}
+Проверка формул: **{{ result.verification.status }}** — {{ result.verification.message }}
+{% if result.warnings %}
+Предупреждения:
+{% for warning in result.warnings %}- {{ warning }}
+{% endfor %}{% endif %}
+{% if assumptions %}
+В расчёте есть {{ assumptions|length }} явных допущений; полный перечень находится в XLSX и отчёте.
+{% endif %}
+{% if result.presentation and 'xlsx' in result.presentation.formats %}
+Файл расчёта: [heat_loss_calculation.xlsx](heat_loss_calculation.xlsx)
+{% endif %}

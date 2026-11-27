@@ -1,0 +1,1596 @@
+{
+  "schema_version": "1.0",
+  "document_id": "SP230-2015",
+  "clauses": [
+    {
+      "clause_id": "Par1",
+      "number": null,
+      "title": "Утвержден",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par1",
+      "tables": [
+        {
+          "table_id": "SP230-2015:H001",
+          "role": "layout"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par84",
+      "number": null,
+      "title": "5 Расчет приведенного сопротивления теплопередаче фрагмента теплозащитной оболочки здания или выделенной ограждающей конструкции",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par84",
+      "tables": [
+        {
+          "table_id": "SP230-2015:H002",
+          "role": "layout"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par140",
+      "number": null,
+      "title": "6 Расчет удельных потерь теплоты через неоднородности ограждающей конструкции",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par140",
+      "tables": [
+        {
+          "table_id": "SP230-2015:H003",
+          "role": "layout"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par305",
+      "number": null,
+      "title": "А.3.6 Тонкостенные панели (в том числе сэндвич-панели)",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par305",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TА.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par475",
+      "number": null,
+      "title": "Типовая разбивка на теплозащитные элементы",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par475",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TА.2",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par552",
+      "number": null,
+      "title": "Приложение Б",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par552",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TБ.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par644",
+      "number": null,
+      "title": "Таблица Б.2",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par644",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TБ.2",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TБ.3",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par739",
+      "number": null,
+      "title": "ПРИМЕР ПОДБОРА ТЕПЛОЗАЩИТНЫХ ЭЛЕМЕНТОВ СТЕНЫ",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par739",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TВ.1",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TВ.2",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TВ.3",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par940",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C),",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par940",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.1",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.2",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par1080",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C),",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par1080",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.3",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par1166",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/°C, для тарельчатого анкера",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par1166",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.4",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par1215",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), для узла сопряжения",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par1215",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.5",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:H017",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.6",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:H019",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.7",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:H021",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par1472",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), для узла сопряжения",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par1472",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.8",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:H023",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:H024",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:H025",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par1647",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), для узла сопряжения",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par1647",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.10",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.11",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:H028",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.12",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:H030",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.13",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:H032",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.14",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:H034",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par2035",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), для узла сопряжения",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par2035",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.15",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par2077",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), для узла сопряжения",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par2077",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.16",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.17",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:H038",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.18",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:H040",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.19",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:H042",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.20",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:H044",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par2457",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), для узла",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par2457",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.21",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.22",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:H047",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.23",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:H049",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par2718",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), для узла сопряжения",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par2718",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.24",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:H051",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par2820",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), для узла сопряжения",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par2820",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.25",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:H053",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par2929",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), для узла сопряжения",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par2929",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.26",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:H055",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:H056",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par3100",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), для угла кладки",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par3100",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.27",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.27а",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par3185",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), для угла СФТК",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par3185",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.28",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par3222",
+      "number": null,
+      "title": "Максимальный относительный перепад температуры",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par3222",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.28а",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par3274",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), для узла примыкания",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par3274",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.29",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.30",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.31",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par3406",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), для узла",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par3406",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.32",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par3442",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), для узла примыкания",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par3442",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.33",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:H066",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.35",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.36",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.37",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par3675",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), для узла примыкания",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par3675",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.38",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par3728",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), для узла примыкания",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par3728",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.39",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par3802",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), для узла примыкания",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par3802",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.40",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:H073",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:H074",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par4031",
+      "number": null,
+      "title": "Удельные потери теплоты арматуры , Вт/°C, в зависимости",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par4031",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.41",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par4070",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м °C). Сетка",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par4070",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.42",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.43",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par4122",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м °C). Сетка",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par4122",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.44",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par4151",
+      "number": null,
+      "title": "Удельные потери теплоты шпонок , Вт/°C,",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par4151",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.45",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par4176",
+      "number": null,
+      "title": "Удельные потери теплоты ребер , Вт/(м °C),",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par4176",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.46",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par4238",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C),",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par4238",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.47",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par4283",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C),",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par4283",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.48",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.49",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par4353",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/°C,",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par4353",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.50",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par4391",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), для узла",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par4391",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.51",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par4425",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), узла",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par4425",
+      "tables": [
+        {
+          "table_id": "SP230-2015:H086",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:H087",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par4499",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), узла",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par4499",
+      "tables": [
+        {
+          "table_id": "SP230-2015:H088",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par4544",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), узла",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par4544",
+      "tables": [
+        {
+          "table_id": "SP230-2015:H089",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:H090",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par4618",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), узла",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par4618",
+      "tables": [
+        {
+          "table_id": "SP230-2015:H091",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par4661",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), для узла",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par4661",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.58",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.59",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.60",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par4757",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), для узла сопряжения",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par4757",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.61",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.62",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par4833",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), для узла сопряжения",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par4833",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.63",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par4876",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C),",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par4876",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.64",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.65",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.66",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.67",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par5009",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), для узла примыкания",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par5009",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.68",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par5052",
+      "number": null,
+      "title": "Рисунок Г.7а - Назначение плоскости сечения кронштейна",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par5052",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.69",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.70",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.71",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.72",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.73",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.74",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.75",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.76",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.77",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.78",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.79",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.80",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.81",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.82",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.83",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.84",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.85",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.86",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.87",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.88",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.89",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.90",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.91",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.92",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.93",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.94",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.95",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.96",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.97",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.98",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.99",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.100",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.101",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.102",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.103",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par5855",
+      "number": null,
+      "title": "Удельные потери теплоты, Вт/°C, через кронштейн",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par5855",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.104",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par5904",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), через горизонтальную",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par5904",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.105",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.106",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.107",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par5970",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), через горизонтальную",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par5970",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.108",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par6017",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/°C,",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par6017",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.109",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par6069",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), для узла сопряжения",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par6069",
+      "tables": [
+        {
+          "table_id": "SP230-2015:H144",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:H145",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:H146",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:H147",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:H148",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:H149",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:H150",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:H151",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par6317",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), для узла сопряжения",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par6317",
+      "tables": [
+        {
+          "table_id": "SP230-2015:H152",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:H153",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:H154",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par6416",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), узла сопряжения стены",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par6416",
+      "tables": [
+        {
+          "table_id": "SP230-2015:H155",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:H156",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par6497",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), для узла сопряжения",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par6497",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.121",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.122",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par6565",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), для узла сопряжения",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par6565",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.123",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par6635",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), для узла примыкания",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par6635",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.124",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par6683",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), для узла примыкания",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par6683",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.125",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par6731",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), за счет устройства",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par6731",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.126",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par6778",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/°C, за счет установки аэратора",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par6778",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.127",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par6811",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/°C, за счет пропуска",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par6811",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.128",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par6860",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/°C, за счет пропуска пучка",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par6860",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.129",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par6902",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/°C, за счет прохождения",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par6902",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.130",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par6931",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/°C, за счет прохождения",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par6931",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.131",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par6975",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/°C, за счет прохождения",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par6975",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.132",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.133",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.134",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par7076",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/°C, за счет прохождения",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par7076",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.135",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par7124",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C),",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par7124",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.136",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par7162",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C),",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par7162",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.137",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par7187",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/°C, вариантов телескопического",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par7187",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.138",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par7233",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), узла прохождения",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par7233",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.139",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par7273",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), узла прохождения",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par7273",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.140",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par7313",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/°C, узла прохождения",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par7313",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.141",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par7369",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), для узла стыка панелей",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par7369",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.142",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.143",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.144",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.145",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.146",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.147",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.148",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.149",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.150",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.151",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.152",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.153",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.154",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.155",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par7635",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), для узла нижнего",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par7635",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.156",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par7658",
+      "number": null,
+      "title": "Рисунок Г.28 - Схема узла сопряжения панорамного остекления",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par7658",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.157",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.157а",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.158",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:TГ.158а",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par7776",
+      "number": null,
+      "title": "Рисунок Г.29 - Стык стены вне грунта со стеной в грунте (А)",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par7776",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.159",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par7802",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), стыка стены",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par7802",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.160",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par7825",
+      "number": null,
+      "title": "Удельные потери теплоты , Вт/(м·°C), угол стены в грунте",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par7825",
+      "tables": [
+        {
+          "table_id": "SP230-2015:TГ.161",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP230-2015:H200",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    }
+  ]
+}

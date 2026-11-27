@@ -1,0 +1,1000 @@
+{
+  "schema_version": "1.0",
+  "table_id": "SP60-2020:TЕ.1",
+  "document_id": "SP60-2020",
+  "number": "Е.1",
+  "title": "ТЕМПЕРАТУРА И СКОРОСТЬ ДВИЖЕНИЯ ВОЗДУХА ПРИ ВОЗДУШНОМ ДУШИРОВАНИИ",
+  "description": "Таблица Е.1 «ТЕМПЕРАТУРА И СКОРОСТЬ ДВИЖЕНИЯ ВОЗДУХА ПРИ ВОЗДУШНОМ ДУШИРОВАНИИ». Документ: СП 60.13330.2020. Строк: 13. Источник: HTML-таблица 9. Значения доступны для машиночитаемых запросов после проверки схемы.",
+  "table_kind": "normative",
+  "applicability": "Применять с учётом описания, примечаний и пункта документа.",
+  "source": {
+    "document_url": "https://meganorm.ru/mega_doc/norm_update_01082026/metodika/0/sp_60_13330_2020_svod_pravil_otoplenie_ventilyatsiya_i.html",
+    "html_table_index": 9,
+    "md": "references/normatives/sp-60-13330-2020.md",
+    "pdf": "references/normatives/pdf/sp-60-13330-2020.pdf",
+    "anchor": "Par2014",
+    "clause_title": "ТЕМПЕРАТУРА И СКОРОСТЬ ДВИЖЕНИЯ ВОЗДУХА"
+  },
+  "columns": [
+    {
+      "id": "c001",
+      "title": "Категория работ",
+      "type": "string"
+    },
+    {
+      "id": "c002",
+      "title": "Температура воздуха вне струи, °C",
+      "type": "string"
+    },
+    {
+      "id": "c003",
+      "title": "Средняя на 1 м 2 скорость воздуха в душирующей струе на рабочем месте, м/с",
+      "type": "string"
+    },
+    {
+      "id": "c004",
+      "title": "Температура смеси воздуха в душирующей струе, °C, на рабочем месте при поверхностной плотности лучистого теплового потока, Вт/м 2",
+      "type": "string"
+    },
+    {
+      "id": "c005",
+      "title": "Столбец 5",
+      "type": "string"
+    },
+    {
+      "id": "c006",
+      "title": "Столбец 6",
+      "type": "string"
+    },
+    {
+      "id": "c007",
+      "title": "Столбец 7",
+      "type": "string"
+    },
+    {
+      "id": "c008",
+      "title": "Столбец 8",
+      "type": "string"
+    }
+  ],
+  "header_rows": [
+    1
+  ],
+  "rows": [
+    {
+      "row_id": "r001",
+      "source_row": 1,
+      "description": "Категория работ Температура воздуха вне струи, °C Средняя на 1 м 2 скорость воздуха в душирующей струе на рабочем месте, м/с Температура смеси воздуха в душирующей струе, °C, на рабочем месте при поверхностной плотности лучистого теплового потока, Вт/м 2",
+      "values": {
+        "c001": "Категория работ",
+        "c002": "Температура воздуха вне струи, °C",
+        "c003": "Средняя на 1 м 2 скорость воздуха в душирующей струе на рабочем месте, м/с",
+        "c004": "Температура смеси воздуха в душирующей струе, °C, на рабочем месте при поверхностной плотности лучистого теплового потока, Вт/м 2"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Категория работ",
+          "value": "Категория работ",
+          "value_type": "string",
+          "row_span": 2,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Температура воздуха вне струи, °C",
+          "value": "Температура воздуха вне струи, °C",
+          "value_type": "string",
+          "row_span": 2,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Средняя на 1 м 2 скорость воздуха в душирующей струе на рабочем месте, м/с",
+          "value": "Средняя на 1 м 2 скорость воздуха в душирующей струе на рабочем месте, м/с",
+          "value_type": "string",
+          "row_span": 2,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "Температура смеси воздуха в душирующей струе, °C, на рабочем месте при поверхностной плотности лучистого теплового потока, Вт/м 2",
+          "value": "Температура смеси воздуха в душирующей струе, °C, на рабочем месте при поверхностной плотности лучистого теплового потока, Вт/м 2",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 5
+        }
+      ]
+    },
+    {
+      "row_id": "r002",
+      "source_row": 2,
+      "description": "140 - 350 700 1400 2100 2800",
+      "values": {
+        "c001": "140 - 350",
+        "c002": 700,
+        "c003": 1400,
+        "c004": 2100,
+        "c005": 2800
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "140 - 350",
+          "value": "140 - 350",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "700",
+          "value": 700,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "1400",
+          "value": 1400,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "2100",
+          "value": 2100,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "2800",
+          "value": 2800,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r003",
+      "source_row": 3,
+      "description": "Легкая - Iа, Iб Принимают по таблице Д.2 1 28 24 21 16 -",
+      "values": {
+        "c001": "Легкая - Iа, Iб",
+        "c002": "Принимают по таблице Д.2",
+        "c003": 1,
+        "c004": 28,
+        "c005": 24,
+        "c006": 21,
+        "c007": 16,
+        "c008": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Легкая - Iа, Iб",
+          "value": "Легкая - Iа, Iб",
+          "value_type": "string",
+          "row_span": 4,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Принимают по таблице Д.2",
+          "value": "Принимают по таблице Д.2",
+          "value_type": "string",
+          "row_span": 11,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "1",
+          "value": 1,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "28",
+          "value": 28,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "24",
+          "value": 24,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "21",
+          "value": 21,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "16",
+          "value": 16,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r004",
+      "source_row": 4,
+      "description": "2 - 28 26 24 20",
+      "values": {
+        "c001": 2,
+        "c002": null,
+        "c003": 28,
+        "c004": 26,
+        "c005": 24,
+        "c006": 20
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "2",
+          "value": 2,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "28",
+          "value": 28,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "26",
+          "value": 26,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "24",
+          "value": 24,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "20",
+          "value": 20,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r005",
+      "source_row": 5,
+      "description": "3 - - 28 26 24",
+      "values": {
+        "c001": 3,
+        "c002": null,
+        "c003": null,
+        "c004": 28,
+        "c005": 26,
+        "c006": 24
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "3",
+          "value": 3,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "28",
+          "value": 28,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "26",
+          "value": 26,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "24",
+          "value": 24,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r006",
+      "source_row": 6,
+      "description": "3,5 - - - 27 25",
+      "values": {
+        "c001": 3.5,
+        "c002": null,
+        "c003": null,
+        "c004": null,
+        "c005": 27,
+        "c006": 25
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "3,5",
+          "value": 3.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "27",
+          "value": 27,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "25",
+          "value": 25,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r007",
+      "source_row": 7,
+      "description": "Средней тяжести - IIа, IIб 1 27 22 - - -",
+      "values": {
+        "c001": "Средней тяжести - IIа, IIб",
+        "c002": 1,
+        "c003": 27,
+        "c004": 22,
+        "c005": null,
+        "c006": null,
+        "c007": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Средней тяжести - IIа, IIб",
+          "value": "Средней тяжести - IIа, IIб",
+          "value_type": "string",
+          "row_span": 4,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "1",
+          "value": 1,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "27",
+          "value": 27,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "22",
+          "value": 22,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r008",
+      "source_row": 8,
+      "description": "2 28 24 21 16 -",
+      "values": {
+        "c001": 2,
+        "c002": 28,
+        "c003": 24,
+        "c004": 21,
+        "c005": 16,
+        "c006": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "2",
+          "value": 2,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "28",
+          "value": 28,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "24",
+          "value": 24,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "21",
+          "value": 21,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "16",
+          "value": 16,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r009",
+      "source_row": 9,
+      "description": "3 - 27 24 21 18",
+      "values": {
+        "c001": 3,
+        "c002": null,
+        "c003": 27,
+        "c004": 24,
+        "c005": 21,
+        "c006": 18
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "3",
+          "value": 3,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "27",
+          "value": 27,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "24",
+          "value": 24,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "21",
+          "value": 21,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "18",
+          "value": 18,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r010",
+      "source_row": 10,
+      "description": "3,5 - 28 25 22 19",
+      "values": {
+        "c001": 3.5,
+        "c002": null,
+        "c003": 28,
+        "c004": 25,
+        "c005": 22,
+        "c006": 19
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "3,5",
+          "value": 3.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "28",
+          "value": 28,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "25",
+          "value": 25,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "22",
+          "value": 22,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "19",
+          "value": 19,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r011",
+      "source_row": 11,
+      "description": "Тяжелая - III 2 25 19 16 - -",
+      "values": {
+        "c001": "Тяжелая - III",
+        "c002": 2,
+        "c003": 25,
+        "c004": 19,
+        "c005": 16,
+        "c006": null,
+        "c007": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Тяжелая - III",
+          "value": "Тяжелая - III",
+          "value_type": "string",
+          "row_span": 3,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "2",
+          "value": 2,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "25",
+          "value": 25,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "19",
+          "value": 19,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "16",
+          "value": 16,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r012",
+      "source_row": 12,
+      "description": "3 26 22 20 18 17",
+      "values": {
+        "c001": 3,
+        "c002": 26,
+        "c003": 22,
+        "c004": 20,
+        "c005": 18,
+        "c006": 17
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "3",
+          "value": 3,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "26",
+          "value": 26,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "22",
+          "value": 22,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "20",
+          "value": 20,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "18",
+          "value": 18,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "17",
+          "value": 17,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r013",
+      "source_row": 13,
+      "description": "3,5 - 23 22 20 19",
+      "values": {
+        "c001": 3.5,
+        "c002": null,
+        "c003": 23,
+        "c004": 22,
+        "c005": 20,
+        "c006": 19
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "3,5",
+          "value": 3.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "23",
+          "value": 23,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "22",
+          "value": 22,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "20",
+          "value": 20,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "19",
+          "value": 19,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r014",
+      "source_row": 14,
+      "description": "Примечания 1 При температуре воздуха вне струи, отличающейся от указанной в настоящей таблице, температуру смеси воздуха в душирующей струе на рабочем месте следует повышать или понижать на 0,4 °C на каждый градус разности значения, приведенного в настоящей таблице, но принимать не ниже 16 °C. 2 Поверхностную плотность лучистого теплового потока следует принимать равной средней за время облучения. 3 При длительности воздействия лучистого теплового потока менее 15 или более 30 мин непрерывной раб",
+      "values": {
+        "c001": "Примечания 1 При температуре воздуха вне струи, отличающейся от указанной в настоящей таблице, температуру смеси воздуха в душирующей струе на рабочем месте следует повышать или понижать на 0,4 °C на каждый градус разности значения, приведенного в настоящей таблице, но принимать не ниже 16 °C. 2 Поверхностную плотность лучистого теплового потока следует принимать равной средней за время облучения. 3 При длительности воздействия лучистого теплового потока менее 15 или более 30 мин непрерывной работы температуру смеси воздуха в душирующей струе допускается принимать соответственно на 2 °C выше или ниже значений, приведенных в настоящей таблице. 4 Для промежуточных значений поверхностной плотности лучистого теплового потока температуру смеси воздуха в душирующей струе следует определять интерполяцией."
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Примечания 1 При температуре воздуха вне струи, отличающейся от указанной в настоящей таблице, температуру смеси воздуха в душирующей струе на рабочем месте следует повышать или понижать на 0,4 °C на каждый градус разности значения, приведенного в настоящей таблице, но принимать не ниже 16 °C. 2 Поверхностную плотность лучистого теплового потока следует принимать равной средней за время облучения. 3 При длительности воздействия лучистого теплового потока менее 15 или более 30 мин непрерывной работы температуру смеси воздуха в душирующей струе допускается принимать соответственно на 2 °C выше или ниже значений, приведенных в настоящей таблице. 4 Для промежуточных значений поверхностной плотности лучистого теплового потока температуру смеси воздуха в душирующей струе следует определять интерполяцией.",
+          "value": "Примечания 1 При температуре воздуха вне струи, отличающейся от указанной в настоящей таблице, температуру смеси воздуха в душирующей струе на рабочем месте следует повышать или понижать на 0,4 °C на каждый градус разности значения, приведенного в настоящей таблице, но принимать не ниже 16 °C. 2 Поверхностную плотность лучистого теплового потока следует принимать равной средней за время облучения. 3 При длительности воздействия лучистого теплового потока менее 15 или более 30 мин непрерывной работы температуру смеси воздуха в душирующей струе допускается принимать соответственно на 2 °C выше или ниже значений, приведенных в настоящей таблице. 4 Для промежуточных значений поверхностной плотности лучистого теплового потока температуру смеси воздуха в душирующей струе следует определять интерполяцией.",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 8
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review_status": "machine_checked",
+  "review": {
+    "method": "Структурная выгрузка HTML и автоматическая проверка схемы",
+    "checked_at": "2026-11-27",
+    "source_cell_count": 80,
+    "extracted_cell_count": 80
+  },
+  "schema": "tables/tе-1.schema.json"
+}

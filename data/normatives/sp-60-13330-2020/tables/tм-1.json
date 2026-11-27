@@ -1,0 +1,318 @@
+{
+  "schema_version": "1.0",
+  "table_id": "SP60-2020:TМ.1",
+  "document_id": "SP60-2020",
+  "number": "М.1",
+  "title": "Класс герметичности воздуховодов должен быть установлен в соответствии с таблицей М.1. Класс герметичности должен быть проверен после монтажа систем. В больших системах и системах, в которых все компоненты испытаны и классифицированы, достаточно проверить только части системы. Классификация воздуховодов по классу герметичности систем",
+  "description": "Таблица М.1 «Класс герметичности воздуховодов должен быть установлен в соответствии с таблицей М.1. Класс герметичности должен быть проверен после монтажа систем. В больших системах и системах, в которых все компоненты испытаны и классифицированы, достаточно проверить только части системы. Классификация воздуховодов по классу герметичности систем». Документ: СП 60.13330.2020. Строк: 5. Источник: HTML-таблица 21. Значения доступны для машиночитаемых запросов после проверки схемы.",
+  "table_kind": "normative",
+  "applicability": "Применять с учётом описания, примечаний и пункта документа.",
+  "source": {
+    "document_url": "https://meganorm.ru/mega_doc/norm_update_01082026/metodika/0/sp_60_13330_2020_svod_pravil_otoplenie_ventilyatsiya_i.html",
+    "html_table_index": 21,
+    "md": "references/normatives/sp-60-13330-2020.md",
+    "pdf": "references/normatives/pdf/sp-60-13330-2020.pdf",
+    "anchor": "Par2704",
+    "clause_title": "КЛАССЫ ГЕРМЕТИЧНОСТИ ВОЗДУХОВОДОВ"
+  },
+  "columns": [
+    {
+      "id": "c001",
+      "title": "Класс герметичности",
+      "type": "string"
+    },
+    {
+      "id": "c002",
+      "title": "Предельное значение статического давления p s , Па",
+      "type": "string"
+    },
+    {
+      "id": "c003",
+      "title": "Предельное значение утечки воздуха f max , м 3 /ч, на м 2",
+      "type": "string"
+    },
+    {
+      "id": "c004",
+      "title": "Столбец 4",
+      "type": "string"
+    }
+  ],
+  "header_rows": [
+    1
+  ],
+  "rows": [
+    {
+      "row_id": "r001",
+      "source_row": 1,
+      "description": "Класс герметичности Предельное значение статического давления p s , Па Предельное значение утечки воздуха f max , м 3 /ч, на м 2",
+      "values": {
+        "c001": "Класс герметичности",
+        "c002": "Предельное значение статического давления p s , Па",
+        "c003": "Предельное значение утечки воздуха f max , м 3 /ч, на м 2"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Класс герметичности",
+          "value": "Класс герметичности",
+          "value_type": "string",
+          "row_span": 2,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Предельное значение статического давления p s , Па",
+          "value": "Предельное значение статического давления p s , Па",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 2
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Предельное значение утечки воздуха f max , м 3 /ч, на м 2",
+          "value": "Предельное значение утечки воздуха f max , м 3 /ч, на м 2",
+          "value_type": "string",
+          "row_span": 2,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r002",
+      "source_row": 2,
+      "description": "Положительное Отрицательное",
+      "values": {
+        "c001": "Положительное",
+        "c002": "Отрицательное"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Положительное",
+          "value": "Положительное",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Отрицательное",
+          "value": "Отрицательное",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r003",
+      "source_row": 3,
+      "description": "A 500 500 0,097· p 0,65",
+      "values": {
+        "c001": "A",
+        "c002": 500,
+        "c003": 500,
+        "c004": "0,097· p 0,65"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "A",
+          "value": "A",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "500",
+          "value": 500,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "500",
+          "value": 500,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "0,097· p 0,65",
+          "value": "0,097· p 0,65",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r004",
+      "source_row": 4,
+      "description": "B 1000 750 0,032· p 0,65",
+      "values": {
+        "c001": "B",
+        "c002": 1000,
+        "c003": 750,
+        "c004": "0,032· p 0,65"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "B",
+          "value": "B",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "1000",
+          "value": 1000,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "750",
+          "value": 750,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "0,032· p 0,65",
+          "value": "0,032· p 0,65",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r005",
+      "source_row": 5,
+      "description": "C 2000 750 0,0108· p 0,65",
+      "values": {
+        "c001": "C",
+        "c002": 2000,
+        "c003": 750,
+        "c004": "0,0108· p 0,65"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "C",
+          "value": "C",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "2000",
+          "value": 2000,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "750",
+          "value": 750,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "0,0108· p 0,65",
+          "value": "0,0108· p 0,65",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r006",
+      "source_row": 6,
+      "description": "D 2000 750 0,0036· p 0,65",
+      "values": {
+        "c001": "D",
+        "c002": 2000,
+        "c003": 750,
+        "c004": "0,0036· p 0,65"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "D",
+          "value": "D",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "2000",
+          "value": 2000,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "750",
+          "value": 750,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "0,0036· p 0,65",
+          "value": "0,0036· p 0,65",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review_status": "machine_checked",
+  "review": {
+    "method": "Структурная выгрузка HTML и автоматическая проверка схемы",
+    "checked_at": "2026-11-27",
+    "source_cell_count": 21,
+    "extracted_cell_count": 21
+  },
+  "schema": "tables/tм-1.schema.json"
+}

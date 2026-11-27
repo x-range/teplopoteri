@@ -1,0 +1,189 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.teplopoteri/schemas/building.schema.json",
+  "title": "Исходные данные расчёта теплопотерь",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "project", "materials", "constructions", "rooms", "enclosures", "openings"],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "project": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "outdoor_temp_c", "outdoor_temp_source"],
+      "properties": {
+        "name": {"type": "string", "minLength": 1},
+        "address": {"type": "string"},
+        "building_category": {"type": "string"},
+        "outdoor_temp_c": {"type": "number", "minimum": -80, "maximum": 30},
+        "outdoor_temp_source": {"$ref": "#/$defs/source"}
+      }
+    },
+    "materials": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "lambda_w_mk", "source"],
+        "properties": {
+          "id": {"$ref": "#/$defs/id"},
+          "name": {"type": "string", "minLength": 1},
+          "lambda_w_mk": {"type": "number", "exclusiveMinimum": 0, "maximum": 500},
+          "operating_conditions": {"enum": ["A", "B", "not_applicable"]},
+          "source": {"$ref": "#/$defs/source"}
+        }
+      }
+    },
+    "constructions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "mode"],
+        "properties": {
+          "id": {"$ref": "#/$defs/id"},
+          "name": {"type": "string", "minLength": 1},
+          "mode": {"enum": ["layered", "direct"]},
+          "alpha_internal_id": {"type": "string"},
+          "alpha_external_id": {"type": "string"},
+          "thermal_uniformity": {"type": "number", "exclusiveMinimum": 0, "maximum": 1},
+          "thermal_uniformity_source": {"$ref": "#/$defs/source"},
+          "r_reduced": {"type": "number", "exclusiveMinimum": 0},
+          "r_source": {"$ref": "#/$defs/source"},
+          "layers": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["material_id", "thickness_m"],
+              "properties": {
+                "material_id": {"$ref": "#/$defs/id"},
+                "thickness_m": {"type": "number", "exclusiveMinimum": 0, "maximum": 10}
+              }
+            }
+          }
+        },
+        "allOf": [
+          {
+            "if": {"properties": {"mode": {"const": "layered"}}},
+            "then": {"required": ["alpha_internal_id", "alpha_external_id", "thermal_uniformity", "thermal_uniformity_source", "layers"]}
+          },
+          {
+            "if": {"properties": {"mode": {"const": "direct"}}},
+            "then": {"required": ["r_reduced", "r_source"]}
+          }
+        ]
+      }
+    },
+    "rooms": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "category", "section", "floor", "area_m2", "height_m", "indoor_temp_c", "indoor_temp_source", "ventilation", "infiltration", "material_heating", "internal_gains"],
+        "properties": {
+          "id": {"$ref": "#/$defs/id"},
+          "name": {"type": "string", "minLength": 1},
+          "category": {"enum": ["residential", "commercial", "parking_heated", "parking_unheated", "circulation", "technical", "other"]},
+          "section": {"type": "string", "minLength": 1},
+          "floor": {"type": ["integer", "string"]},
+          "area_m2": {"type": "number", "exclusiveMinimum": 0},
+          "height_m": {"type": "number", "exclusiveMinimum": 0, "maximum": 100},
+          "indoor_temp_c": {"type": "number", "minimum": -50, "maximum": 60},
+          "indoor_temp_source": {"$ref": "#/$defs/source"},
+          "ventilation": {"$ref": "#/$defs/ventilation"},
+          "infiltration": {"$ref": "#/$defs/infiltration"},
+          "material_heating": {"$ref": "#/$defs/power"},
+          "internal_gains": {"$ref": "#/$defs/power"}
+        }
+      }
+    },
+    "enclosures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "room_id", "name", "construction_id", "adjacency", "n", "n_source"],
+        "properties": {
+          "id": {"$ref": "#/$defs/id"},
+          "room_id": {"$ref": "#/$defs/id"},
+          "name": {"type": "string", "minLength": 1},
+          "construction_id": {"$ref": "#/$defs/id"},
+          "adjacency": {"enum": ["outdoor", "unheated", "heated"]},
+          "adjacent_temp_c": {"type": "number", "minimum": -80, "maximum": 80},
+          "adjacent_temp_source": {"$ref": "#/$defs/source"},
+          "n": {"type": "number", "minimum": 0, "maximum": 1},
+          "n_source": {"$ref": "#/$defs/source"},
+          "length_m": {"type": "number", "exclusiveMinimum": 0},
+          "height_m": {"type": "number", "exclusiveMinimum": 0},
+          "area_m2": {"type": "number", "exclusiveMinimum": 0},
+          "geometry_source": {"$ref": "#/$defs/source"}
+        },
+        "anyOf": [{"required": ["area_m2"]}, {"required": ["length_m", "height_m"]}]
+      }
+    },
+    "openings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "enclosure_id", "name", "construction_id", "width_m", "height_m", "count"],
+        "properties": {
+          "id": {"$ref": "#/$defs/id"},
+          "enclosure_id": {"$ref": "#/$defs/id"},
+          "name": {"type": "string", "minLength": 1},
+          "construction_id": {"$ref": "#/$defs/id"},
+          "width_m": {"type": "number", "exclusiveMinimum": 0},
+          "height_m": {"type": "number", "exclusiveMinimum": 0},
+          "count": {"type": "integer", "minimum": 1},
+          "geometry_source": {"$ref": "#/$defs/source"}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "id": {"type": "string", "pattern": "^[A-Za-z0-9_-]+$"},
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "reference"],
+      "properties": {
+        "type": {"enum": ["normative", "project", "user", "assumption", "dxf", "certificate"]},
+        "reference": {"type": "string", "minLength": 1},
+        "document_id": {"type": "string"},
+        "url": {"type": "string", "format": "uri"}
+      }
+    },
+    "ventilation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["volume_flow_m3_h", "supply_temp_c", "source"],
+      "properties": {
+        "volume_flow_m3_h": {"type": "number", "minimum": 0},
+        "supply_temp_c": {"type": "number", "minimum": -80, "maximum": 80},
+        "source": {"$ref": "#/$defs/source"}
+      }
+    },
+    "infiltration": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["mass_flow_kg_h", "source"],
+      "properties": {
+        "mass_flow_kg_h": {"type": "number", "minimum": 0},
+        "source": {"$ref": "#/$defs/source"}
+      }
+    },
+    "power": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["value_w", "source"],
+      "properties": {
+        "value_w": {"type": "number", "minimum": 0},
+        "source": {"$ref": "#/$defs/source"}
+      }
+    }
+  }
+}

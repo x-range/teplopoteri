@@ -1,0 +1,1316 @@
+{
+  "schema_version": "1.0",
+  "table_id": "SP50-2024:TЛ.1",
+  "document_id": "SP50-2024",
+  "number": "Л.1",
+  "title": "(справочное) СОПРОТИВЛЕНИЕ ВОЗДУХОПРОНИЦАНИЮ СЛОЕВ КОНСТРУКЦИЙ",
+  "description": "Таблица Л.1 «(справочное) СОПРОТИВЛЕНИЕ ВОЗДУХОПРОНИЦАНИЮ СЛОЕВ КОНСТРУКЦИЙ». Документ: СП 50.13330.2024. Строк: 32. Источник: HTML-таблица 44. Значения доступны для машиночитаемых запросов после проверки схемы.",
+  "table_kind": "normative",
+  "applicability": "Применять с учётом описания, примечаний и пункта документа.",
+  "source": {
+    "document_url": "https://meganorm.ru/mega_doc/norm/pasport_forma/0/sp_50_13330_2024_svod_pravil_teplovaya_zashchita_zdaniy.html",
+    "html_table_index": 44,
+    "md": "references/normatives/sp-50-13330-2024.md",
+    "pdf": "references/normatives/pdf/sp-50-13330-2024.pdf",
+    "anchor": "Par3006",
+    "clause_title": "СОПРОТИВЛЕНИЕ ВОЗДУХОПРОНИЦАНИЮ СЛОЕВ КОНСТРУКЦИЙ"
+  },
+  "columns": [
+    {
+      "id": "c001",
+      "title": "Материалы и конструкции",
+      "type": "string"
+    },
+    {
+      "id": "c002",
+      "title": "Толщина слоя, мм",
+      "type": "string"
+    },
+    {
+      "id": "c003",
+      "title": "Сопротивление воздухопроницанию R ф , (м 2 ·ч·Па)/кг",
+      "type": "string"
+    }
+  ],
+  "header_rows": [
+    1
+  ],
+  "rows": [
+    {
+      "row_id": "r001",
+      "source_row": 1,
+      "description": "Материалы и конструкции Толщина слоя, мм Сопротивление воздухопроницанию R ф , (м 2 ·ч·Па)/кг",
+      "values": {
+        "c001": "Материалы и конструкции",
+        "c002": "Толщина слоя, мм",
+        "c003": "Сопротивление воздухопроницанию R ф , (м 2 ·ч·Па)/кг"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Материалы и конструкции",
+          "value": "Материалы и конструкции",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Толщина слоя, мм",
+          "value": "Толщина слоя, мм",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Сопротивление воздухопроницанию R ф , (м 2 ·ч·Па)/кг",
+          "value": "Сопротивление воздухопроницанию R ф , (м 2 ·ч·Па)/кг",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r002",
+      "source_row": 2,
+      "description": "1 Бетон сплошной (без швов) 100 20000",
+      "values": {
+        "c001": "1 Бетон сплошной (без швов)",
+        "c002": 100,
+        "c003": 20000
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "1 Бетон сплошной (без швов)",
+          "value": "1 Бетон сплошной (без швов)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "100",
+          "value": 100,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "20000",
+          "value": 20000,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r003",
+      "source_row": 3,
+      "description": "2 Газосиликат сплошной (без швов) 140 21",
+      "values": {
+        "c001": "2 Газосиликат сплошной (без швов)",
+        "c002": 140,
+        "c003": 21
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "2 Газосиликат сплошной (без швов)",
+          "value": "2 Газосиликат сплошной (без швов)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "140",
+          "value": 140,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "21",
+          "value": 21,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r004",
+      "source_row": 4,
+      "description": "3 Известняк-ракушечник 500 6",
+      "values": {
+        "c001": "3 Известняк-ракушечник",
+        "c002": 500,
+        "c003": 6
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "3 Известняк-ракушечник",
+          "value": "3 Известняк-ракушечник",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "500",
+          "value": 500,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "6",
+          "value": 6,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r005",
+      "source_row": 5,
+      "description": "4 Картон строительный (без швов) 1,3 64",
+      "values": {
+        "c001": "4 Картон строительный (без швов)",
+        "c002": 1.3,
+        "c003": 64
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "4 Картон строительный (без швов)",
+          "value": "4 Картон строительный (без швов)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "1,3",
+          "value": 1.3,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "64",
+          "value": 64,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r006",
+      "source_row": 6,
+      "description": "5 Кирпичная кладка из сплошного кирпича на цементно-песчаном растворе толщиной в один кирпич и более 250 и более 18",
+      "values": {
+        "c001": "5 Кирпичная кладка из сплошного кирпича на цементно-песчаном растворе толщиной в один кирпич и более",
+        "c002": "250 и более",
+        "c003": 18
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "5 Кирпичная кладка из сплошного кирпича на цементно-песчаном растворе толщиной в один кирпич и более",
+          "value": "5 Кирпичная кладка из сплошного кирпича на цементно-песчаном растворе толщиной в один кирпич и более",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "250 и более",
+          "value": "250 и более",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "18",
+          "value": 18,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r007",
+      "source_row": 7,
+      "description": "6 Кирпичная кладка из сплошного кирпича на цементно-шлаковом растворе толщиной в полкирпича 120 1",
+      "values": {
+        "c001": "6 Кирпичная кладка из сплошного кирпича на цементно-шлаковом растворе толщиной в полкирпича",
+        "c002": 120,
+        "c003": 1
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "6 Кирпичная кладка из сплошного кирпича на цементно-шлаковом растворе толщиной в полкирпича",
+          "value": "6 Кирпичная кладка из сплошного кирпича на цементно-шлаковом растворе толщиной в полкирпича",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "120",
+          "value": 120,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "1",
+          "value": 1,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r008",
+      "source_row": 8,
+      "description": "7 Кладка кирпича керамического пустотного на цементно-песчаном растворе толщиной в полкирпича - 2",
+      "values": {
+        "c001": "7 Кладка кирпича керамического пустотного на цементно-песчаном растворе толщиной в полкирпича",
+        "c002": null,
+        "c003": 2
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "7 Кладка кирпича керамического пустотного на цементно-песчаном растворе толщиной в полкирпича",
+          "value": "7 Кладка кирпича керамического пустотного на цементно-песчаном растворе толщиной в полкирпича",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "2",
+          "value": 2,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r009",
+      "source_row": 9,
+      "description": "8 Кладка из легкобетонных камней на цементно-песчаном растворе 400 13",
+      "values": {
+        "c001": "8 Кладка из легкобетонных камней на цементно-песчаном растворе",
+        "c002": 400,
+        "c003": 13
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "8 Кладка из легкобетонных камней на цементно-песчаном растворе",
+          "value": "8 Кладка из легкобетонных камней на цементно-песчаном растворе",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "400",
+          "value": 400,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "13",
+          "value": 13,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r010",
+      "source_row": 10,
+      "description": "9 Листы асбестоцементные с заделкой швов 6 200",
+      "values": {
+        "c001": "9 Листы асбестоцементные с заделкой швов",
+        "c002": 6,
+        "c003": 200
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "9 Листы асбестоцементные с заделкой швов",
+          "value": "9 Листы асбестоцементные с заделкой швов",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "6",
+          "value": 6,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "200",
+          "value": 200,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r011",
+      "source_row": 11,
+      "description": "10 Обои бумажные обычные - 20",
+      "values": {
+        "c001": "10 Обои бумажные обычные",
+        "c002": null,
+        "c003": 20
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "10 Обои бумажные обычные",
+          "value": "10 Обои бумажные обычные",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "20",
+          "value": 20,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r012",
+      "source_row": 12,
+      "description": "11 Обшивка из обрезных досок, соединенных впритык или вчетверть 20 - 25 0,1",
+      "values": {
+        "c001": "11 Обшивка из обрезных досок, соединенных впритык или вчетверть",
+        "c002": "20 - 25",
+        "c003": 0.1
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "11 Обшивка из обрезных досок, соединенных впритык или вчетверть",
+          "value": "11 Обшивка из обрезных досок, соединенных впритык или вчетверть",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "20 - 25",
+          "value": "20 - 25",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,1",
+          "value": 0.1,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r013",
+      "source_row": 13,
+      "description": "12 Обшивка из обрезных досок, соединенных в шпунт 20 - 25 1,5",
+      "values": {
+        "c001": "12 Обшивка из обрезных досок, соединенных в шпунт",
+        "c002": "20 - 25",
+        "c003": 1.5
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "12 Обшивка из обрезных досок, соединенных в шпунт",
+          "value": "12 Обшивка из обрезных досок, соединенных в шпунт",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "20 - 25",
+          "value": "20 - 25",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "1,5",
+          "value": 1.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r014",
+      "source_row": 14,
+      "description": "13 Обшивка из досок двойная с прокладкой между обшивками строительной бумаги 50 100",
+      "values": {
+        "c001": "13 Обшивка из досок двойная с прокладкой между обшивками строительной бумаги",
+        "c002": 50,
+        "c003": 100
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "13 Обшивка из досок двойная с прокладкой между обшивками строительной бумаги",
+          "value": "13 Обшивка из досок двойная с прокладкой между обшивками строительной бумаги",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "50",
+          "value": 50,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "100",
+          "value": 100,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r015",
+      "source_row": 15,
+      "description": "14 Обшивка из фибролита или из древесно-волокнистых бесцементных мягких плит с заделкой швов 15 - 70 2,5",
+      "values": {
+        "c001": "14 Обшивка из фибролита или из древесно-волокнистых бесцементных мягких плит с заделкой швов",
+        "c002": "15 - 70",
+        "c003": 2.5
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "14 Обшивка из фибролита или из древесно-волокнистых бесцементных мягких плит с заделкой швов",
+          "value": "14 Обшивка из фибролита или из древесно-волокнистых бесцементных мягких плит с заделкой швов",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "15 - 70",
+          "value": "15 - 70",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "2,5",
+          "value": 2.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r016",
+      "source_row": 16,
+      "description": "15 Обшивка из фибролита или из древесно-волокнистых бесцементных мягких плит без заделки швов 15 - 70 0,5",
+      "values": {
+        "c001": "15 Обшивка из фибролита или из древесно-волокнистых бесцементных мягких плит без заделки швов",
+        "c002": "15 - 70",
+        "c003": 0.5
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "15 Обшивка из фибролита или из древесно-волокнистых бесцементных мягких плит без заделки швов",
+          "value": "15 Обшивка из фибролита или из древесно-волокнистых бесцементных мягких плит без заделки швов",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "15 - 70",
+          "value": "15 - 70",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,5",
+          "value": 0.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r017",
+      "source_row": 17,
+      "description": "16 Обшивка из жестких древесно-волокнистых листов с заделкой швов 10 3,3",
+      "values": {
+        "c001": "16 Обшивка из жестких древесно-волокнистых листов с заделкой швов",
+        "c002": 10,
+        "c003": 3.3
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "16 Обшивка из жестких древесно-волокнистых листов с заделкой швов",
+          "value": "16 Обшивка из жестких древесно-волокнистых листов с заделкой швов",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "10",
+          "value": 10,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "3,3",
+          "value": 3.3,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r018",
+      "source_row": 18,
+      "description": "17 Обшивка из гипсовой сухой штукатурки с заделкой швов 10 20",
+      "values": {
+        "c001": "17 Обшивка из гипсовой сухой штукатурки с заделкой швов",
+        "c002": 10,
+        "c003": 20
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "17 Обшивка из гипсовой сухой штукатурки с заделкой швов",
+          "value": "17 Обшивка из гипсовой сухой штукатурки с заделкой швов",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "10",
+          "value": 10,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "20",
+          "value": 20,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r019",
+      "source_row": 19,
+      "description": "18 Пенобетон автоклавный (без швов) 100 2000",
+      "values": {
+        "c001": "18 Пенобетон автоклавный (без швов)",
+        "c002": 100,
+        "c003": 2000
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "18 Пенобетон автоклавный (без швов)",
+          "value": "18 Пенобетон автоклавный (без швов)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "100",
+          "value": 100,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "2000",
+          "value": 2000,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r020",
+      "source_row": 20,
+      "description": "19 Пенобетон неавтоклавный (без швов) 100 200",
+      "values": {
+        "c001": "19 Пенобетон неавтоклавный (без швов)",
+        "c002": 100,
+        "c003": 200
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "19 Пенобетон неавтоклавный (без швов)",
+          "value": "19 Пенобетон неавтоклавный (без швов)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "100",
+          "value": 100,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "200",
+          "value": 200,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r021",
+      "source_row": 21,
+      "description": "20 Пенополистирол 50 - 100 80",
+      "values": {
+        "c001": "20 Пенополистирол",
+        "c002": "50 - 100",
+        "c003": 80
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "20 Пенополистирол",
+          "value": "20 Пенополистирол",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "50 - 100",
+          "value": "50 - 100",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "80",
+          "value": 80,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r022",
+      "source_row": 22,
+      "description": "21 Пеностекло сплошное (без швов) 120 Более 2000",
+      "values": {
+        "c001": "21 Пеностекло сплошное (без швов)",
+        "c002": 120,
+        "c003": "Более 2000"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "21 Пеностекло сплошное (без швов)",
+          "value": "21 Пеностекло сплошное (без швов)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "120",
+          "value": 120,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Более 2000",
+          "value": "Более 2000",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r023",
+      "source_row": 23,
+      "description": "22 Плиты минераловатные жесткие 50 2",
+      "values": {
+        "c001": "22 Плиты минераловатные жесткие",
+        "c002": 50,
+        "c003": 2
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "22 Плиты минераловатные жесткие",
+          "value": "22 Плиты минераловатные жесткие",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "50",
+          "value": 50,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "2",
+          "value": 2,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r024",
+      "source_row": 24,
+      "description": "23 Рубероид 1,5 Воздухонепроницаем",
+      "values": {
+        "c001": "23 Рубероид",
+        "c002": 1.5,
+        "c003": "Воздухонепроницаем"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "23 Рубероид",
+          "value": "23 Рубероид",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "1,5",
+          "value": 1.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Воздухонепроницаем",
+          "value": "Воздухонепроницаем",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r025",
+      "source_row": 25,
+      "description": "24 Толь 1,5 490",
+      "values": {
+        "c001": "24 Толь",
+        "c002": 1.5,
+        "c003": 490
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "24 Толь",
+          "value": "24 Толь",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "1,5",
+          "value": 1.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "490",
+          "value": 490,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r026",
+      "source_row": 26,
+      "description": "25 Фанера клееная (без швов) 3 - 4 2900",
+      "values": {
+        "c001": "25 Фанера клееная (без швов)",
+        "c002": "3 - 4",
+        "c003": 2900
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "25 Фанера клееная (без швов)",
+          "value": "25 Фанера клееная (без швов)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "3 - 4",
+          "value": "3 - 4",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "2900",
+          "value": 2900,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r027",
+      "source_row": 27,
+      "description": "26 Шлакобетон сплошной (без швов) 100 14",
+      "values": {
+        "c001": "26 Шлакобетон сплошной (без швов)",
+        "c002": 100,
+        "c003": 14
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "26 Шлакобетон сплошной (без швов)",
+          "value": "26 Шлакобетон сплошной (без швов)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "100",
+          "value": 100,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "14",
+          "value": 14,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r028",
+      "source_row": 28,
+      "description": "27 Штукатурка цементно-песчаным раствором по каменной или кирпичной кладке 15 373",
+      "values": {
+        "c001": "27 Штукатурка цементно-песчаным раствором по каменной или кирпичной кладке",
+        "c002": 15,
+        "c003": 373
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "27 Штукатурка цементно-песчаным раствором по каменной или кирпичной кладке",
+          "value": "27 Штукатурка цементно-песчаным раствором по каменной или кирпичной кладке",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "15",
+          "value": 15,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "373",
+          "value": 373,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r029",
+      "source_row": 29,
+      "description": "28 Штукатурка известковая по каменной или кирпичной кладке 15 142",
+      "values": {
+        "c001": "28 Штукатурка известковая по каменной или кирпичной кладке",
+        "c002": 15,
+        "c003": 142
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "28 Штукатурка известковая по каменной или кирпичной кладке",
+          "value": "28 Штукатурка известковая по каменной или кирпичной кладке",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "15",
+          "value": 15,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "142",
+          "value": 142,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r030",
+      "source_row": 30,
+      "description": "29 Штукатурка известково-гипсовая по дереву (по драни) 20 17",
+      "values": {
+        "c001": "29 Штукатурка известково-гипсовая по дереву (по драни)",
+        "c002": 20,
+        "c003": 17
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "29 Штукатурка известково-гипсовая по дереву (по драни)",
+          "value": "29 Штукатурка известково-гипсовая по дереву (по драни)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "20",
+          "value": 20,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "17",
+          "value": 17,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r031",
+      "source_row": 31,
+      "description": "30 Керамзитобетон плотностью 1000 кг/м 3 250 - 400 53 - 80",
+      "values": {
+        "c001": "30 Керамзитобетон плотностью 1000 кг/м 3",
+        "c002": "250 - 400",
+        "c003": "53 - 80"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "30 Керамзитобетон плотностью 1000 кг/м 3",
+          "value": "30 Керамзитобетон плотностью 1000 кг/м 3",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "250 - 400",
+          "value": "250 - 400",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "53 - 80",
+          "value": "53 - 80",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r032",
+      "source_row": 32,
+      "description": "31 То же, 1100 - 1300 кг/м 3 250 - 450 390 - 590",
+      "values": {
+        "c001": "31 То же, 1100 - 1300 кг/м 3",
+        "c002": "250 - 450",
+        "c003": "390 - 590"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "31 То же, 1100 - 1300 кг/м 3",
+          "value": "31 То же, 1100 - 1300 кг/м 3",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "250 - 450",
+          "value": "250 - 450",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "390 - 590",
+          "value": "390 - 590",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r033",
+      "source_row": 33,
+      "description": "Примечания 1 Для кладки из кирпича и камней с расшивкой швов на наружной поверхности приведенное в настоящей таблице сопротивление воздухопроницанию следует увеличивать на 20 (м 2 ·ч·Па)/кг. 2 Сопротивление воздухопроницанию воздушных прослоек и слоев ограждающих конструкций из сыпучих (шлака, керамзита, пемзы и т.п.), рыхлых и волокнистых (минеральной ваты, соломы, стружки и т.п.) материалов следует принимать равным нулю независимо от толщины слоя. 3 Для материалов и конструкций, не указанных в",
+      "values": {
+        "c001": "Примечания 1 Для кладки из кирпича и камней с расшивкой швов на наружной поверхности приведенное в настоящей таблице сопротивление воздухопроницанию следует увеличивать на 20 (м 2 ·ч·Па)/кг. 2 Сопротивление воздухопроницанию воздушных прослоек и слоев ограждающих конструкций из сыпучих (шлака, керамзита, пемзы и т.п.), рыхлых и волокнистых (минеральной ваты, соломы, стружки и т.п.) материалов следует принимать равным нулю независимо от толщины слоя. 3 Для материалов и конструкций, не указанных в настоящей таблице, сопротивление воздухопроницанию следует определять экспериментально."
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Примечания 1 Для кладки из кирпича и камней с расшивкой швов на наружной поверхности приведенное в настоящей таблице сопротивление воздухопроницанию следует увеличивать на 20 (м 2 ·ч·Па)/кг. 2 Сопротивление воздухопроницанию воздушных прослоек и слоев ограждающих конструкций из сыпучих (шлака, керамзита, пемзы и т.п.), рыхлых и волокнистых (минеральной ваты, соломы, стружки и т.п.) материалов следует принимать равным нулю независимо от толщины слоя. 3 Для материалов и конструкций, не указанных в настоящей таблице, сопротивление воздухопроницанию следует определять экспериментально.",
+          "value": "Примечания 1 Для кладки из кирпича и камней с расшивкой швов на наружной поверхности приведенное в настоящей таблице сопротивление воздухопроницанию следует увеличивать на 20 (м 2 ·ч·Па)/кг. 2 Сопротивление воздухопроницанию воздушных прослоек и слоев ограждающих конструкций из сыпучих (шлака, керамзита, пемзы и т.п.), рыхлых и волокнистых (минеральной ваты, соломы, стружки и т.п.) материалов следует принимать равным нулю независимо от толщины слоя. 3 Для материалов и конструкций, не указанных в настоящей таблице, сопротивление воздухопроницанию следует определять экспериментально.",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 3
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review_status": "machine_checked",
+  "review": {
+    "method": "Структурная выгрузка HTML и автоматическая проверка схемы",
+    "checked_at": "2026-11-27",
+    "source_cell_count": 97,
+    "extracted_cell_count": 97
+  },
+  "schema": "tables/tл-1.schema.json"
+}

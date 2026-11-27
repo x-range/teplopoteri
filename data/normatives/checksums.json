@@ -1,0 +1,9 @@
+{
+  "schema_version": "1.0",
+  "algorithm": "sha256",
+  "files": {
+    "surface-coefficients.json": "cfee6cb4e202d59f39fa60f701a5d841cd165b2f5b79c4e66f2150f301e42cfb",
+    "air-properties.json": "156ee9207b43a99c37a7c483e8344929b745f6a5519081042c420d4d71816c32",
+    "manifest.json": "44c0269a261b747be93b11968b1dfc65ac5d79eecd6c2e7ee4d9c25aabde7c9d"
+  }
+}

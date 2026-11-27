@@ -1,0 +1,89 @@
+{
+  "generated_at": "2026-11-26",
+  "documents": [
+    {
+      "slug": "sp-50-13330-2024",
+      "title": "СП 50.13330.2024 «Тепловая защита зданий»",
+      "url": "https://meganorm.ru/mega_doc/norm/pasport_forma/0/sp_50_13330_2024_svod_pravil_teplovaya_zashchita_zdaniy.html",
+      "pdfs": [
+        [
+          "sp-50-13330-2024.pdf",
+          "Полный PDF, 100 страниц"
+        ]
+      ],
+      "markdown": "sp-50-13330-2024.md",
+      "html_bytes": 1061406,
+      "image_count": 312,
+      "markdown_bytes": 318943,
+      "sha256": "39fbba7e1250df1c57d8033c808f7ed111a081c6154d0d64ff0e34fe43eac3ee",
+      "latex_formula_references": 304,
+      "text_image_references": 0,
+      "remaining_image_references": 8,
+      "latex_source_map": "formula-latex-sources.json"
+    },
+    {
+      "slug": "sp-60-13330-2020",
+      "title": "СП 60.13330.2020 «Отопление, вентиляция и кондиционирование воздуха»",
+      "url": "https://meganorm.ru/mega_doc/norm_update_01082026/metodika/0/sp_60_13330_2020_svod_pravil_otoplenie_ventilyatsiya_i.html",
+      "pdfs": [
+        [
+          "sp-60-13330-2020.pdf",
+          "PDF редакции 19.03.2025 с изменениями № 1–5"
+        ],
+        [
+          "sp-60-13330-2020-change-6.pdf",
+          "Официальный PDF изменения № 6"
+        ]
+      ],
+      "markdown": "sp-60-13330-2020.md",
+      "html_bytes": 1181586,
+      "image_count": 102,
+      "markdown_bytes": 868803,
+      "sha256": "5a06acb8f2fcbcaf987ae1ce9bee0780ad8c1d92f0701f765f1a83f952de463a",
+      "latex_formula_references": 98,
+      "text_image_references": 2,
+      "remaining_image_references": 2,
+      "latex_source_map": "formula-latex-sources.json"
+    },
+    {
+      "slug": "sp-131-13330-2025",
+      "title": "СП 131.13330.2025 «Строительная климатология»",
+      "url": "https://meganorm.ru/mega_doc/norm_update_01112025/pravila/0/sp_131_13330_2025_svod_pravil_stroitelnaya_klimatologiya.html",
+      "pdfs": [
+        [
+          "sp-131-13330-2025.pdf",
+          "Полный PDF, 245 страниц"
+        ]
+      ],
+      "markdown": "sp-131-13330-2025.md",
+      "html_bytes": 7381381,
+      "image_count": 12,
+      "markdown_bytes": 580509,
+      "sha256": "594e232db59a08ece2d760b28f2667218358c7dd9b2fee904792da643edd32f2",
+      "latex_formula_references": 2,
+      "text_image_references": 0,
+      "remaining_image_references": 10,
+      "latex_source_map": "formula-latex-sources.json"
+    },
+    {
+      "slug": "sp-230-1325800",
+      "title": "СП 230.1325800.2015 «Конструкции ограждающие зданий. Характеристики теплотехнических неоднородностей»",
+      "url": "https://meganorm.ru/mega_doc/norm/pravila/0/sp_230_1325800_2015_svod_pravil_konstruktsii.html",
+      "pdfs": [
+        [
+          "sp-230-1325800-2015.pdf",
+          "PDF базовой редакции, 72 страницы"
+        ]
+      ],
+      "markdown": "sp-230-1325800.md",
+      "html_bytes": 1433356,
+      "image_count": 765,
+      "markdown_bytes": 445586,
+      "sha256": "b5ae8a5ca5b3a31961ece4c93076975751797edfa103de1e3f9a761f056572bd",
+      "latex_formula_references": 640,
+      "text_image_references": 0,
+      "remaining_image_references": 125,
+      "latex_source_map": "formula-latex-sources.json"
+    }
+  ]
+}

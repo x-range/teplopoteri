@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "table_id": "SP60-2020:H004",
+  "document_id": "SP60-2020",
+  "number": null,
+  "title": "А.2 Трансмиссионные тепловые потери n -го помещения следует определять по формулам (А.2) или (А.3) : (А.2)",
+  "description": "Таблица без номера «А.2 Трансмиссионные тепловые потери n -го помещения следует определять по формулам (А.2) или (А.3) : (А.2)». Документ: СП 60.13330.2020. Строк: 0. Источник: HTML-таблица 4. Оформительская таблица, не предназначена для расчётных запросов.",
+  "table_kind": "layout",
+  "applicability": "Не использовать как источник нормативных значений.",
+  "source": {
+    "document_url": "https://meganorm.ru/mega_doc/norm_update_01082026/metodika/0/sp_60_13330_2020_svod_pravil_otoplenie_ventilyatsiya_i.html",
+    "html_table_index": 4,
+    "md": "references/normatives/sp-60-13330-2020.md",
+    "pdf": "references/normatives/pdf/sp-60-13330-2020.pdf",
+    "anchor": "Par1550",
+    "clause_title": "(А.2)"
+  },
+  "columns": [
+    {
+      "id": "c001",
+      "title": "Столбец 1",
+      "type": "string"
+    },
+    {
+      "id": "c002",
+      "title": "Столбец 2",
+      "type": "string"
+    },
+    {
+      "id": "c003",
+      "title": "ИС МЕГАНОРМ: примечание. Формула дана в соответствии с официальным текстом документа.",
+      "type": "string"
+    },
+    {
+      "id": "c004",
+      "title": "Столбец 4",
+      "type": "string"
+    }
+  ],
+  "header_rows": [
+    1
+  ],
+  "rows": [
+    {
+      "row_id": "r001",
+      "source_row": 1,
+      "description": "ИС МЕГАНОРМ: примечание. Формула дана в соответствии с официальным текстом документа.",
+      "values": {
+        "c001": null,
+        "c002": null,
+        "c003": "ИС МЕГАНОРМ: примечание. Формула дана в соответствии с официальным текстом документа.",
+        "c004": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "ИС МЕГАНОРМ: примечание. Формула дана в соответствии с официальным текстом документа.",
+          "value": "ИС МЕГАНОРМ: примечание. Формула дана в соответствии с официальным текстом документа.",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review_status": "machine_checked",
+  "review": {
+    "method": "Структурная выгрузка HTML и автоматическая проверка схемы",
+    "checked_at": "2026-11-27",
+    "source_cell_count": 4,
+    "extracted_cell_count": 4
+  },
+  "continuation_possible": true,
+  "schema": "tables/h004.schema.json"
+}

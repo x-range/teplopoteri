@@ -1,0 +1,300 @@
+{
+  "schema_version": "1.0",
+  "table_id": "SP50-2024:H025",
+  "document_id": "SP50-2024",
+  "number": null,
+  "title": "стен в земле и пола по грунту (раздельно) 5 Показатели вспомогательные",
+  "description": "Таблица без номера «стен в земле и пола по грунту (раздельно) 5 Показатели вспомогательные». Документ: СП 50.13330.2024. Строк: 4. Источник: HTML-таблица 25. Значения доступны для машиночитаемых запросов после проверки схемы.",
+  "table_kind": "normative",
+  "applicability": "Применять с учётом описания, примечаний и пункта документа.",
+  "source": {
+    "document_url": "https://meganorm.ru/mega_doc/norm/pasport_forma/0/sp_50_13330_2024_svod_pravil_teplovaya_zashchita_zdaniy.html",
+    "html_table_index": 25,
+    "md": "references/normatives/sp-50-13330-2024.md",
+    "pdf": "references/normatives/pdf/sp-50-13330-2024.pdf",
+    "anchor": "Par1471",
+    "clause_title": "Приложение В"
+  },
+  "columns": [
+    {
+      "id": "c001",
+      "title": "Показатель",
+      "type": "string"
+    },
+    {
+      "id": "c002",
+      "title": "Обозначение показателя и единицы измерения",
+      "type": "string"
+    },
+    {
+      "id": "c003",
+      "title": "Нормируемое значение показателя",
+      "type": "string"
+    },
+    {
+      "id": "c004",
+      "title": "Расчетное проектное значение показателя",
+      "type": "string"
+    }
+  ],
+  "header_rows": [
+    1
+  ],
+  "rows": [
+    {
+      "row_id": "r001",
+      "source_row": 1,
+      "description": "Показатель Обозначение показателя и единицы измерения Нормируемое значение показателя Расчетное проектное значение показателя",
+      "values": {
+        "c001": "Показатель",
+        "c002": "Обозначение показателя и единицы измерения",
+        "c003": "Нормируемое значение показателя",
+        "c004": "Расчетное проектное значение показателя"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Показатель",
+          "value": "Показатель",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Обозначение показателя и единицы измерения",
+          "value": "Обозначение показателя и единицы измерения",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Нормируемое значение показателя",
+          "value": "Нормируемое значение показателя",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "Расчетное проектное значение показателя",
+          "value": "Расчетное проектное значение показателя",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r002",
+      "source_row": 2,
+      "description": "16 Общий коэффициент теплопередачи здания K общ , Вт/(м·°C)",
+      "values": {
+        "c001": "16 Общий коэффициент теплопередачи здания",
+        "c002": "K общ , Вт/(м·°C)",
+        "c003": null,
+        "c004": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "16 Общий коэффициент теплопередачи здания",
+          "value": "16 Общий коэффициент теплопередачи здания",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "K общ , Вт/(м·°C)",
+          "value": "K общ , Вт/(м·°C)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r003",
+      "source_row": 3,
+      "description": "17 Средняя кратность воздухообмена здания за отопительный период при удельной норме воздухообмена n в , ч -1",
+      "values": {
+        "c001": "17 Средняя кратность воздухообмена здания за отопительный период при удельной норме воздухообмена",
+        "c002": "n в , ч -1",
+        "c003": null,
+        "c004": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "17 Средняя кратность воздухообмена здания за отопительный период при удельной норме воздухообмена",
+          "value": "17 Средняя кратность воздухообмена здания за отопительный период при удельной норме воздухообмена",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "n в , ч -1",
+          "value": "n в , ч -1",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r004",
+      "source_row": 4,
+      "description": "18 Удельные бытовые тепловыделения в здании q быт , Вт/м 2",
+      "values": {
+        "c001": "18 Удельные бытовые тепловыделения в здании",
+        "c002": "q быт , Вт/м 2",
+        "c003": null,
+        "c004": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "18 Удельные бытовые тепловыделения в здании",
+          "value": "18 Удельные бытовые тепловыделения в здании",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "q быт , Вт/м 2",
+          "value": "q быт , Вт/м 2",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r005",
+      "source_row": 5,
+      "description": "19 Тарифная цена тепловой энергии для проектируемого здания C тепл , руб/кВт·ч",
+      "values": {
+        "c001": "19 Тарифная цена тепловой энергии для проектируемого здания",
+        "c002": "C тепл , руб/кВт·ч",
+        "c003": null,
+        "c004": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "19 Тарифная цена тепловой энергии для проектируемого здания",
+          "value": "19 Тарифная цена тепловой энергии для проектируемого здания",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "C тепл , руб/кВт·ч",
+          "value": "C тепл , руб/кВт·ч",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review_status": "machine_checked",
+  "review": {
+    "method": "Структурная выгрузка HTML и автоматическая проверка схемы",
+    "checked_at": "2026-11-27",
+    "source_cell_count": 20,
+    "extracted_cell_count": 20
+  },
+  "continuation_possible": true,
+  "schema": "tables/h025.schema.json"
+}

@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0",
+  "table_id": "SP230-2015:TГ.46",
+  "document_id": "SP230-2015",
+  "number": "Г.46",
+  "title": "Удельные потери теплоты ребер , Вт/(м °C), в зависимости от толщины сечения",
+  "description": "Таблица Г.46 «Удельные потери теплоты ребер , Вт/(м °C), в зависимости от толщины сечения». Документ: СП 230.1325800.2015. Строк: 1. Источник: HTML-таблица 80. Значения доступны для машиночитаемых запросов после проверки схемы.",
+  "table_kind": "normative",
+  "applicability": "Применять с учётом описания, примечаний и пункта документа.",
+  "source": {
+    "document_url": "https://meganorm.ru/mega_doc/norm/pravila/0/sp_230_1325800_2015_svod_pravil_konstruktsii.html",
+    "html_table_index": 80,
+    "md": "references/normatives/sp-230-1325800.md",
+    "pdf": "references/normatives/pdf/sp-230-1325800-2015.pdf",
+    "anchor": "Par4176",
+    "clause_title": "Удельные потери теплоты ребер , Вт/(м °C),"
+  },
+  "columns": [
+    {
+      "id": "c001",
+      "title": "d р , см",
+      "type": "string"
+    },
+    {
+      "id": "c002",
+      "title": "3,5",
+      "type": "string"
+    },
+    {
+      "id": "c003",
+      "title": "7,1",
+      "type": "string"
+    },
+    {
+      "id": "c004",
+      "title": "14,2",
+      "type": "string"
+    },
+    {
+      "id": "c005",
+      "title": "28,2",
+      "type": "string"
+    }
+  ],
+  "header_rows": [
+    1
+  ],
+  "rows": [
+    {
+      "row_id": "r001",
+      "source_row": 1,
+      "description": "d р , см 3,5 7,1 14,2 28,2",
+      "values": {
+        "c001": "d р , см",
+        "c002": 3.5,
+        "c003": 7.1,
+        "c004": 14.2,
+        "c005": 28.2
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "d р , см",
+          "value": "d р , см",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "3,5",
+          "value": 3.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "7,1",
+          "value": 7.1,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "14,2",
+          "value": 14.2,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "28,2",
+          "value": 28.2,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r002",
+      "source_row": 2,
+      "description": ", Вт/(м °C) 0,255 0,394 0,544 0,671",
+      "values": {
+        "c001": ", Вт/(м °C)",
+        "c002": 0.255,
+        "c003": 0.394,
+        "c004": 0.544,
+        "c005": 0.671
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": ", Вт/(м °C)",
+          "value": ", Вт/(м °C)",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,255",
+          "value": 0.255,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,394",
+          "value": 0.394,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "0,544",
+          "value": 0.544,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "0,671",
+          "value": 0.671,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review_status": "machine_checked",
+  "review": {
+    "method": "Структурная выгрузка HTML и автоматическая проверка схемы",
+    "checked_at": "2026-11-27",
+    "source_cell_count": 10,
+    "extracted_cell_count": 10
+  },
+  "schema": "tables/tг-46.schema.json"
+}

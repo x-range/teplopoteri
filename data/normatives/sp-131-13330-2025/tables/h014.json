@@ -1,0 +1,1955 @@
+{
+  "schema_version": "1.0",
+  "table_id": "SP131-2025:H014",
+  "document_id": "SP131-2025",
+  "number": null,
+  "title": "15 27",
+  "description": "Таблица без номера «15 27». Документ: СП 131.13330.2025. Строк: 14. Источник: HTML-таблица 14. Значения доступны для машиночитаемых запросов после проверки схемы.",
+  "table_kind": "normative",
+  "applicability": "Применять с учётом описания, примечаний и пункта документа.",
+  "source": {
+    "document_url": "https://meganorm.ru/mega_doc/norm_update_01112025/pravila/0/sp_131_13330_2025_svod_pravil_stroitelnaya_klimatologiya.html",
+    "html_table_index": 14,
+    "md": "references/normatives/sp-131-13330-2025.md",
+    "pdf": "references/normatives/pdf/sp-131-13330-2025.pdf",
+    "anchor": "Par64507",
+    "clause_title": "14 Суточный ход рассеянной (числитель) и суммарной (знаменатель) освещенности горизонтальной поверхности"
+  },
+  "columns": [
+    {
+      "id": "c001",
+      "title": "Месяцы",
+      "type": "string"
+    },
+    {
+      "id": "c002",
+      "title": "Время восхода солнца",
+      "type": "string"
+    },
+    {
+      "id": "c003",
+      "title": "Часы суток",
+      "type": "string"
+    },
+    {
+      "id": "c004",
+      "title": "Время захода солнца",
+      "type": "string"
+    },
+    {
+      "id": "c005",
+      "title": "Столбец 5",
+      "type": "string"
+    },
+    {
+      "id": "c006",
+      "title": "Столбец 6",
+      "type": "string"
+    },
+    {
+      "id": "c007",
+      "title": "Столбец 7",
+      "type": "string"
+    },
+    {
+      "id": "c008",
+      "title": "Столбец 8",
+      "type": "string"
+    },
+    {
+      "id": "c009",
+      "title": "Столбец 9",
+      "type": "string"
+    },
+    {
+      "id": "c010",
+      "title": "Столбец 10",
+      "type": "string"
+    },
+    {
+      "id": "c011",
+      "title": "Столбец 11",
+      "type": "string"
+    },
+    {
+      "id": "c012",
+      "title": "Столбец 12",
+      "type": "string"
+    },
+    {
+      "id": "c013",
+      "title": "Столбец 13",
+      "type": "string"
+    },
+    {
+      "id": "c014",
+      "title": "Столбец 14",
+      "type": "string"
+    },
+    {
+      "id": "c015",
+      "title": "Столбец 15",
+      "type": "string"
+    }
+  ],
+  "header_rows": [
+    1
+  ],
+  "rows": [
+    {
+      "row_id": "r001",
+      "source_row": 1,
+      "description": "Месяцы Время восхода солнца Часы суток Время захода солнца",
+      "values": {
+        "c001": "Месяцы",
+        "c002": "Время восхода солнца",
+        "c003": "Часы суток",
+        "c004": "Время захода солнца"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Месяцы",
+          "value": "Месяцы",
+          "value_type": "string",
+          "row_span": 2,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Время восхода солнца",
+          "value": "Время восхода солнца",
+          "value_type": "string",
+          "row_span": 2,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Часы суток",
+          "value": "Часы суток",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 12
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "Время захода солнца",
+          "value": "Время захода солнца",
+          "value_type": "string",
+          "row_span": 2,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r002",
+      "source_row": 2,
+      "description": "2 4 6 8 10 12 14 16 18 20 22 24",
+      "values": {
+        "c001": 2,
+        "c002": 4,
+        "c003": 6,
+        "c004": 8,
+        "c005": 10,
+        "c006": 12,
+        "c007": 14,
+        "c008": 16,
+        "c009": 18,
+        "c010": 20,
+        "c011": 22,
+        "c012": 24
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "2",
+          "value": 2,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "4",
+          "value": 4,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "6",
+          "value": 6,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "8",
+          "value": 8,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "10",
+          "value": 10,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "12",
+          "value": 12,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "14",
+          "value": 14,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "16",
+          "value": 16,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "18",
+          "value": 18,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c010",
+          "source_column": "c010",
+          "text": "20",
+          "value": 20,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c011",
+          "source_column": "c011",
+          "text": "22",
+          "value": 22,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c012",
+          "source_column": "c012",
+          "text": "24",
+          "value": 24,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r003",
+      "source_row": 3,
+      "description": "Мостах, остров",
+      "values": {
+        "c001": "Мостах, остров"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Мостах, остров",
+          "value": "Мостах, остров",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 15
+        }
+      ]
+    },
+    {
+      "row_id": "r004",
+      "source_row": 4,
+      "description": "I Полярная ночь",
+      "values": {
+        "c001": "I",
+        "c002": "Полярная ночь"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "I",
+          "value": "I",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Полярная ночь",
+          "value": "Полярная ночь",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 14
+        }
+      ]
+    },
+    {
+      "row_id": "r005",
+      "source_row": 5,
+      "description": "II 8 52 1,8 ---- 2,6 3,1 ---- 3,9 2,3 ---- 3,0 15 36",
+      "values": {
+        "c001": "II",
+        "c002": "8 52",
+        "c003": null,
+        "c004": null,
+        "c005": null,
+        "c006": null,
+        "c007": "1,8 ---- 2,6",
+        "c008": "3,1 ---- 3,9",
+        "c009": "2,3 ---- 3,0",
+        "c010": null,
+        "c011": null,
+        "c012": null,
+        "c013": null,
+        "c014": null,
+        "c015": "15 36"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "II",
+          "value": "II",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "8 52",
+          "value": "8 52",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "1,8 ---- 2,6",
+          "value": "1,8 ---- 2,6",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "3,1 ---- 3,9",
+          "value": "3,1 ---- 3,9",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "2,3 ---- 3,0",
+          "value": "2,3 ---- 3,0",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c010",
+          "source_column": "c010",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c011",
+          "source_column": "c011",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c012",
+          "source_column": "c012",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c013",
+          "source_column": "c013",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c014",
+          "source_column": "c014",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c015",
+          "source_column": "c015",
+          "text": "15 36",
+          "value": "15 36",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r006",
+      "source_row": 6,
+      "description": "III 6 25 4,5 ---- 7,4 10,0 ---- 16,4 11,9 ---- 20,6 10,3 ---- 16,7 5,2 ---- 8,1 17 55",
+      "values": {
+        "c001": "III",
+        "c002": "6 25",
+        "c003": null,
+        "c004": null,
+        "c005": null,
+        "c006": "4,5 ---- 7,4",
+        "c007": "10,0 ---- 16,4",
+        "c008": "11,9 ---- 20,6",
+        "c009": "10,3 ---- 16,7",
+        "c010": "5,2 ---- 8,1",
+        "c011": null,
+        "c012": null,
+        "c013": null,
+        "c014": null,
+        "c015": "17 55"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "III",
+          "value": "III",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "6 25",
+          "value": "6 25",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "4,5 ---- 7,4",
+          "value": "4,5 ---- 7,4",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "10,0 ---- 16,4",
+          "value": "10,0 ---- 16,4",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "11,9 ---- 20,6",
+          "value": "11,9 ---- 20,6",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "10,3 ---- 16,7",
+          "value": "10,3 ---- 16,7",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c010",
+          "source_column": "c010",
+          "text": "5,2 ---- 8,1",
+          "value": "5,2 ---- 8,1",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c011",
+          "source_column": "c011",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c012",
+          "source_column": "c012",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c013",
+          "source_column": "c013",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c014",
+          "source_column": "c014",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c015",
+          "source_column": "c015",
+          "text": "17 55",
+          "value": "17 55",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r007",
+      "source_row": 7,
+      "description": "IV 3 44 1,0 ---- 2,1 7,1 ---- 14,0 13,6 ---- 25,9 20,2 ---- 37,8 22,7 ---- 42,9 19,4 ---- 37,8 13,1 ---- 25,8 6,9 ---- 13,7 0,7 ---- 1,6 20 16",
+      "values": {
+        "c001": "IV",
+        "c002": "3 44",
+        "c003": null,
+        "c004": "1,0 ---- 2,1",
+        "c005": "7,1 ---- 14,0",
+        "c006": "13,6 ---- 25,9",
+        "c007": "20,2 ---- 37,8",
+        "c008": "22,7 ---- 42,9",
+        "c009": "19,4 ---- 37,8",
+        "c010": "13,1 ---- 25,8",
+        "c011": "6,9 ---- 13,7",
+        "c012": "0,7 ---- 1,6",
+        "c013": null,
+        "c014": null,
+        "c015": "20 16"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "IV",
+          "value": "IV",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "3 44",
+          "value": "3 44",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "1,0 ---- 2,1",
+          "value": "1,0 ---- 2,1",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "7,1 ---- 14,0",
+          "value": "7,1 ---- 14,0",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "13,6 ---- 25,9",
+          "value": "13,6 ---- 25,9",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "20,2 ---- 37,8",
+          "value": "20,2 ---- 37,8",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "22,7 ---- 42,9",
+          "value": "22,7 ---- 42,9",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "19,4 ---- 37,8",
+          "value": "19,4 ---- 37,8",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c010",
+          "source_column": "c010",
+          "text": "13,1 ---- 25,8",
+          "value": "13,1 ---- 25,8",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c011",
+          "source_column": "c011",
+          "text": "6,9 ---- 13,7",
+          "value": "6,9 ---- 13,7",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c012",
+          "source_column": "c012",
+          "text": "0,7 ---- 1,6",
+          "value": "0,7 ---- 1,6",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c013",
+          "source_column": "c013",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c014",
+          "source_column": "c014",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c015",
+          "source_column": "c015",
+          "text": "20 16",
+          "value": "20 16",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r008",
+      "source_row": 8,
+      "description": "V П. д. 4,5 ---- 7,6 9,3 ---- 17,6 15,9 ---- 27,8 23,7 ---- 37,8 31,3 ---- 47,7 33,8 ---- 52,1 30,4 ---- 47,0 24,4 ---- 37,1 18,3 ---- 27,3 12,3 ---- 17,2 6,4 ---- 9,0 1,8 ---- 1,8 П. д.",
+      "values": {
+        "c001": "V",
+        "c002": "П. д.",
+        "c003": "4,5 ---- 7,6",
+        "c004": "9,3 ---- 17,6",
+        "c005": "15,9 ---- 27,8",
+        "c006": "23,7 ---- 37,8",
+        "c007": "31,3 ---- 47,7",
+        "c008": "33,8 ---- 52,1",
+        "c009": "30,4 ---- 47,0",
+        "c010": "24,4 ---- 37,1",
+        "c011": "18,3 ---- 27,3",
+        "c012": "12,3 ---- 17,2",
+        "c013": "6,4 ---- 9,0",
+        "c014": "1,8 ---- 1,8",
+        "c015": "П. д."
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "V",
+          "value": "V",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "П. д.",
+          "value": "П. д.",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "4,5 ---- 7,6",
+          "value": "4,5 ---- 7,6",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "9,3 ---- 17,6",
+          "value": "9,3 ---- 17,6",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "15,9 ---- 27,8",
+          "value": "15,9 ---- 27,8",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "23,7 ---- 37,8",
+          "value": "23,7 ---- 37,8",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "31,3 ---- 47,7",
+          "value": "31,3 ---- 47,7",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "33,8 ---- 52,1",
+          "value": "33,8 ---- 52,1",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "30,4 ---- 47,0",
+          "value": "30,4 ---- 47,0",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c010",
+          "source_column": "c010",
+          "text": "24,4 ---- 37,1",
+          "value": "24,4 ---- 37,1",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c011",
+          "source_column": "c011",
+          "text": "18,3 ---- 27,3",
+          "value": "18,3 ---- 27,3",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c012",
+          "source_column": "c012",
+          "text": "12,3 ---- 17,2",
+          "value": "12,3 ---- 17,2",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c013",
+          "source_column": "c013",
+          "text": "6,4 ---- 9,0",
+          "value": "6,4 ---- 9,0",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c014",
+          "source_column": "c014",
+          "text": "1,8 ---- 1,8",
+          "value": "1,8 ---- 1,8",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c015",
+          "source_column": "c015",
+          "text": "П. д.",
+          "value": "П. д.",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r009",
+      "source_row": 9,
+      "description": "VI П. д. 3,6 ---- 5,5 7,2 ---- 13,8 12,4 ---- 22,7 19,2 ---- 31,3 25,7 ---- 39,6 27,7 ---- 43,5 25,0 ---- 40,1 20,0 ---- 31,8 15,2 ---- 23,2 10,4 ---- 14,9 5,4 ---- 7,8 2,1 ---- 2,6 П. д.",
+      "values": {
+        "c001": "VI",
+        "c002": "П. д.",
+        "c003": "3,6 ---- 5,5",
+        "c004": "7,2 ---- 13,8",
+        "c005": "12,4 ---- 22,7",
+        "c006": "19,2 ---- 31,3",
+        "c007": "25,7 ---- 39,6",
+        "c008": "27,7 ---- 43,5",
+        "c009": "25,0 ---- 40,1",
+        "c010": "20,0 ---- 31,8",
+        "c011": "15,2 ---- 23,2",
+        "c012": "10,4 ---- 14,9",
+        "c013": "5,4 ---- 7,8",
+        "c014": "2,1 ---- 2,6",
+        "c015": "П. д."
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "VI",
+          "value": "VI",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "П. д.",
+          "value": "П. д.",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "3,6 ---- 5,5",
+          "value": "3,6 ---- 5,5",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "7,2 ---- 13,8",
+          "value": "7,2 ---- 13,8",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "12,4 ---- 22,7",
+          "value": "12,4 ---- 22,7",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "19,2 ---- 31,3",
+          "value": "19,2 ---- 31,3",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "25,7 ---- 39,6",
+          "value": "25,7 ---- 39,6",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "27,7 ---- 43,5",
+          "value": "27,7 ---- 43,5",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "25,0 ---- 40,1",
+          "value": "25,0 ---- 40,1",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c010",
+          "source_column": "c010",
+          "text": "20,0 ---- 31,8",
+          "value": "20,0 ---- 31,8",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c011",
+          "source_column": "c011",
+          "text": "15,2 ---- 23,2",
+          "value": "15,2 ---- 23,2",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c012",
+          "source_column": "c012",
+          "text": "10,4 ---- 14,9",
+          "value": "10,4 ---- 14,9",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c013",
+          "source_column": "c013",
+          "text": "5,4 ---- 7,8",
+          "value": "5,4 ---- 7,8",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c014",
+          "source_column": "c014",
+          "text": "2,1 ---- 2,6",
+          "value": "2,1 ---- 2,6",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c015",
+          "source_column": "c015",
+          "text": "П. д.",
+          "value": "П. д.",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r010",
+      "source_row": 10,
+      "description": "VII П. д. 2,2 ---- 3,3 5,2 ---- 9,3 9,4 ---- 17,7 13,8 ---- 26,6 17,6 ---- 35,5 19,3 ---- 38,5 18,1 ---- 35,7 14,8 ---- 28,4 10,8 ---- 19,8 6,9 ---- 11,3 3,8 ---- 4,5 1,0 ---- 1,4 П. д.",
+      "values": {
+        "c001": "VII",
+        "c002": "П. д.",
+        "c003": "2,2 ---- 3,3",
+        "c004": "5,2 ---- 9,3",
+        "c005": "9,4 ---- 17,7",
+        "c006": "13,8 ---- 26,6",
+        "c007": "17,6 ---- 35,5",
+        "c008": "19,3 ---- 38,5",
+        "c009": "18,1 ---- 35,7",
+        "c010": "14,8 ---- 28,4",
+        "c011": "10,8 ---- 19,8",
+        "c012": "6,9 ---- 11,3",
+        "c013": "3,8 ---- 4,5",
+        "c014": "1,0 ---- 1,4",
+        "c015": "П. д."
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "VII",
+          "value": "VII",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "П. д.",
+          "value": "П. д.",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "2,2 ---- 3,3",
+          "value": "2,2 ---- 3,3",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "5,2 ---- 9,3",
+          "value": "5,2 ---- 9,3",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "9,4 ---- 17,7",
+          "value": "9,4 ---- 17,7",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "13,8 ---- 26,6",
+          "value": "13,8 ---- 26,6",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "17,6 ---- 35,5",
+          "value": "17,6 ---- 35,5",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "19,3 ---- 38,5",
+          "value": "19,3 ---- 38,5",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "18,1 ---- 35,7",
+          "value": "18,1 ---- 35,7",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c010",
+          "source_column": "c010",
+          "text": "14,8 ---- 28,4",
+          "value": "14,8 ---- 28,4",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c011",
+          "source_column": "c011",
+          "text": "10,8 ---- 19,8",
+          "value": "10,8 ---- 19,8",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c012",
+          "source_column": "c012",
+          "text": "6,9 ---- 11,3",
+          "value": "6,9 ---- 11,3",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c013",
+          "source_column": "c013",
+          "text": "3,8 ---- 4,5",
+          "value": "3,8 ---- 4,5",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c014",
+          "source_column": "c014",
+          "text": "1,0 ---- 1,4",
+          "value": "1,0 ---- 1,4",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c015",
+          "source_column": "c015",
+          "text": "П. д.",
+          "value": "П. д.",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r011",
+      "source_row": 11,
+      "description": "VIII 2 31 2,8 ---- 4,8 6,3 ---- 10,7 9,9 ---- 16,7 13,4 ---- 22,6 14,8 ---- 25,3 13,4 ---- 22,8 10,0 ---- 17,1 6,5 ---- 11,1 3,1 ---- 5,2 21 39",
+      "values": {
+        "c001": "VIII",
+        "c002": "2 31",
+        "c003": null,
+        "c004": "2,8 ---- 4,8",
+        "c005": "6,3 ---- 10,7",
+        "c006": "9,9 ---- 16,7",
+        "c007": "13,4 ---- 22,6",
+        "c008": "14,8 ---- 25,3",
+        "c009": "13,4 ---- 22,8",
+        "c010": "10,0 ---- 17,1",
+        "c011": "6,5 ---- 11,1",
+        "c012": "3,1 ---- 5,2",
+        "c013": null,
+        "c014": null,
+        "c015": "21 39"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "VIII",
+          "value": "VIII",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "2 31",
+          "value": "2 31",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "2,8 ---- 4,8",
+          "value": "2,8 ---- 4,8",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "6,3 ---- 10,7",
+          "value": "6,3 ---- 10,7",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "9,9 ---- 16,7",
+          "value": "9,9 ---- 16,7",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "13,4 ---- 22,6",
+          "value": "13,4 ---- 22,6",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "14,8 ---- 25,3",
+          "value": "14,8 ---- 25,3",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "13,4 ---- 22,8",
+          "value": "13,4 ---- 22,8",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c010",
+          "source_column": "c010",
+          "text": "10,0 ---- 17,1",
+          "value": "10,0 ---- 17,1",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c011",
+          "source_column": "c011",
+          "text": "6,5 ---- 11,1",
+          "value": "6,5 ---- 11,1",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c012",
+          "source_column": "c012",
+          "text": "3,1 ---- 5,2",
+          "value": "3,1 ---- 5,2",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c013",
+          "source_column": "c013",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c014",
+          "source_column": "c014",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c015",
+          "source_column": "c015",
+          "text": "21 39",
+          "value": "21 39",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r012",
+      "source_row": 12,
+      "description": "IX 5 07 1,3 ---- 2,0 4,6 ---- 6,5 7,7 ---- 10,8 8,8 ---- 13,6 7,6 ---- 11,2 4,4 ---- 6,5 1,2 ---- 1,8 18 43",
+      "values": {
+        "c001": "IX",
+        "c002": "5 07",
+        "c003": null,
+        "c004": null,
+        "c005": "1,3 ---- 2,0",
+        "c006": "4,6 ---- 6,5",
+        "c007": "7,7 ---- 10,8",
+        "c008": "8,8 ---- 13,6",
+        "c009": "7,6 ---- 11,2",
+        "c010": "4,4 ---- 6,5",
+        "c011": "1,2 ---- 1,8",
+        "c012": null,
+        "c013": null,
+        "c014": null,
+        "c015": "18 43"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "IX",
+          "value": "IX",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "5 07",
+          "value": "5 07",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "1,3 ---- 2,0",
+          "value": "1,3 ---- 2,0",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "4,6 ---- 6,5",
+          "value": "4,6 ---- 6,5",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "7,7 ---- 10,8",
+          "value": "7,7 ---- 10,8",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "8,8 ---- 13,6",
+          "value": "8,8 ---- 13,6",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "7,6 ---- 11,2",
+          "value": "7,6 ---- 11,2",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c010",
+          "source_column": "c010",
+          "text": "4,4 ---- 6,5",
+          "value": "4,4 ---- 6,5",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c011",
+          "source_column": "c011",
+          "text": "1,2 ---- 1,8",
+          "value": "1,2 ---- 1,8",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c012",
+          "source_column": "c012",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c013",
+          "source_column": "c013",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c014",
+          "source_column": "c014",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c015",
+          "source_column": "c015",
+          "text": "18 43",
+          "value": "18 43",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r013",
+      "source_row": 13,
+      "description": "X 7 19 1,3 ---- 1,4 3,9 ---- 4,6 4,6 ---- 6,2 3,9 ---- 4,9 0,7 ---- 0,7 16 13",
+      "values": {
+        "c001": "X",
+        "c002": "7 19",
+        "c003": null,
+        "c004": null,
+        "c005": null,
+        "c006": "1,3 ---- 1,4",
+        "c007": "3,9 ---- 4,6",
+        "c008": "4,6 ---- 6,2",
+        "c009": "3,9 ---- 4,9",
+        "c010": "0,7 ---- 0,7",
+        "c011": null,
+        "c012": null,
+        "c013": null,
+        "c014": null,
+        "c015": "16 13"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "X",
+          "value": "X",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "7 19",
+          "value": "7 19",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "1,3 ---- 1,4",
+          "value": "1,3 ---- 1,4",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "3,9 ---- 4,6",
+          "value": "3,9 ---- 4,6",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "4,6 ---- 6,2",
+          "value": "4,6 ---- 6,2",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "3,9 ---- 4,9",
+          "value": "3,9 ---- 4,9",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c010",
+          "source_column": "c010",
+          "text": "0,7 ---- 0,7",
+          "value": "0,7 ---- 0,7",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c011",
+          "source_column": "c011",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c012",
+          "source_column": "c012",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c013",
+          "source_column": "c013",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c014",
+          "source_column": "c014",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c015",
+          "source_column": "c015",
+          "text": "16 13",
+          "value": "16 13",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r014",
+      "source_row": 14,
+      "description": "XI 10 34 1,2 ---- 1,2 12 54",
+      "values": {
+        "c001": "XI",
+        "c002": "10 34",
+        "c003": null,
+        "c004": null,
+        "c005": null,
+        "c006": null,
+        "c007": null,
+        "c008": "1,2 ---- 1,2",
+        "c009": null,
+        "c010": null,
+        "c011": null,
+        "c012": null,
+        "c013": null,
+        "c014": null,
+        "c015": "12 54"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "XI",
+          "value": "XI",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "10 34",
+          "value": "10 34",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "1,2 ---- 1,2",
+          "value": "1,2 ---- 1,2",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c009",
+          "source_column": "c009",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c010",
+          "source_column": "c010",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c011",
+          "source_column": "c011",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c012",
+          "source_column": "c012",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c013",
+          "source_column": "c013",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c014",
+          "source_column": "c014",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c015",
+          "source_column": "c015",
+          "text": "12 54",
+          "value": "12 54",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r015",
+      "source_row": 15,
+      "description": "XII Полярная ночь",
+      "values": {
+        "c001": "XII",
+        "c002": "Полярная ночь"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "XII",
+          "value": "XII",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Полярная ночь",
+          "value": "Полярная ночь",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 14
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review_status": "machine_checked",
+  "review": {
+    "method": "Структурная выгрузка HTML и автоматическая проверка схемы",
+    "checked_at": "2026-11-27",
+    "source_cell_count": 171,
+    "extracted_cell_count": 171
+  },
+  "continuation_possible": true,
+  "schema": "tables/h014.schema.json"
+}

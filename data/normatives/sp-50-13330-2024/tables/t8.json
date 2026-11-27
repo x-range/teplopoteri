@@ -1,0 +1,250 @@
+{
+  "schema_version": "1.0",
+  "table_id": "SP50-2024:T8",
+  "document_id": "SP50-2024",
+  "number": "8",
+  "title": "Нормируемые значения сопротивления теплопередаче ворот В квадратных метрах-градусах Цельсия на ватт",
+  "description": "Таблица 8 «Нормируемые значения сопротивления теплопередаче ворот В квадратных метрах-градусах Цельсия на ватт». Документ: СП 50.13330.2024. Строк: 3. Источник: HTML-таблица 13. Значения доступны для машиночитаемых запросов после проверки схемы.",
+  "table_kind": "normative",
+  "applicability": "Применять с учётом описания, примечаний и пункта документа.",
+  "source": {
+    "document_url": "https://meganorm.ru/mega_doc/norm/pasport_forma/0/sp_50_13330_2024_svod_pravil_teplovaya_zashchita_zdaniy.html",
+    "html_table_index": 13,
+    "md": "references/normatives/sp-50-13330-2024.md",
+    "pdf": "references/normatives/pdf/sp-50-13330-2024.pdf",
+    "anchor": "Par662",
+    "clause_title": "5.7 Температура внутренней поверхности ограждающей конструкции (за исключением вертикальных светопрозрачных конструкций, т.е. с углом наклона к горизонту 45° и более) должна быть не ниже точки росы внутреннего воздуха при расчетной температуре наружного воздуха t н , °C, принимаемой в соответствии с пояснениями к формуле (5.4) . Особое внимание при проверке температуры внутренней поверхности ограждающих конструкций необходимо обращать на зоны теплопроводных включений, внешние углы, места перехода от конструкций вне грунта к конструкциям в грунте, оконным откосам и откосам зенитных фонарей."
+  },
+  "columns": [
+    {
+      "id": "c001",
+      "title": "Площадь ворот, м 2",
+      "type": "string"
+    },
+    {
+      "id": "c002",
+      "title": "ГСОП <= 3500",
+      "type": "string"
+    },
+    {
+      "id": "c003",
+      "title": "3500 < ГСОП <= 7000",
+      "type": "string"
+    },
+    {
+      "id": "c004",
+      "title": "7000 < ГСОП",
+      "type": "string"
+    }
+  ],
+  "header_rows": [
+    1
+  ],
+  "rows": [
+    {
+      "row_id": "r001",
+      "source_row": 1,
+      "description": "Площадь ворот, м 2 ГСОП <= 3500 3500 < ГСОП <= 7000 7000 < ГСОП",
+      "values": {
+        "c001": "Площадь ворот, м 2",
+        "c002": "ГСОП <= 3500",
+        "c003": "3500 < ГСОП <= 7000",
+        "c004": "7000 < ГСОП"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Площадь ворот, м 2",
+          "value": "Площадь ворот, м 2",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "ГСОП <= 3500",
+          "value": "ГСОП <= 3500",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "3500 < ГСОП <= 7000",
+          "value": "3500 < ГСОП <= 7000",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "7000 < ГСОП",
+          "value": "7000 < ГСОП",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r002",
+      "source_row": 2,
+      "description": "S <= 8 0,64 0,81 0,93",
+      "values": {
+        "c001": "S <= 8",
+        "c002": 0.64,
+        "c003": 0.81,
+        "c004": 0.93
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "S <= 8",
+          "value": "S <= 8",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,64",
+          "value": 0.64,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,81",
+          "value": 0.81,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "0,93",
+          "value": 0.93,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r003",
+      "source_row": 3,
+      "description": "8 < S <= 14 0,69 0,87 0,99",
+      "values": {
+        "c001": "8 < S <= 14",
+        "c002": 0.69,
+        "c003": 0.87,
+        "c004": 0.99
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "8 < S <= 14",
+          "value": "8 < S <= 14",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,69",
+          "value": 0.69,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,87",
+          "value": 0.87,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "0,99",
+          "value": 0.99,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r004",
+      "source_row": 4,
+      "description": "S > 14 0,74 0,93 1,05",
+      "values": {
+        "c001": "S > 14",
+        "c002": 0.74,
+        "c003": 0.93,
+        "c004": 1.05
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "S > 14",
+          "value": "S > 14",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,74",
+          "value": 0.74,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,93",
+          "value": 0.93,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "1,05",
+          "value": 1.05,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review_status": "machine_checked",
+  "review": {
+    "method": "Структурная выгрузка HTML и автоматическая проверка схемы",
+    "checked_at": "2026-11-27",
+    "source_cell_count": 16,
+    "extracted_cell_count": 16
+  },
+  "schema": "tables/t8.schema.json"
+}

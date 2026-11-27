@@ -1,0 +1,252 @@
+{
+  "schema_version": "1.0",
+  "table_id": "SP230-2015:TГ.45",
+  "document_id": "SP230-2015",
+  "number": "Г.45",
+  "title": "Удельные потери теплоты шпонок , Вт/°C, в зависимости от ее эффективной площади сечения",
+  "description": "Таблица Г.45 «Удельные потери теплоты шпонок , Вт/°C, в зависимости от ее эффективной площади сечения». Документ: СП 230.1325800.2015. Строк: 1. Источник: HTML-таблица 79. Значения доступны для машиночитаемых запросов после проверки схемы.",
+  "table_kind": "normative",
+  "applicability": "Применять с учётом описания, примечаний и пункта документа.",
+  "source": {
+    "document_url": "https://meganorm.ru/mega_doc/norm/pravila/0/sp_230_1325800_2015_svod_pravil_konstruktsii.html",
+    "html_table_index": 79,
+    "md": "references/normatives/sp-230-1325800.md",
+    "pdf": "references/normatives/pdf/sp-230-1325800-2015.pdf",
+    "anchor": "Par4151",
+    "clause_title": "Удельные потери теплоты шпонок , Вт/°C,"
+  },
+  "columns": [
+    {
+      "id": "c001",
+      "title": "S шп , см 2",
+      "type": "string"
+    },
+    {
+      "id": "c002",
+      "title": "24",
+      "type": "string"
+    },
+    {
+      "id": "c003",
+      "title": "40",
+      "type": "string"
+    },
+    {
+      "id": "c004",
+      "title": "71,5",
+      "type": "string"
+    },
+    {
+      "id": "c005",
+      "title": "135",
+      "type": "string"
+    },
+    {
+      "id": "c006",
+      "title": "262",
+      "type": "string"
+    },
+    {
+      "id": "c007",
+      "title": "516",
+      "type": "string"
+    },
+    {
+      "id": "c008",
+      "title": "1025",
+      "type": "string"
+    }
+  ],
+  "header_rows": [
+    1
+  ],
+  "rows": [
+    {
+      "row_id": "r001",
+      "source_row": 1,
+      "description": "S шп , см 2 24 40 71,5 135 262 516 1025",
+      "values": {
+        "c001": "S шп , см 2",
+        "c002": 24,
+        "c003": 40,
+        "c004": 71.5,
+        "c005": 135,
+        "c006": 262,
+        "c007": 516,
+        "c008": 1025
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "S шп , см 2",
+          "value": "S шп , см 2",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "24",
+          "value": 24,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "40",
+          "value": 40,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "71,5",
+          "value": 71.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "135",
+          "value": 135,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "262",
+          "value": 262,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "516",
+          "value": 516,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "1025",
+          "value": 1025,
+          "value_type": "integer",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r002",
+      "source_row": 2,
+      "description": ", Вт/°C 0,021 0,039 0,072 0,123 0,191 0,266 0,332",
+      "values": {
+        "c001": ", Вт/°C",
+        "c002": 0.021,
+        "c003": 0.039,
+        "c004": 0.072,
+        "c005": 0.123,
+        "c006": 0.191,
+        "c007": 0.266,
+        "c008": 0.332
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": ", Вт/°C",
+          "value": ", Вт/°C",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,021",
+          "value": 0.021,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "0,039",
+          "value": 0.039,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "0,072",
+          "value": 0.072,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c005",
+          "source_column": "c005",
+          "text": "0,123",
+          "value": 0.123,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c006",
+          "source_column": "c006",
+          "text": "0,191",
+          "value": 0.191,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c007",
+          "source_column": "c007",
+          "text": "0,266",
+          "value": 0.266,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c008",
+          "source_column": "c008",
+          "text": "0,332",
+          "value": 0.332,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review_status": "machine_checked",
+  "review": {
+    "method": "Структурная выгрузка HTML и автоматическая проверка схемы",
+    "checked_at": "2026-11-27",
+    "source_cell_count": 16,
+    "extracted_cell_count": 16
+  },
+  "schema": "tables/tг-45.schema.json"
+}

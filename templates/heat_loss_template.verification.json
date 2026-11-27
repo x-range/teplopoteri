@@ -1,0 +1,8 @@
+{
+  "status": "not_run",
+  "engine": null,
+  "message": "LibreOffice не найден. Формулы и кэшированные значения Python записаны, но независимый пересчёт книги не выполнялся.",
+  "formula_cells_checked": 0,
+  "mismatches": [],
+  "missing_values": []
+}

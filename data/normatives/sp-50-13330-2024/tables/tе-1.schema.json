@@ -1,0 +1,191 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.teplopoteri/SP50-2024/SP50-2024:TЕ.1.schema.json",
+  "title": "Коэффициент поглощения солнечной радиации материалом наружной поверхности ограждающей конструкции",
+  "description": "Таблица Е.1 «Коэффициент поглощения солнечной радиации материалом наружной поверхности ограждающей конструкции». Документ: СП 50.13330.2024. Строк: 52. Источник: HTML-таблица 35. Значения доступны для машиночитаемых запросов после проверки схемы.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "table_id",
+    "document_id",
+    "table_kind",
+    "columns",
+    "rows",
+    "review_status"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "table_id": {
+      "const": "SP50-2024:TЕ.1"
+    },
+    "document_id": {
+      "const": "SP50-2024"
+    },
+    "number": {
+      "const": "Е.1"
+    },
+    "title": {
+      "const": "Коэффициент поглощения солнечной радиации материалом наружной поверхности ограждающей конструкции"
+    },
+    "description": {
+      "type": "string",
+      "minLength": 20
+    },
+    "table_kind": {
+      "const": "normative"
+    },
+    "columns": {
+      "type": "array",
+      "minItems": 1
+    },
+    "header_rows": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 1
+      }
+    },
+    "rows": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "row_id",
+          "source_row",
+          "values",
+          "cells"
+        ],
+        "properties": {
+          "row_id": {
+            "enum": [
+              "r001",
+              "r002",
+              "r003",
+              "r004",
+              "r005",
+              "r006",
+              "r007",
+              "r008",
+              "r009",
+              "r010",
+              "r011",
+              "r012",
+              "r013",
+              "r014",
+              "r015",
+              "r016",
+              "r017",
+              "r018",
+              "r019",
+              "r020",
+              "r021",
+              "r022",
+              "r023",
+              "r024",
+              "r025",
+              "r026",
+              "r027",
+              "r028",
+              "r029",
+              "r030",
+              "r031",
+              "r032",
+              "r033",
+              "r034",
+              "r035",
+              "r036",
+              "r037",
+              "r038",
+              "r039",
+              "r040",
+              "r041",
+              "r042",
+              "r043",
+              "r044",
+              "r045",
+              "r046",
+              "r047",
+              "r048",
+              "r049",
+              "r050",
+              "r051",
+              "r052",
+              "r053"
+            ]
+          },
+          "source_row": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "description": {
+            "type": "string"
+          },
+          "values": {
+            "type": "object",
+            "properties": {
+              "c001": {
+                "type": [
+                  "number",
+                  "integer",
+                  "string",
+                  "boolean",
+                  "null"
+                ]
+              },
+              "c002": {
+                "type": [
+                  "number",
+                  "integer",
+                  "string",
+                  "boolean",
+                  "null"
+                ]
+              },
+              "c003": {
+                "type": [
+                  "number",
+                  "integer",
+                  "string",
+                  "boolean",
+                  "null"
+                ]
+              }
+            },
+            "additionalProperties": false
+          },
+          "cells": {
+            "type": "array"
+          }
+        }
+      }
+    },
+    "review_status": {
+      "enum": [
+        "machine_checked",
+        "reviewed"
+      ]
+    },
+    "source": {
+      "type": "object"
+    },
+    "notes": {
+      "type": "array"
+    },
+    "applicability": {
+      "type": "string"
+    },
+    "continuation_possible": {
+      "type": "boolean"
+    },
+    "review": {
+      "type": "object"
+    },
+    "schema": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "table_id": "SP50-2024:H041",
+  "document_id": "SP50-2024",
+  "number": null,
+  "title": "Площадь входных дверей составляет A дв = 64 м 2 . Отапливаемый объем здания V от = 34229 м 3 .",
+  "description": "Таблица без номера «Площадь входных дверей составляет A дв = 64 м 2 . Отапливаемый объем здания V от = 34229 м 3 .». Документ: СП 50.13330.2024. Строк: 0. Источник: HTML-таблица 41. Значения доступны для машиночитаемых запросов после проверки схемы.",
+  "table_kind": "normative",
+  "applicability": "Применять с учётом описания, примечаний и пункта документа.",
+  "source": {
+    "document_url": "https://meganorm.ru/mega_doc/norm/pasport_forma/0/sp_50_13330_2024_svod_pravil_teplovaya_zashchita_zdaniy.html",
+    "html_table_index": 41,
+    "md": "references/normatives/sp-50-13330-2024.md",
+    "pdf": "references/normatives/pdf/sp-50-13330-2024.pdf",
+    "anchor": "Par2717",
+    "clause_title": "Приложение К"
+  },
+  "columns": [
+    {
+      "id": "c001",
+      "title": "Столбец 1",
+      "type": "string"
+    },
+    {
+      "id": "c002",
+      "title": "Столбец 2",
+      "type": "string"
+    },
+    {
+      "id": "c003",
+      "title": "ИС МЕГАНОРМ: примечание. В официальном тексте документа, видимо, допущена опечатка: имеется в виду формула (Д.1), а не формула (Ж.1).",
+      "type": "string"
+    },
+    {
+      "id": "c004",
+      "title": "Столбец 4",
+      "type": "string"
+    }
+  ],
+  "header_rows": [
+    1
+  ],
+  "rows": [
+    {
+      "row_id": "r001",
+      "source_row": 1,
+      "description": "ИС МЕГАНОРМ: примечание. В официальном тексте документа, видимо, допущена опечатка: имеется в виду формула (Д.1), а не формула (Ж.1).",
+      "values": {
+        "c001": null,
+        "c002": null,
+        "c003": "ИС МЕГАНОРМ: примечание. В официальном тексте документа, видимо, допущена опечатка: имеется в виду формула (Д.1), а не формула (Ж.1).",
+        "c004": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "ИС МЕГАНОРМ: примечание. В официальном тексте документа, видимо, допущена опечатка: имеется в виду формула (Д.1), а не формула (Ж.1).",
+          "value": "ИС МЕГАНОРМ: примечание. В официальном тексте документа, видимо, допущена опечатка: имеется в виду формула (Д.1), а не формула (Ж.1).",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review_status": "machine_checked",
+  "review": {
+    "method": "Структурная выгрузка HTML и автоматическая проверка схемы",
+    "checked_at": "2026-11-27",
+    "source_cell_count": 4,
+    "extracted_cell_count": 4
+  },
+  "continuation_possible": true,
+  "schema": "tables/h041.schema.json"
+}

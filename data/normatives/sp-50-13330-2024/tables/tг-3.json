@@ -1,0 +1,189 @@
+{
+  "schema_version": "1.0",
+  "table_id": "SP50-2024:TГ.3",
+  "document_id": "SP50-2024",
+  "number": "Г.3",
+  "title": "R бп i - базовое сопротивление теплопередаче зоны для пола по грунту (м 2 ·°C)/Вт, принимаемое по таблице Г.3. Базовые сопротивления теплопередаче зон для пола по грунту",
+  "description": "Таблица Г.3 «R бп i - базовое сопротивление теплопередаче зоны для пола по грунту (м 2 ·°C)/Вт, принимаемое по таблице Г.3. Базовые сопротивления теплопередаче зон для пола по грунту». Документ: СП 50.13330.2024. Строк: 4. Источник: HTML-таблица 32. Значения доступны для машиночитаемых запросов после проверки схемы.",
+  "table_kind": "normative",
+  "applicability": "Применять с учётом описания, примечаний и пункта документа.",
+  "source": {
+    "document_url": "https://meganorm.ru/mega_doc/norm/pasport_forma/0/sp_50_13330_2024_svod_pravil_teplovaya_zashchita_zdaniy.html",
+    "html_table_index": 32,
+    "md": "references/normatives/sp-50-13330-2024.md",
+    "pdf": "references/normatives/pdf/sp-50-13330-2024.pdf",
+    "anchor": "Par2035",
+    "clause_title": "Г.7 Инженерная методика расчета теплопотерь через ограждающие конструкции (стены и пол) в грунте"
+  },
+  "columns": [
+    {
+      "id": "c001",
+      "title": "N зоны",
+      "type": "string"
+    },
+    {
+      "id": "c002",
+      "title": "Сопротивление теплопередаче, (м 2 ·°C)/Вт",
+      "type": "string"
+    }
+  ],
+  "header_rows": [
+    1
+  ],
+  "rows": [
+    {
+      "row_id": "r001",
+      "source_row": 1,
+      "description": "N зоны Сопротивление теплопередаче, (м 2 ·°C)/Вт",
+      "values": {
+        "c001": "N зоны",
+        "c002": "Сопротивление теплопередаче, (м 2 ·°C)/Вт"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "N зоны",
+          "value": "N зоны",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Сопротивление теплопередаче, (м 2 ·°C)/Вт",
+          "value": "Сопротивление теплопередаче, (м 2 ·°C)/Вт",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r002",
+      "source_row": 2,
+      "description": "I 2,1",
+      "values": {
+        "c001": "I",
+        "c002": 2.1
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "I",
+          "value": "I",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "2,1",
+          "value": 2.1,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r003",
+      "source_row": 3,
+      "description": "II 3,8",
+      "values": {
+        "c001": "II",
+        "c002": 3.8
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "II",
+          "value": "II",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "3,8",
+          "value": 3.8,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r004",
+      "source_row": 4,
+      "description": "III 5,2",
+      "values": {
+        "c001": "III",
+        "c002": 5.2
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "III",
+          "value": "III",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "5,2",
+          "value": 5.2,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r005",
+      "source_row": 5,
+      "description": "IV 7,7",
+      "values": {
+        "c001": "IV",
+        "c002": 7.7
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "IV",
+          "value": "IV",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "7,7",
+          "value": 7.7,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review_status": "machine_checked",
+  "review": {
+    "method": "Структурная выгрузка HTML и автоматическая проверка схемы",
+    "checked_at": "2026-11-27",
+    "source_cell_count": 10,
+    "extracted_cell_count": 10
+  },
+  "schema": "tables/tг-3.schema.json"
+}

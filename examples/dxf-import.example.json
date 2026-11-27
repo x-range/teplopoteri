@@ -1,0 +1,9 @@
+{
+  "room_layers": ["ROOMS", "ПОМЕЩЕНИЯ"],
+  "text_layers": ["ROOM_NAMES", "ПОМЕЩЕНИЯ_ТЕКСТ"],
+  "units": "auto",
+  "section": "S1",
+  "floor": 1,
+  "id_prefix": "DXF",
+  "flattening_tolerance": 0.01
+}

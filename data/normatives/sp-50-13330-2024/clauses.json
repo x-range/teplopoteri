@@ -1,0 +1,490 @@
+{
+  "schema_version": "1.0",
+  "document_id": "SP50-2024",
+  "clauses": [
+    {
+      "clause_id": "Par76",
+      "number": null,
+      "title": "3 Термины и определения",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par76",
+      "tables": [
+        {
+          "table_id": "SP50-2024:H001",
+          "role": "layout"
+        },
+        {
+          "table_id": "SP50-2024:H002",
+          "role": "layout"
+        },
+        {
+          "table_id": "SP50-2024:H003",
+          "role": "layout"
+        },
+        {
+          "table_id": "SP50-2024:H004",
+          "role": "layout"
+        },
+        {
+          "table_id": "SP50-2024:H005",
+          "role": "layout"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par162",
+      "number": null,
+      "title": "Влажностный режим помещений зданий",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par162",
+      "tables": [
+        {
+          "table_id": "SP50-2024:T1",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP50-2024:T2",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par232",
+      "number": null,
+      "title": "Таблица 3",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par232",
+      "tables": [
+        {
+          "table_id": "SP50-2024:T3",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par500",
+      "number": null,
+      "title": "Коэффициенты теплоотдачи внутренней поверхности",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par500",
+      "tables": [
+        {
+          "table_id": "SP50-2024:T4",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par517",
+      "number": null,
+      "title": "Нормируемый средний температурный перепад между температурой",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par517",
+      "tables": [
+        {
+          "table_id": "SP50-2024:T5",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par568",
+      "number": null,
+      "title": "Коэффициенты теплоотдачи наружной поверхности",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par568",
+      "tables": [
+        {
+          "table_id": "SP50-2024:T6",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par583",
+      "number": null,
+      "title": "5.5 Нормируемое значение удельной теплозащитной характеристики здания , Вт/(м 3 ·°C), следует принимать в зависимости от отапливаемого объема здания и градусо-суток отопительного периода района строительства по таблице 7 с учетом примечаний.",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par583",
+      "tables": [
+        {
+          "table_id": "SP50-2024:T7",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par662",
+      "number": null,
+      "title": "5.7 Температура внутренней поверхности ограждающей конструкции (за исключением вертикальных светопрозрачных конструкций, т.е. с углом наклона к горизонту 45° и более) должна быть не ниже точки росы внутреннего воздуха при расчетной температуре наружного воздуха t н , °C, принимаемой в соответствии с пояснениями к формуле (5.4) . Особое внимание при проверке температуры внутренней поверхности ограждающих конструкций необходимо обращать на зоны теплопроводных включений, внешние углы, места перехода от конструкций вне грунта к конструкциям в грунте, оконным откосам и откосам зенитных фонарей.",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par662",
+      "tables": [
+        {
+          "table_id": "SP50-2024:T8",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par764",
+      "number": null,
+      "title": ", (6.9)",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par764",
+      "tables": [
+        {
+          "table_id": "SP50-2024:T9",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par801",
+      "number": null,
+      "title": "7.3 Нормируемую поперечную воздухопроницаемость G н , кг/(м 2 ·ч), ограждающих конструкций зданий следует принимать по таблице 10.",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par801",
+      "tables": [
+        {
+          "table_id": "SP50-2024:T10",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par887",
+      "number": null,
+      "title": "Значения предельно допустимого приращения",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par887",
+      "tables": [
+        {
+          "table_id": "SP50-2024:T11",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par961",
+      "number": null,
+      "title": "Зависимость комплекса f ( t м.у ) от температуры",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par961",
+      "tables": [
+        {
+          "table_id": "SP50-2024:T12",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par1150",
+      "number": null,
+      "title": "Нормируемые значения показателя",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par1150",
+      "tables": [
+        {
+          "table_id": "SP50-2024:T13",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par1206",
+      "number": null,
+      "title": "10.1 Показателем расхода тепловой энергии на отопление и вентиляцию жилого или общественного здания на стадии разработки проектной документации является удельная характеристика расхода тепловой энергии на отопление и вентиляцию здания, численно равная расходу тепловой энергии на 1 м 3 отапливаемого объема здания в единицу времени при перепаде температуры в 1 °C q от , Вт/(м 3 ·°C). Расчетное значение удельной характеристики расхода тепловой энергии на отопление и вентиляцию здания , Вт/(м 3 ·°C), определяется по приложению Б с учетом климатических условий района строительства, выбранных объемно-планировочных решений, ориентации здания, теплозащитных свойств ограждающих конструкций, принятой системы вентиляции здания, а также применения энергосберегающих технологий. Расчетное значение удельной характеристики расхода тепловой энергии на отопление и вентиляцию здания должно быть меньше или равно нормируемому значению , Вт/(м 3 ·°C):",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par1206",
+      "tables": [
+        {
+          "table_id": "SP50-2024:T14",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par1263",
+      "number": null,
+      "title": "Нормируемая (базовая) удельная характеристика расхода",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par1263",
+      "tables": [
+        {
+          "table_id": "SP50-2024:T15",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par1471",
+      "number": null,
+      "title": "Приложение В",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par1471",
+      "tables": [
+        {
+          "table_id": "SP50-2024:H021",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP50-2024:H022",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP50-2024:H023",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP50-2024:H024",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP50-2024:H025",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP50-2024:H026",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP50-2024:H027",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP50-2024:H028",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP50-2024:H029",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par1863",
+      "number": null,
+      "title": "Таблица Г.1",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par1863",
+      "tables": [
+        {
+          "table_id": "SP50-2024:TГ.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par1964",
+      "number": null,
+      "title": "7 Минимальную температуру на внутренней поверхности конструкции и поток теплоты через узел, полученные в результате расчетов.",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par1964",
+      "tables": [
+        {
+          "table_id": "SP50-2024:TГ.2",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par2035",
+      "number": null,
+      "title": "Г.7 Инженерная методика расчета теплопотерь через ограждающие конструкции (стены и пол) в грунте",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par2035",
+      "tables": [
+        {
+          "table_id": "SP50-2024:TГ.3",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP50-2024:TГ.4",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par2131",
+      "number": null,
+      "title": ", (Д.1)",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par2131",
+      "tables": [
+        {
+          "table_id": "SP50-2024:TД.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par2207",
+      "number": null,
+      "title": "Коэффициент поглощения солнечной радиации",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par2207",
+      "tables": [
+        {
+          "table_id": "SP50-2024:TЕ.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par2358",
+      "number": null,
+      "title": "Максимальные значения I max , и средние значения I ср значения",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par2358",
+      "tables": [
+        {
+          "table_id": "SP50-2024:TЕ.2",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par2452",
+      "number": null,
+      "title": "СОПРОТИВЛЕНИЕ ПАРОПРОНИЦАНИЮ ЛИСТОВЫХ МАТЕРИАЛОВ",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par2452",
+      "tables": [
+        {
+          "table_id": "SP50-2024:TЖ.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par2519",
+      "number": null,
+      "title": "ПРИМЕР РАСЧЕТА ПРИВЕДЕННОГО СОПРОТИВЛЕНИЯ ТЕПЛОПЕРЕДАЧЕ",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par2519",
+      "tables": [
+        {
+          "table_id": "SP50-2024:TИ.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par2609",
+      "number": null,
+      "title": "Рисунок И.3 - Температурное поле узла конструкции,",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par2609",
+      "tables": [
+        {
+          "table_id": "SP50-2024:TИ.2",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par2655",
+      "number": null,
+      "title": "Рисунок И.5 - Температурное поле узла конструкции,",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par2655",
+      "tables": [
+        {
+          "table_id": "SP50-2024:TИ.3",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par2717",
+      "number": null,
+      "title": "Приложение К",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par2717",
+      "tables": [
+        {
+          "table_id": "SP50-2024:H041",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par2792",
+      "number": null,
+      "title": "Таблица К.1",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par2792",
+      "tables": [
+        {
+          "table_id": "SP50-2024:TК.1",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP50-2024:TК.2",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par3006",
+      "number": null,
+      "title": "СОПРОТИВЛЕНИЕ ВОЗДУХОПРОНИЦАНИЮ СЛОЕВ КОНСТРУКЦИЙ",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par3006",
+      "tables": [
+        {
+          "table_id": "SP50-2024:TЛ.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par3118",
+      "number": null,
+      "title": "РАСЧЕТНЫЕ ТЕПЛОТЕХНИЧЕСКИЕ ПОКАЗАТЕЛИ",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par3118",
+      "tables": [
+        {
+          "table_id": "SP50-2024:TМ.1",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP50-2024:H046",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    }
+  ]
+}

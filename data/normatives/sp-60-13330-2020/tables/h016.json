@@ -1,0 +1,450 @@
+{
+  "schema_version": "1.0",
+  "table_id": "SP60-2020:H016",
+  "document_id": "SP60-2020",
+  "number": null,
+  "title": "К.1 Соотношение сторон для воздуховодов прямоугольного и плоскоовального сечения не должно превышать 1:4. К.2 Толщину листовой стали для воздуховодов, по которым перемещается воздух температурой не выше 80 °C, следует принимать, не менее:",
+  "description": "Таблица без номера «К.1 Соотношение сторон для воздуховодов прямоугольного и плоскоовального сечения не должно превышать 1:4. К.2 Толщину листовой стали для воздуховодов, по которым перемещается воздух температурой не выше 80 °C, следует принимать, не менее:». Документ: СП 60.13330.2020. Строк: 14. Источник: HTML-таблица 16. Значения доступны для машиночитаемых запросов после проверки схемы.",
+  "table_kind": "normative",
+  "applicability": "Применять с учётом описания, примечаний и пункта документа.",
+  "source": {
+    "document_url": "https://meganorm.ru/mega_doc/norm_update_01082026/metodika/0/sp_60_13330_2020_svod_pravil_otoplenie_ventilyatsiya_i.html",
+    "html_table_index": 16,
+    "md": "references/normatives/sp-60-13330-2020.md",
+    "pdf": "references/normatives/pdf/sp-60-13330-2020.pdf",
+    "anchor": "Par2578",
+    "clause_title": "Приложение К"
+  },
+  "columns": [
+    {
+      "id": "c001",
+      "title": "для воздуховодов круглого сечения - диаметром, мм:",
+      "type": "string"
+    },
+    {
+      "id": "c002",
+      "title": "Столбец 2",
+      "type": "string"
+    }
+  ],
+  "header_rows": [
+    1
+  ],
+  "rows": [
+    {
+      "row_id": "r001",
+      "source_row": 1,
+      "description": "для воздуховодов круглого сечения - диаметром, мм:",
+      "values": {
+        "c001": "для воздуховодов круглого сечения - диаметром, мм:"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "для воздуховодов круглого сечения - диаметром, мм:",
+          "value": "для воздуховодов круглого сечения - диаметром, мм:",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 2
+        }
+      ]
+    },
+    {
+      "row_id": "r002",
+      "source_row": 2,
+      "description": "- до 200 включ. 0,5",
+      "values": {
+        "c001": "- до 200 включ.",
+        "c002": 0.5
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "- до 200 включ.",
+          "value": "- до 200 включ.",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,5",
+          "value": 0.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r003",
+      "source_row": 3,
+      "description": "- от 250 до 450 включ. 0,6",
+      "values": {
+        "c001": "- от 250 до 450 включ.",
+        "c002": 0.6
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "- от 250 до 450 включ.",
+          "value": "- от 250 до 450 включ.",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,6",
+          "value": 0.6,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r004",
+      "source_row": 4,
+      "description": "- от 500 до 800 включ. 0,7",
+      "values": {
+        "c001": "- от 500 до 800 включ.",
+        "c002": 0.7
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "- от 500 до 800 включ.",
+          "value": "- от 500 до 800 включ.",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,7",
+          "value": 0.7,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r005",
+      "source_row": 5,
+      "description": "- от 900 до 1250 включ. 1,0",
+      "values": {
+        "c001": "- от 900 до 1250 включ.",
+        "c002": 1.0
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "- от 900 до 1250 включ.",
+          "value": "- от 900 до 1250 включ.",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "1,0",
+          "value": 1.0,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r006",
+      "source_row": 6,
+      "description": "- от 1400 до 1600 включ. 1,2",
+      "values": {
+        "c001": "- от 1400 до 1600 включ.",
+        "c002": 1.2
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "- от 1400 до 1600 включ.",
+          "value": "- от 1400 до 1600 включ.",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "1,2",
+          "value": 1.2,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r007",
+      "source_row": 7,
+      "description": "- от 1800 до 2000 включ. 1,4",
+      "values": {
+        "c001": "- от 1800 до 2000 включ.",
+        "c002": 1.4
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "- от 1800 до 2000 включ.",
+          "value": "- от 1800 до 2000 включ.",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "1,4",
+          "value": 1.4,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r008",
+      "source_row": 8,
+      "description": "для воздуховодов прямоугольного сечения - размером большей стороны, мм:",
+      "values": {
+        "c001": "для воздуховодов прямоугольного сечения - размером большей стороны, мм:"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "для воздуховодов прямоугольного сечения - размером большей стороны, мм:",
+          "value": "для воздуховодов прямоугольного сечения - размером большей стороны, мм:",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 2
+        }
+      ]
+    },
+    {
+      "row_id": "r009",
+      "source_row": 9,
+      "description": "- до 250 включ. 0,5",
+      "values": {
+        "c001": "- до 250 включ.",
+        "c002": 0.5
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "- до 250 включ.",
+          "value": "- до 250 включ.",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,5",
+          "value": 0.5,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r010",
+      "source_row": 10,
+      "description": "- от 300 до 1000 включ. 0,7",
+      "values": {
+        "c001": "- от 300 до 1000 включ.",
+        "c002": 0.7
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "- от 300 до 1000 включ.",
+          "value": "- от 300 до 1000 включ.",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,7",
+          "value": 0.7,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r011",
+      "source_row": 11,
+      "description": "- от 1250 до 2000 включ. 0,9",
+      "values": {
+        "c001": "- от 1250 до 2000 включ.",
+        "c002": 0.9
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "- от 1250 до 2000 включ.",
+          "value": "- от 1250 до 2000 включ.",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,9",
+          "value": 0.9,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r012",
+      "source_row": 12,
+      "description": "для воздуховодов плоскоовального сечения - размером большей стороны, мм:",
+      "values": {
+        "c001": "для воздуховодов плоскоовального сечения - размером большей стороны, мм:"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "для воздуховодов плоскоовального сечения - размером большей стороны, мм:",
+          "value": "для воздуховодов плоскоовального сечения - размером большей стороны, мм:",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 2
+        }
+      ]
+    },
+    {
+      "row_id": "r013",
+      "source_row": 13,
+      "description": "- до 555 включ. 0,6",
+      "values": {
+        "c001": "- до 555 включ.",
+        "c002": 0.6
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "- до 555 включ.",
+          "value": "- до 555 включ.",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,6",
+          "value": 0.6,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r014",
+      "source_row": 14,
+      "description": "- от 630 до 1015 включ. 0,7",
+      "values": {
+        "c001": "- от 630 до 1015 включ.",
+        "c002": 0.7
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "- от 630 до 1015 включ.",
+          "value": "- от 630 до 1015 включ.",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,7",
+          "value": 0.7,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r015",
+      "source_row": 15,
+      "description": "- от 1045 до 1500 включ. 0,9",
+      "values": {
+        "c001": "- от 1045 до 1500 включ.",
+        "c002": 0.9
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "- от 1045 до 1500 включ.",
+          "value": "- от 1045 до 1500 включ.",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "0,9",
+          "value": 0.9,
+          "value_type": "number",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review_status": "machine_checked",
+  "review": {
+    "method": "Структурная выгрузка HTML и автоматическая проверка схемы",
+    "checked_at": "2026-11-27",
+    "source_cell_count": 27,
+    "extracted_cell_count": 27
+  },
+  "continuation_possible": true,
+  "schema": "tables/h016.schema.json"
+}

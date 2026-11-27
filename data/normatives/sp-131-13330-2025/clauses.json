@@ -1,0 +1,252 @@
+{
+  "schema_version": "1.0",
+  "document_id": "SP131-2025",
+  "clauses": [
+    {
+      "clause_id": "Par55",
+      "number": null,
+      "title": "5 Климатические параметры холодного периода года",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par55",
+      "tables": [
+        {
+          "table_id": "SP131-2025:T5.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par11198",
+      "number": null,
+      "title": "Климатические параметры теплого периода года",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par11198",
+      "tables": [
+        {
+          "table_id": "SP131-2025:T6.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par18467",
+      "number": null,
+      "title": "Средняя месячная и годовая температура воздуха, °C",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par18467",
+      "tables": [
+        {
+          "table_id": "SP131-2025:T7.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par26284",
+      "number": null,
+      "title": "8 Максимальная суточная амплитуда температуры воздуха в июле",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par26284",
+      "tables": [
+        {
+          "table_id": "SP131-2025:T8.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par26457",
+      "number": null,
+      "title": "9 Средняя и максимальная суточная амплитуда температуры наружного воздуха",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par26457",
+      "tables": [
+        {
+          "table_id": "SP131-2025:T9.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par40340",
+      "number": null,
+      "title": "10 Средняя месячная и годовая сумма осадков",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par40340",
+      "tables": [
+        {
+          "table_id": "SP131-2025:T10.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par48161",
+      "number": null,
+      "title": "11 Среднее месячное и годовое парциальное давление водяного пара",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par48161",
+      "tables": [
+        {
+          "table_id": "SP131-2025:T11.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par55987",
+      "number": null,
+      "title": "Средняя месячная и годовая скорость ветра, м/с",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par55987",
+      "tables": [
+        {
+          "table_id": "SP131-2025:T12.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par63804",
+      "number": null,
+      "title": "13 Суммарная солнечная радиация (прямая и рассеянная)",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par63804",
+      "tables": [
+        {
+          "table_id": "SP131-2025:T13.1",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP131-2025:T13.2",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par64507",
+      "number": null,
+      "title": "14 Суточный ход рассеянной (числитель) и суммарной (знаменатель) освещенности горизонтальной поверхности",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par64507",
+      "tables": [
+        {
+          "table_id": "SP131-2025:T14.1",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP131-2025:H012",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP131-2025:H013",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP131-2025:H014",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP131-2025:H015",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP131-2025:H016",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP131-2025:H017",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP131-2025:H018",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP131-2025:H019",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par67600",
+      "number": null,
+      "title": "15 Высота солнца над горизонтом",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par67600",
+      "tables": [
+        {
+          "table_id": "SP131-2025:T15.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par67829",
+      "number": null,
+      "title": "16 Климатические параметры для проектирования отопления, вентиляции, кондиционирования и холодоснабжения",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par67829",
+      "tables": [
+        {
+          "table_id": "SP131-2025:T16.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par67876",
+      "number": null,
+      "title": "Удельная энтальпия, кДж/кг, и влагосодержание",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par67876",
+      "tables": [
+        {
+          "table_id": "SP131-2025:T16.2",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par68041",
+      "number": null,
+      "title": "Климатические критерии районов для строительства",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par68041",
+      "tables": [
+        {
+          "table_id": "SP131-2025:TА.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par68255",
+      "number": null,
+      "title": "Таблица Б.1",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par68255",
+      "tables": [
+        {
+          "table_id": "SP131-2025:TБ.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    }
+  ]
+}

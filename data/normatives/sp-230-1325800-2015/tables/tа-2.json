@@ -1,0 +1,691 @@
+{
+  "schema_version": "1.0",
+  "table_id": "SP230-2015:TА.2",
+  "document_id": "SP230-2015",
+  "number": "А.2",
+  "title": "Типовая разбивка на теплозащитные элементы основных видов покрытий и чердачных перекрытий",
+  "description": "Таблица А.2 «Типовая разбивка на теплозащитные элементы основных видов покрытий и чердачных перекрытий». Документ: СП 230.1325800.2015. Строк: 12. Источник: HTML-таблица 5. Значения доступны для машиночитаемых запросов после проверки схемы.",
+  "table_kind": "normative",
+  "applicability": "Применять с учётом описания, примечаний и пункта документа.",
+  "source": {
+    "document_url": "https://meganorm.ru/mega_doc/norm/pravila/0/sp_230_1325800_2015_svod_pravil_konstruktsii.html",
+    "html_table_index": 5,
+    "md": "references/normatives/sp-230-1325800.md",
+    "pdf": "references/normatives/pdf/sp-230-1325800-2015.pdf",
+    "anchor": "Par475",
+    "clause_title": "Типовая разбивка на теплозащитные элементы"
+  },
+  "columns": [
+    {
+      "id": "c001",
+      "title": "Наименование теплозащитного элемента",
+      "type": "string"
+    },
+    {
+      "id": "c002",
+      "title": "Совмещенные кровельные покрытия",
+      "type": "string"
+    },
+    {
+      "id": "c003",
+      "title": "Утепленные скатные кровли",
+      "type": "string"
+    },
+    {
+      "id": "c004",
+      "title": "Чердачные перекрытия холодных чердаков",
+      "type": "string"
+    }
+  ],
+  "header_rows": [
+    1
+  ],
+  "rows": [
+    {
+      "row_id": "r001",
+      "source_row": 1,
+      "description": "Наименование теплозащитного элемента Совмещенные кровельные покрытия Утепленные скатные кровли Чердачные перекрытия холодных чердаков",
+      "values": {
+        "c001": "Наименование теплозащитного элемента",
+        "c002": "Совмещенные кровельные покрытия",
+        "c003": "Утепленные скатные кровли",
+        "c004": "Чердачные перекрытия холодных чердаков"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Наименование теплозащитного элемента",
+          "value": "Наименование теплозащитного элемента",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Совмещенные кровельные покрытия",
+          "value": "Совмещенные кровельные покрытия",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Утепленные скатные кровли",
+          "value": "Утепленные скатные кровли",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "Чердачные перекрытия холодных чердаков",
+          "value": "Чердачные перекрытия холодных чердаков",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r002",
+      "source_row": 2,
+      "description": "Тарельчатый анкер + Г.4 + Г.4",
+      "values": {
+        "c001": "Тарельчатый анкер",
+        "c002": "+ Г.4",
+        "c003": null,
+        "c004": "+ Г.4"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Тарельчатый анкер",
+          "value": "Тарельчатый анкер",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "+ Г.4",
+          "value": "+ Г.4",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "+ Г.4",
+          "value": "+ Г.4",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r003",
+      "source_row": 3,
+      "description": "Прохождение стропил + Г.104",
+      "values": {
+        "c001": "Прохождение стропил",
+        "c002": null,
+        "c003": "+ Г.104",
+        "c004": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Прохождение стропил",
+          "value": "Прохождение стропил",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "+ Г.104",
+          "value": "+ Г.104",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r004",
+      "source_row": 4,
+      "description": "Сопряжение со стеной + Г.81 - Г.92 + +",
+      "values": {
+        "c001": "Сопряжение со стеной",
+        "c002": "+ Г.81 - Г.92",
+        "c003": "+",
+        "c004": "+"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Сопряжение со стеной",
+          "value": "Сопряжение со стеной",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "+ Г.81 - Г.92",
+          "value": "+ Г.81 - Г.92",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "+",
+          "value": "+",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "+",
+          "value": "+",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r005",
+      "source_row": 5,
+      "description": "Узел установки фонаря + Г.93 , Г.94 +",
+      "values": {
+        "c001": "Узел установки фонаря",
+        "c002": "+ Г.93 , Г.94",
+        "c003": "+",
+        "c004": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Узел установки фонаря",
+          "value": "Узел установки фонаря",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "+ Г.93 , Г.94",
+          "value": "+ Г.93 , Г.94",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "+",
+          "value": "+",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r006",
+      "source_row": 6,
+      "description": "Деформационный шов + Г.95",
+      "values": {
+        "c001": "Деформационный шов",
+        "c002": "+ Г.95",
+        "c003": null,
+        "c004": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Деформационный шов",
+          "value": "Деформационный шов",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "+ Г.95",
+          "value": "+ Г.95",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r007",
+      "source_row": 7,
+      "description": "Узел установки аэратора + Г.96",
+      "values": {
+        "c001": "Узел установки аэратора",
+        "c002": "+ Г.96",
+        "c003": null,
+        "c004": null
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Узел установки аэратора",
+          "value": "Узел установки аэратора",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "+ Г.96",
+          "value": "+ Г.96",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r008",
+      "source_row": 8,
+      "description": "Пропуск электрического кабеля + Г.97 + Г.97 + Г.97",
+      "values": {
+        "c001": "Пропуск электрического кабеля",
+        "c002": "+ Г.97",
+        "c003": "+ Г.97",
+        "c004": "+ Г.97"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Пропуск электрического кабеля",
+          "value": "Пропуск электрического кабеля",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "+ Г.97",
+          "value": "+ Г.97",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "+ Г.97",
+          "value": "+ Г.97",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "+ Г.97",
+          "value": "+ Г.97",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r009",
+      "source_row": 9,
+      "description": "Пропуск пучка труб + Г.98 + Г.98 + Г.98",
+      "values": {
+        "c001": "Пропуск пучка труб",
+        "c002": "+ Г.98",
+        "c003": "+ Г.98",
+        "c004": "+ Г.98"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Пропуск пучка труб",
+          "value": "Пропуск пучка труб",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "+ Г.98",
+          "value": "+ Г.98",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "+ Г.98",
+          "value": "+ Г.98",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "+ Г.98",
+          "value": "+ Г.98",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r010",
+      "source_row": 10,
+      "description": "Прохождение колонны + Г.99 - Г.102 + +",
+      "values": {
+        "c001": "Прохождение колонны",
+        "c002": "+ Г.99 - Г.102",
+        "c003": "+",
+        "c004": "+"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Прохождение колонны",
+          "value": "Прохождение колонны",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "+ Г.99 - Г.102",
+          "value": "+ Г.99 - Г.102",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "+",
+          "value": "+",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "+",
+          "value": "+",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r011",
+      "source_row": 11,
+      "description": "Прохождение внутренней стены +",
+      "values": {
+        "c001": "Прохождение внутренней стены",
+        "c002": null,
+        "c003": null,
+        "c004": "+"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Прохождение внутренней стены",
+          "value": "Прохождение внутренней стены",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "+",
+          "value": "+",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r012",
+      "source_row": 12,
+      "description": "Конек + Г.104 +",
+      "values": {
+        "c001": "Конек",
+        "c002": null,
+        "c003": "+ Г.104",
+        "c004": "+"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Конек",
+          "value": "Конек",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "+ Г.104",
+          "value": "+ Г.104",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "+",
+          "value": "+",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r013",
+      "source_row": 13,
+      "description": "Ендова + Г.104 +",
+      "values": {
+        "c001": "Ендова",
+        "c002": null,
+        "c003": "+ Г.104",
+        "c004": "+"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Ендова",
+          "value": "Ендова",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "",
+          "value": null,
+          "value_type": "empty",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "+ Г.104",
+          "value": "+ Г.104",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "+",
+          "value": "+",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review_status": "machine_checked",
+  "review": {
+    "method": "Структурная выгрузка HTML и автоматическая проверка схемы",
+    "checked_at": "2026-11-27",
+    "source_cell_count": 52,
+    "extracted_cell_count": 52
+  },
+  "schema": "tables/tа-2.schema.json"
+}

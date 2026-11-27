@@ -1,0 +1,302 @@
+{
+  "schema_version": "1.0",
+  "document_id": "SP60-2020",
+  "clauses": [
+    {
+      "clause_id": "Par1",
+      "number": null,
+      "title": "Утвержден и введен в действие",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par1",
+      "tables": [
+        {
+          "table_id": "SP60-2020:H001",
+          "role": "layout"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par321",
+      "number": null,
+      "title": "6.1.2 Системы внутреннего теплоснабжения зданий различного назначения следует присоединять к тепловым сетям централизованного теплоснабжения или автономного источника теплоты через автоматизированные центральные, индивидуальные или поквартирные тепловые пункты, обеспечивающие расчетный гидравлический и тепловой режимы систем внутреннего теплоснабжения, а также автоматическое регулирование потребления теплоты в системах отопления и вентиляции в зависимости от температуры наружного воздуха. Мощность теплового пункта должна соответствовать потребности здания в тепловой энергии.",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par321",
+      "tables": [
+        {
+          "table_id": "SP60-2020:H002",
+          "role": "layout"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par1114",
+      "number": null,
+      "title": "б) для вентиляторных градирен, расположенных в тени - на 1,5 °C выше температуры мокрого термометра по параметрам \"Б\" и на 3 °C выше для вентиляторных градирен, облучаемых солнцем.",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par1114",
+      "tables": [
+        {
+          "table_id": "SP60-2020:T8.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par1550",
+      "number": null,
+      "title": "(А.2)",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par1550",
+      "tables": [
+        {
+          "table_id": "SP60-2020:H004",
+          "role": "layout"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par1666",
+      "number": null,
+      "title": "ТРЕБОВАНИЯ К СИСТЕМАМ ОТОПЛЕНИЯ И ВНУТРЕННЕГО ТЕПЛОСНАБЖЕНИЯ",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par1666",
+      "tables": [
+        {
+          "table_id": "SP60-2020:TБ.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par1797",
+      "number": null,
+      "title": "МИНИМАЛЬНЫЙ РАСХОД НАРУЖНОГО ВОЗДУХА НА ОДНОГО ЧЕЛОВЕКА",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par1797",
+      "tables": [
+        {
+          "table_id": "SP60-2020:TВ.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par1916",
+      "number": null,
+      "title": "ДОПУСТИМАЯ СКОРОСТЬ И ТЕМПЕРАТУРА В СТРУЕ ПРИТОЧНОГО ВОЗДУХА",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par1916",
+      "tables": [
+        {
+          "table_id": "SP60-2020:TД.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par1979",
+      "number": null,
+      "title": "Таблица Д.2",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par1979",
+      "tables": [
+        {
+          "table_id": "SP60-2020:TД.2",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par2014",
+      "number": null,
+      "title": "ТЕМПЕРАТУРА И СКОРОСТЬ ДВИЖЕНИЯ ВОЗДУХА",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par2014",
+      "tables": [
+        {
+          "table_id": "SP60-2020:TЕ.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par2241",
+      "number": null,
+      "title": "Значение коэффициента стеснения K с при подаче",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par2241",
+      "tables": [
+        {
+          "table_id": "SP60-2020:TЖ.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par2358",
+      "number": null,
+      "title": "(Ж.27)",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par2358",
+      "tables": [
+        {
+          "table_id": "SP60-2020:H011",
+          "role": "layout"
+        },
+        {
+          "table_id": "SP60-2020:H012",
+          "role": "layout"
+        },
+        {
+          "table_id": "SP60-2020:TЖ.2",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par2412",
+      "number": null,
+      "title": "Коэффициент взаимодействия K в при неравномерном",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par2412",
+      "tables": [
+        {
+          "table_id": "SP60-2020:TЖ.3",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par2532",
+      "number": null,
+      "title": "ДОПУСТИМАЯ СКОРОСТЬ ДВИЖЕНИЯ",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par2532",
+      "tables": [
+        {
+          "table_id": "SP60-2020:TИ.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par2578",
+      "number": null,
+      "title": "Приложение К",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par2578",
+      "tables": [
+        {
+          "table_id": "SP60-2020:H016",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par2635",
+      "number": null,
+      "title": "Рекомендуемые средние скорости движения воздуха",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par2635",
+      "tables": [
+        {
+          "table_id": "SP60-2020:TЛ.1",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP60-2020:TЛ.2",
+          "role": "normative"
+        },
+        {
+          "table_id": "SP60-2020:TЛ.3",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par2680",
+      "number": null,
+      "title": "Рекомендуемые средние скорости движения воздуха",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par2680",
+      "tables": [
+        {
+          "table_id": "SP60-2020:TЛ.4",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par2704",
+      "number": null,
+      "title": "КЛАССЫ ГЕРМЕТИЧНОСТИ ВОЗДУХОВОДОВ",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par2704",
+      "tables": [
+        {
+          "table_id": "SP60-2020:TМ.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par2753",
+      "number": null,
+      "title": "ПРЕДЕЛЫ ОГНЕСТОЙКОСТИ ТРАНЗИТНЫХ ВОЗДУХОВОДОВ",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par2753",
+      "tables": [
+        {
+          "table_id": "SP60-2020:TН.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par2998",
+      "number": null,
+      "title": "ЭНТАЛЬПИЯ И ВЛАГОСОДЕРЖАНИЕ НАРУЖНОГО ВОЗДУХА",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par2998",
+      "tables": [
+        {
+          "table_id": "SP60-2020:TП.1",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    },
+    {
+      "clause_id": "Par3135",
+      "number": null,
+      "title": "[14] Федеральный закон от 30 декабря 2020 г. N 492-ФЗ \"О биологической безопасности в Российской Федерации\"",
+      "description": "Связь установлена по ближайшему якорю источника.",
+      "local_anchor": "Par3135",
+      "tables": [
+        {
+          "table_id": "SP60-2020:H024",
+          "role": "normative"
+        }
+      ],
+      "formula_ids": []
+    }
+  ]
+}

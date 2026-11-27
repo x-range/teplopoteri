@@ -1,0 +1,318 @@
+{
+  "schema_version": "1.0",
+  "table_id": "SP50-2024:T1",
+  "document_id": "SP50-2024",
+  "number": "1",
+  "title": "4.3 Влажностный режим помещений зданий в холодный период года в зависимости от относительной влажности и температуры внутреннего воздуха следует устанавливать по таблице 1. Влажностный режим помещений зданий",
+  "description": "Таблица 1 «4.3 Влажностный режим помещений зданий в холодный период года в зависимости от относительной влажности и температуры внутреннего воздуха следует устанавливать по таблице 1. Влажностный режим помещений зданий». Документ: СП 50.13330.2024. Строк: 5. Источник: HTML-таблица 6. Значения доступны для машиночитаемых запросов после проверки схемы.",
+  "table_kind": "normative",
+  "applicability": "Применять с учётом описания, примечаний и пункта документа.",
+  "source": {
+    "document_url": "https://meganorm.ru/mega_doc/norm/pasport_forma/0/sp_50_13330_2024_svod_pravil_teplovaya_zashchita_zdaniy.html",
+    "html_table_index": 6,
+    "md": "references/normatives/sp-50-13330-2024.md",
+    "pdf": "references/normatives/pdf/sp-50-13330-2024.pdf",
+    "anchor": "Par162",
+    "clause_title": "Влажностный режим помещений зданий"
+  },
+  "columns": [
+    {
+      "id": "c001",
+      "title": "Режим",
+      "type": "string"
+    },
+    {
+      "id": "c002",
+      "title": "Влажность внутреннего воздуха, %, при температуре, °C",
+      "type": "string"
+    },
+    {
+      "id": "c003",
+      "title": "Столбец 3",
+      "type": "string"
+    },
+    {
+      "id": "c004",
+      "title": "Столбец 4",
+      "type": "string"
+    }
+  ],
+  "header_rows": [
+    1
+  ],
+  "rows": [
+    {
+      "row_id": "r001",
+      "source_row": 1,
+      "description": "Режим Влажность внутреннего воздуха, %, при температуре, °C",
+      "values": {
+        "c001": "Режим",
+        "c002": "Влажность внутреннего воздуха, %, при температуре, °C"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Режим",
+          "value": "Режим",
+          "value_type": "string",
+          "row_span": 2,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Влажность внутреннего воздуха, %, при температуре, °C",
+          "value": "Влажность внутреннего воздуха, %, при температуре, °C",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 3
+        }
+      ]
+    },
+    {
+      "row_id": "r002",
+      "source_row": 2,
+      "description": "До 12 Св. 12 до 24 Св. 24",
+      "values": {
+        "c001": "До 12",
+        "c002": "Св. 12 до 24",
+        "c003": "Св. 24"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "До 12",
+          "value": "До 12",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Св. 12 до 24",
+          "value": "Св. 12 до 24",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Св. 24",
+          "value": "Св. 24",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r003",
+      "source_row": 3,
+      "description": "Сухой До 60 До 50 До 40",
+      "values": {
+        "c001": "Сухой",
+        "c002": "До 60",
+        "c003": "До 50",
+        "c004": "До 40"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Сухой",
+          "value": "Сухой",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "До 60",
+          "value": "До 60",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "До 50",
+          "value": "До 50",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "До 40",
+          "value": "До 40",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r004",
+      "source_row": 4,
+      "description": "Нормальный Св. 60 до 75 Св. 50 до 60 Св. 40 до 50",
+      "values": {
+        "c001": "Нормальный",
+        "c002": "Св. 60 до 75",
+        "c003": "Св. 50 до 60",
+        "c004": "Св. 40 до 50"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Нормальный",
+          "value": "Нормальный",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Св. 60 до 75",
+          "value": "Св. 60 до 75",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Св. 50 до 60",
+          "value": "Св. 50 до 60",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "Св. 40 до 50",
+          "value": "Св. 40 до 50",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r005",
+      "source_row": 5,
+      "description": "Влажный Св. 75 Св. 60 до 75 Св. 50 до 60",
+      "values": {
+        "c001": "Влажный",
+        "c002": "Св. 75",
+        "c003": "Св. 60 до 75",
+        "c004": "Св. 50 до 60"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Влажный",
+          "value": "Влажный",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "Св. 75",
+          "value": "Св. 75",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Св. 60 до 75",
+          "value": "Св. 60 до 75",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "Св. 50 до 60",
+          "value": "Св. 50 до 60",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    },
+    {
+      "row_id": "r006",
+      "source_row": 6,
+      "description": "Мокрый - Св. 75 Св. 60",
+      "values": {
+        "c001": "Мокрый",
+        "c002": null,
+        "c003": "Св. 75",
+        "c004": "Св. 60"
+      },
+      "cells": [
+        {
+          "column_id": "c001",
+          "source_column": "c001",
+          "text": "Мокрый",
+          "value": "Мокрый",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c002",
+          "source_column": "c002",
+          "text": "-",
+          "value": null,
+          "value_type": "not_applicable",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c003",
+          "source_column": "c003",
+          "text": "Св. 75",
+          "value": "Св. 75",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "column_id": "c004",
+          "source_column": "c004",
+          "text": "Св. 60",
+          "value": "Св. 60",
+          "value_type": "string",
+          "row_span": 1,
+          "col_span": 1
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review_status": "machine_checked",
+  "review": {
+    "method": "Структурная выгрузка HTML и автоматическая проверка схемы",
+    "checked_at": "2026-11-27",
+    "source_cell_count": 21,
+    "extracted_cell_count": 21
+  },
+  "schema": "tables/t1.schema.json"
+}

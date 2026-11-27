@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Теплопотери — {{ result.project.name }}</title>
+  <style>{{ styles }}</style>
+</head>
+<body>
+  <h1>Расчёт тепловых потерь</h1>
+  <div class="subtitle">{{ result.project.name }}{% if result.project.address %}<br>{{ result.project.address }}{% endif %}<br>{{ result.method.name }}</div>
+  <div class="status {% if result.verification.status == 'failed' %}failed{% elif result.verification.status != 'passed' %}warning{% endif %}">
+    <strong>Проверка формул: {{ result.verification.status }}</strong><br>
+    {{ result.verification.message }}
+  </div>
+
+  <div class="cards">
+    <div class="card"><div class="value">{{ result.summary.total_heat_kw|round(3) }}</div><div class="label">Итоговая нагрузка, кВт</div></div>
+    <div class="card"><div class="value">{{ result.summary.room_count }}</div><div class="label">Помещений</div></div>
+    <div class="card"><div class="value">{{ result.summary.area_m2|round(2) }}</div><div class="label">Площадь, м²</div></div>
+    <div class="card"><div class="value">{{ result.project.outdoor_temp_c|round(1) }}</div><div class="label">Расчётная t наружного воздуха, °C</div></div>
+  </div>
+  <p class="source">Источник наружной температуры: {{ result.project.outdoor_temp_source.type }}: {{ result.project.outdoor_temp_source.reference }}</p>
+
+  {% if report_detail == 'summary' %}
+  <h2>1. Методика</h2>
+  <p>{{ result.method.name }}. Итог: {{ result.method.formula_A1 }}. Полная ведомость находится в XLSX.</p>
+  {% endif %}
+  {% if report_detail != 'summary' %}
+  <h2>1. Методика</h2>
+  <p>Расчётная тепловая нагрузка определяется по помещениям. Проектные расходы воздуха, бытовые поступления и характеристики неоднородностей не выбираются моделью автоматически.</p>
+  {% for key, formula in result.method.items() if key.startswith('formula_') %}<div class="formula">{{ formula }}</div>{% endfor %}
+  <ul>
+    <li>Площади проёмов вычитаются из площади соответствующих ограждений.</li>
+    <li>Для многослойной конструкции Rпр = r × Rусл; r должен иметь проектный источник.</li>
+    <li>Для внутреннего ограждения при |Δt| ≤ 3 °C потери исключаются по примечанию к А.2.</li>
+    <li>Промежуточные расчёты выполняются без округления; округление применено только к отображению.</li>
+  </ul>
+
+  <h2>2. Сводка по функциональным группам</h2>
+  <table>
+    <thead><tr><th>Группа</th><th>Помещений</th><th>Площадь, м²</th><th>Трансмиссия, Вт</th><th>Вентиляция, Вт</th><th>Инфильтрация, Вт</th><th>Итого, Вт</th></tr></thead>
+    <tbody>{% for row in result.by_category %}<tr><td>{{ row.name }}</td><td class="number">{{ row.room_count }}</td><td class="number">{{ row.area_m2|round(2) }}</td><td class="number">{{ row.transmission_heat_w|round(1) }}</td><td class="number">{{ row.ventilation_heat_w|round(1) }}</td><td class="number">{{ row.infiltration_heat_w|round(1) }}</td><td class="number">{{ row.total_heat_w|round(1) }}</td></tr>{% endfor %}</tbody>
+  </table>
+
+  <h2>3. Конструкции</h2>
+  {% for construction in result.constructions %}
+    <h3>{{ construction.id }} — {{ construction.name }}</h3>
+    {% if construction.mode == 'layered' %}
+      <table><thead><tr><th>Слой</th><th>Материал</th><th>δ, м</th><th>λ, Вт/(м·°C)</th><th>R слоя</th><th>Источник</th></tr></thead>
+      <tbody>{% for layer in construction.layers %}<tr><td>{{ layer.number }}</td><td>{{ layer.material_name }}</td><td class="number">{{ layer.thickness_m|round(4) }}</td><td class="number">{{ layer.lambda_w_mk|round(4) }}</td><td class="number">{{ layer.resistance|round(4) }}</td><td class="source">{{ layer.source }}</td></tr>{% endfor %}</tbody></table>
+      <p>Rусл = {{ construction.r_conditional|round(4) }} м²·°C/Вт; r = {{ construction.thermal_uniformity }}; <strong>Rпр = {{ construction.r_reduced|round(4) }} м²·°C/Вт</strong>.</p>
+    {% else %}<p><strong>Rпр = {{ construction.r_reduced|round(4) }} м²·°C/Вт</strong>.</p>{% endif %}
+    <p class="source">Источник r / Rпр: {{ construction.source }}</p>
+  {% endfor %}
+
+  <h2 class="page-break">4. Расчёт по помещениям</h2>
+  <table>
+    <thead><tr><th>ID / помещение</th><th>Категория</th><th>t, °C</th><th>Площадь, м²</th><th>Трансмиссия, Вт</th><th>Вентиляция, Вт</th><th>Инфильтрация, Вт</th><th>Материалы, Вт</th><th>Бытовые, Вт</th><th>Итого, Вт</th></tr></thead>
+    <tbody>{% for room in result.rooms %}<tr><td>{{ room.id }}<br>{{ room.name }}</td><td>{{ room.category_name }}</td><td class="number">{{ room.indoor_temp_c|round(1) }}</td><td class="number">{{ room.area_m2|round(2) }}</td><td class="number">{{ room.transmission_heat_w|round(1) }}</td><td class="number">{{ room.ventilation_heat_w|round(1) }}</td><td class="number">{{ room.infiltration_heat_w|round(1) }}</td><td class="number">{{ room.material_heating_w|round(1) }}</td><td class="number">{{ room.internal_gains_w|round(1) }}</td><td class="number total">{{ room.total_heat_w|round(1) }}</td></tr>{% endfor %}
+    <tr class="total"><td colspan="4">ИТОГО</td><td class="number">{{ result.summary.transmission_heat_w|round(1) }}</td><td class="number">{{ result.summary.ventilation_heat_w|round(1) }}</td><td class="number">{{ result.summary.infiltration_heat_w|round(1) }}</td><td class="number">{{ result.summary.material_heating_w|round(1) }}</td><td class="number">{{ result.summary.internal_gains_w|round(1) }}</td><td class="number">{{ result.summary.total_heat_w|round(1) }}</td></tr></tbody>
+  </table>
+
+  <h3>Воздух и источники режимов</h3>
+  <table><thead><tr><th>Помещение</th><th>L, м³/ч</th><th>t притока, °C</th><th>G инф., кг/ч</th><th>Источники</th></tr></thead><tbody>
+  {% for room in result.rooms %}<tr><td>{{ room.id }}</td><td class="number">{{ room.ventilation_flow_m3_h|round(2) }}</td><td class="number">{{ room.supply_temp_c|round(1) }}</td><td class="number">{{ room.infiltration_mass_kg_h|round(2) }}</td><td class="source">{% for key, source in room.sources.items() %}{{ key }}: {{ source }}<br>{% endfor %}</td></tr>{% endfor %}
+  </tbody></table>
+
+  <h2>5. Ограждения</h2>
+  <table><thead><tr><th>ID / помещение</th><th>Конструкция</th><th>Среда</th><th>Брутто, м²</th><th>Проёмы, м²</th><th>Нетто, м²</th><th>Rпр</th><th>t смеж., °C</th><th>n</th><th>Q, Вт</th>{% if report_detail == 'full' %}<th>Источники</th>{% endif %}</tr></thead><tbody>
+  {% for row in result.enclosures %}<tr><td>{{ row.id }} / {{ row.room_id }}</td><td>{{ row.construction_name }}</td><td>{{ row.adjacency }}</td><td class="number">{{ row.gross_area_m2|round(2) }}</td><td class="number">{{ row.openings_area_m2|round(2) }}</td><td class="number">{{ row.net_area_m2|round(2) }}</td><td class="number">{{ row.r_reduced|round(3) }}</td><td class="number">{{ row.adjacent_temp_c|round(1) }}</td><td class="number">{{ row.n|round(3) }}</td><td class="number">{{ row.heat_loss_w|round(1) }}</td>{% if report_detail == 'full' %}<td class="source">{{ row.sources.geometry }}<br>{{ row.sources.adjacent_temp }}<br>{{ row.sources.n }}</td>{% endif %}</tr>{% endfor %}
+  </tbody></table>
+
+  <h2>6. Проёмы</h2>
+  <table><thead><tr><th>ID / ограждение</th><th>Наименование</th><th>Конструкция</th><th>Размеры, м</th><th>Кол-во</th><th>Площадь, м²</th><th>Rпр</th><th>Q, Вт</th><th>Источник геометрии</th></tr></thead><tbody>
+  {% for row in result.openings %}<tr><td>{{ row.id }} / {{ row.enclosure_id }}</td><td>{{ row.name }}</td><td>{{ row.construction_name }}</td><td class="number">{{ row.width_m }} × {{ row.height_m }}</td><td class="number">{{ row.count }}</td><td class="number">{{ row.area_m2|round(2) }}</td><td class="number">{{ row.r_reduced|round(3) }}</td><td class="number">{{ row.heat_loss_w|round(1) }}</td><td class="source">{{ row.sources.geometry }}</td></tr>{% endfor %}
+  </tbody></table>
+
+  {% endif %}
+  {% if report_detail == 'full' %}
+  <h2>7. Нагрузки по секциям и этажам</h2>
+  <table><thead><tr><th>Группировка</th><th>Группа</th><th>Помещений</th><th>Площадь, м²</th><th>Трансмиссия, Вт</th><th>Вентиляция, Вт</th><th>Инфильтрация, Вт</th><th>Итого, Вт</th></tr></thead><tbody>
+  {% for label, groups in [('Секция', result.by_section), ('Этаж', result.by_floor)] %}{% for row in groups %}<tr><td>{{ label }}</td><td>{{ row.name }}</td><td class="number">{{ row.room_count }}</td><td class="number">{{ row.area_m2|round(2) }}</td><td class="number">{{ row.transmission_heat_w|round(1) }}</td><td class="number">{{ row.ventilation_heat_w|round(1) }}</td><td class="number">{{ row.infiltration_heat_w|round(1) }}</td><td class="number">{{ row.total_heat_w|round(1) }}</td></tr>{% endfor %}{% endfor %}
+  </tbody></table>
+  <h2>8. Проверка расчёта</h2>
+  <p>Статус: <strong>{{ result.verification.status }}</strong>. {{ result.verification.message }}</p>
+  {% if result.verification.formula_cells_checked %}<p>Проверено формульных ячеек: {{ result.verification.formula_cells_checked }}. Расхождений: {{ result.verification.mismatches|length }}. Пустых результатов: {{ result.verification.missing_values|length }}.</p>{% endif %}
+  {% if result.verification.mismatches %}<table><thead><tr><th>Ячейка</th><th>Python</th><th>Excel</th><th>Расхождение</th></tr></thead><tbody>{% for row in result.verification.mismatches %}<tr><td>{{ row.cell }}</td><td>{{ row.python }}</td><td>{{ row.excel }}</td><td>{{ row.difference }}</td></tr>{% endfor %}</tbody></table>{% endif %}
+  {% if dxf_report %}
+  <h2>9. Импорт DXF</h2>
+  <p>Файл: {{ dxf_report.source_file }}. Единицы: {{ dxf_report.units }}. Статус: {{ dxf_report.status }}.</p>
+  <table><thead><tr><th>ID</th><th>Слой</th><th>Подпись</th><th>Площадь, м²</th><th>Периметр, м</th><th>Из блока</th></tr></thead><tbody>{% for row in dxf_report.rooms %}<tr><td>{{ row.id }}</td><td>{{ row.layer }}</td><td>{{ row.label }}</td><td class="number">{{ row.area_m2|round(2) }}</td><td class="number">{{ row.perimeter_m|round(2) }}</td><td>{{ row.from_block }}</td></tr>{% endfor %}</tbody></table>
+  {% for warning in dxf_report.warnings %}<p class="source">{{ warning }}</p>{% endfor %}
+  {% endif %}
+  {% endif %}
+  <h2>10. Нормативные источники</h2>
+  <table><thead><tr><th>Документ</th><th>Наименование</th><th>Ссылка</th></tr></thead><tbody>
+  {% for document in documents %}<tr><td>{{ document.designation }}</td><td>{{ document.title }}</td><td>{% if document.get('url') %}<a href="{{ document.url }}">{{ document.url }}</a>{% else %}Таблицы не включены; см. {{ document.reference }}{% endif %}</td></tr>{% endfor %}
+  </tbody></table>
+
+  <h2>8. Предупреждения и допущения</h2>
+  {% if result.warnings %}<ul>{% for warning in result.warnings %}<li>{{ warning }}</li>{% endfor %}</ul>{% else %}<p>Семантические предупреждения отсутствуют.</p>{% endif %}
+  {% if report_detail == 'full' %}<table><thead><tr><th>Путь в исходных данных</th><th>Допущение</th></tr></thead><tbody>{% for item in assumptions %}<tr><td>{{ item.path }}</td><td>{{ item.reference }}</td></tr>{% endfor %}</tbody></table>{% else %}<p>Явных допущений: {{ assumptions|length }}. Полный перечень приведён в XLSX и доступен при уровне full.</p>{% endif %}
+  <p class="small">Расчёт сформирован программно. LLM не использовалась как источник арифметических результатов. Проверка исходных данных, действующих редакций и применимости методики остаётся обязанностью специалиста.</p>
+</body>
+</html>
