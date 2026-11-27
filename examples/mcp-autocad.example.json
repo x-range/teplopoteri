@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "autocad": {
+      "type": "stdio",
+      "command": "C:\\tools\\autocad-mcp\\.venv\\Scripts\\python.exe",
+      "args": ["-m", "autocad_mcp"],
+      "env": {
+        "AUTOCAD_MCP_BACKEND": "file_ipc"
+      }
+    }
+  }
+}

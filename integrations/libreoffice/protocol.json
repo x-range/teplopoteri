@@ -1,0 +1,13 @@
+{
+  "protocol_version": 1,
+  "bridge_version": "0.1.0",
+  "host": "127.0.0.1",
+  "port": 8766,
+  "transport": "MCP stdio to local HTTP, then UNO",
+  "actions": ["status", "list_documents", "attach_document", "list_sheets", "read_range", "write_range", "undo", "select_range", "calculate_all", "save"],
+  "write_policy": "approved=true, request_id, expected old values and readback are required",
+  "save_policy": "save requires approved=true; storeAs is not implemented",
+  "undo_policy": "Compensating undo only for the last write, only when current values still equal the new values",
+  "target_libreoffice": "26.8.x",
+  "windows_qualification_required": true
+}

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<description xmlns="http://openoffice.org/extensions/description/2006" xmlns:d="http://openoffice.org/extensions/description/2006">
+  <identifier value="com.teplopoteri.libreoffice.bridge"/>
+  <version value="0.1.0"/>
+  <display-name>
+    <name lang="en">Teplopoteri LibreOffice Calc Bridge</name>
+    <name lang="ru">Teplopoteri — мост LibreOffice Calc</name>
+  </display-name>
+  <publisher>
+    <name lang="en">teplopoteri</name>
+  </publisher>
+  <dependencies>
+    <OpenOffice.org-minimal-version value="24.2" d:name="LibreOffice 24.2+"/>
+  </dependencies>
+</description>

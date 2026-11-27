@@ -1,44 +1,18 @@
 import json
-import math
 from pathlib import Path
 
 import jsonschema
 
+from .cad_normalizer import normalize_polygons, validate_cad_import
+from .paths import ROOT
 
-UNIT_FACTORS = {"mm": 0.001, "cm": 0.01, "m": 1.0}
+
+CAD_IMPORT_SCHEMA = ROOT / "schemas" / "cad-import.schema.json"
 INSUNITS = {4: "mm", 5: "cm", 6: "m"}
 
 
 class DxfImportError(ValueError):
     pass
-
-
-def _polygon_metrics(points, factor):
-    coordinates = [(point.x * factor, point.y * factor) for point in points]
-    if len(coordinates) < 3:
-        raise DxfImportError("Замкнутый контур содержит менее трёх вершин")
-    area = 0.0
-    perimeter = 0.0
-    for index, (x1, y1) in enumerate(coordinates):
-        x2, y2 = coordinates[(index + 1) % len(coordinates)]
-        area += x1 * y2 - x2 * y1
-        perimeter += math.hypot(x2 - x1, y2 - y1)
-    return abs(area) / 2.0, perimeter, coordinates
-
-
-def _inside(point, polygon):
-    x, y = point
-    inside = False
-    previous = polygon[-1]
-    for current in polygon:
-        x1, y1 = previous
-        x2, y2 = current
-        if (y1 > y) != (y2 > y):
-            crossing_x = (x2 - x1) * (y - y1) / (y2 - y1) + x1
-            if x < crossing_x:
-                inside = not inside
-        previous = current
-    return inside
 
 
 def _text(entity):
@@ -69,7 +43,6 @@ def import_dxf(dxf_path, config, schema_path):
             raise DxfImportError("$INSUNITS={} не даёт надёжного масштаба. Задайте units: mm, cm или m после проверки чертежа".format(header_units))
         units = INSUNITS[header_units]
         warnings.append("Масштаб определён по $INSUNITS: {}; подтвердите его по чертежу".format(units))
-    factor = UNIT_FACTORS[units]
     room_layers = {layer.upper() for layer in config["room_layers"]}
     text_layers = {layer.upper() for layer in config.get("text_layers", [])}
     polygons = []
@@ -88,16 +61,14 @@ def import_dxf(dxf_path, config, schema_path):
                 return
             try:
                 points = list(make_path(entity).flattening(config.get("flattening_tolerance", 0.01)))
-                area, perimeter, coordinates = _polygon_metrics(points, factor)
-                if area <= 0:
-                    raise DxfImportError("Нулевая площадь")
-                polygons.append({"layer": layer, "handle": entity.dxf.handle, "area_m2": area, "perimeter_m": perimeter, "coordinates": coordinates, "from_block": from_block})
+                coordinates = [(point.x, point.y) for point in points]
+                polygons.append({"layer": layer, "handle": entity.dxf.handle, "coordinates": coordinates, "closed": True, "from_block": from_block})
             except Exception as error:
                 unsupported.append("Контур {} не распознан: {}".format(entity.dxf.handle, error))
         elif entity_type in ("TEXT", "MTEXT") and (not text_layers or layer in text_layers):
             content, insert = _text(entity)
             if content:
-                texts.append({"text": content, "insert": (insert[0] * factor, insert[1] * factor), "layer": layer, "from_block": from_block})
+                texts.append({"text": content, "insert": (insert[0], insert[1]), "layer": layer, "from_block": from_block})
 
     for entity in document.modelspace():
         if entity.dxftype() == "INSERT":
@@ -112,44 +83,22 @@ def import_dxf(dxf_path, config, schema_path):
 
     if insert_count:
         warnings.append("Обнаружены вхождения блоков: {}; виртуальные примитивы обработаны, результат требует проверки".format(insert_count))
-    if not polygons:
-        warnings.append("Не найдено замкнутых полилиний помещений на заданных слоях")
-
-    prefix = config.get("id_prefix", "DXF")
-    rooms = []
-    questions = []
-    for index, polygon in enumerate(polygons, 1):
-        room_id = "{}_{:03d}".format(prefix, index)
-        labels = [text["text"] for text in texts if _inside(text["insert"], polygon["coordinates"])]
-        label = " / ".join(sorted(labels))
-        rooms.append({
-            "id": room_id,
-            "layer": polygon["layer"],
-            "handle": polygon["handle"],
-            "label": label,
-            "name": label or room_id,
-            "area_m2": polygon["area_m2"],
-            "perimeter_m": polygon["perimeter_m"],
-            "section": config["section"],
-            "floor": config["floor"],
-            "from_block": polygon["from_block"],
-            "confirmed": False,
-        })
-        for field in ("назначение и категория", "внутренняя температура", "высота", "вентиляция и инфильтрация", "наружные и внутренние ограждения"):
-            questions.append({"room_id": room_id, "field": field, "context": "Площадь {:.2f} м², подпись: {}".format(polygon["area_m2"], label or "отсутствует")})
-
     warnings.extend(unsupported)
-    return {
-        "schema_version": "1.0",
-        "source_file": str(Path(dxf_path).resolve()),
-        "units": units,
-        "rooms": rooms,
-        "questions": questions,
-        "warnings": warnings,
-        "status": "requires_user_confirmation",
-        "limitations": [
+    normalizer_config = dict(config)
+    normalizer_config["units"] = units
+    normalizer_config["units_confirmed"] = config.get("units_confirmed", config["units"] != "auto")
+    result = normalize_polygons(
+        polygons,
+        texts,
+        normalizer_config,
+        {"kind": "dxf", "interaction": "file", "application": "ezdxf", "version": ezdxf.__version__},
+        str(Path(dxf_path).resolve()),
+        warnings,
+        [
             "Импортированы только замкнутые LWPOLYLINE/POLYLINE на заданных слоях",
             "Тепловые характеристики, назначение, высоты и ограждения из геометрии не выводятся",
             "Площадь и подписи помещений должны быть подтверждены пользователем",
         ],
-    }
+    )
+    validate_cad_import(result, CAD_IMPORT_SCHEMA)
+    return result

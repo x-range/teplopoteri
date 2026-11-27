@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "libreoffice-calc": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["C:\\tools\\teplopoteri\\integrations\\libreoffice\\mcp_server\\server.py"]
+    }
+  }
+}

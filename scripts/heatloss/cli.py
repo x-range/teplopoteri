@@ -4,13 +4,18 @@ import sys
 from pathlib import Path
 
 from . import __version__
+from .cad_normalizer import CadNormalizeError, import_live_entities
 from .calculator import calculate
 from .dxf_import import DxfImportError, import_dxf
+from .integrations import detect_integrations
+from .live_verification import LiveVerificationError, verify_live_files
 from .normatives import NormativeError, load_normatives
 from .paths import ROOT, SCHEMA_PATH
 from .reports import chat_summary, render_reports
 from .repository import NormativeLookupError, NormativeRepository
+from .session_state import IntegrationError, atomic_write_json, select_interaction_mode
 from .validation import InputError, load_json, validate_building
+from .workbook_map import WorkbookMapError
 from .verification import verify_workbook
 from .workbook import build_workbook
 
@@ -55,6 +60,9 @@ def command_calculate(args):
     if "xlsx" in formats:
         workbook_path = build_workbook(data, result, normatives, output_dir / "heat_loss_calculation.xlsx", dxf_report, args.xlsx_template)
         paths.append(workbook_path)
+        map_path = output_dir / "workbook-map.json"
+        if map_path.is_file():
+            paths.append(map_path)
         verification = verify_workbook(workbook_path, args.soffice, output_dir / "verification.json")
         result["verification"] = verification
     result["presentation"] = {"report_detail": args.report_detail, "formats": sorted(formats)}
@@ -108,6 +116,50 @@ def command_import_dxf(args):
     print("DXF обработан предварительно: {}".format(report_path.resolve()))
     print("Помещений: {}; вопросов: {}; предупреждений: {}".format(len(result["rooms"]), len(result["questions"]), len(result["warnings"])))
     print("Не запускайте тепловой расчёт до заполнения и подтверждения исходных данных: {}".format(questions_path.resolve()))
+    return 0
+
+
+def command_import_cad(args):
+    config = load_json(args.config)
+    result = import_live_entities(
+        args.input,
+        config,
+        ROOT / "schemas" / "dxf-import.schema.json",
+        ROOT / "schemas" / "cad-entities.schema.json",
+        ROOT / "schemas" / "cad-import.schema.json",
+    )
+    output_dir = Path(args.out)
+    report_path = atomic_write_json(output_dir / "dxf-import.json", result)
+    atomic_write_json(output_dir / "questions.json", {"questions": result["questions"], "status": "requires_user_confirmation"})
+    print("Live CAD-сущности нормализованы: {}".format(report_path.resolve()))
+    print("Источник: {}; помещений: {}; предупреждений: {}".format(result["source"]["kind"], len(result["rooms"]), len(result["warnings"])))
+    print("Не запускайте тепловой расчёт до заполнения и подтверждения исходных данных")
+    return 0
+
+
+def command_verify_live(args):
+    result = verify_live_files(
+        args.readback,
+        args.map,
+        args.result,
+        args.output,
+        ROOT / "schemas" / "live-readback.schema.json",
+        ROOT / "schemas" / "workbook-map.schema.json",
+    )
+    print(json.dumps(result, ensure_ascii=False, indent=2))
+    return 2 if result["status"] == "failed" else 0
+
+
+def command_integrations(args):
+    result = detect_integrations()
+    result["selection"] = select_interaction_mode(
+        args.mode,
+        args.live_available,
+        "MCP tools не подтверждены; передайте --live-available только после фактической проверки tools/list и read-only attach",
+    )
+    if args.output:
+        atomic_write_json(args.output, result)
+    print(json.dumps(result, ensure_ascii=False, indent=2))
     return 0
 
 
@@ -179,6 +231,26 @@ def build_parser():
     dxf.add_argument("--out", default="dxf-output")
     dxf.set_defaults(func=command_import_dxf)
 
+    cad = subparsers.add_parser("import-cad", help="Нормализовать типизированные сущности из FreeCAD/AutoCAD MCP")
+    cad.add_argument("input", help="JSON по schemas/cad-entities.schema.json")
+    cad.add_argument("--config", required=True)
+    cad.add_argument("--out", default="work/cad-live")
+    cad.set_defaults(func=command_import_cad)
+
+    live = subparsers.add_parser("verify-live", help="Проверить readback формул из открытой Calc/Excel книги")
+    live.add_argument("readback")
+    live.add_argument("--map", required=True)
+    live.add_argument("--result", required=True)
+    live.add_argument("--output", required=True)
+    live.set_defaults(func=command_verify_live)
+
+    integrations = subparsers.add_parser("integrations", help="Диагностика приложений и fallback")
+    integrations.add_argument("action", choices=("doctor",))
+    integrations.add_argument("--mode", choices=("auto", "live", "file"), default="auto")
+    integrations.add_argument("--live-available", action="store_true", help="Подтверждает фактическую проверку MCP tools и read-only attach")
+    integrations.add_argument("--output")
+    integrations.set_defaults(func=command_integrations)
+
     normatives = subparsers.add_parser("normatives", help="Запросы к машиночитаемой нормативной базе")
     normatives.add_argument("action", choices=("validate", "get", "climate", "tables"))
     normatives.add_argument("document", nargs="?", help="ID документа или город для climate")
@@ -196,6 +268,6 @@ def main(argv=None):
     args = parser.parse_args(argv)
     try:
         return args.func(args)
-    except (InputError, NormativeError, DxfImportError, NormativeLookupError, RuntimeError, FileNotFoundError) as error:
+    except (InputError, NormativeError, DxfImportError, CadNormalizeError, LiveVerificationError, WorkbookMapError, IntegrationError, NormativeLookupError, RuntimeError, FileNotFoundError) as error:
         print("Ошибка: {}".format(error), file=sys.stderr)
         return 2

@@ -3,10 +3,12 @@ import uuid
 from pathlib import Path
 
 import xlsxwriter
+from openpyxl import load_workbook
 
 from .calculator import source_text
 from .custom_workbook import append_standard_sheets
-from .paths import TEMPLATES_DIR
+from .paths import ROOT, TEMPLATES_DIR
+from .workbook_map import WorkbookMapBuilder, remap_standard_sheets, write_workbook_map
 
 
 class WorkbookBuilder:
@@ -27,6 +29,8 @@ class WorkbookBuilder:
         with (TEMPLATES_DIR / "workbook_theme.json").open(encoding="utf-8") as handle:
             self.theme = json.load(handle)
         self.formats = self._make_formats()
+        self.map = WorkbookMapBuilder(result)
+        self.workbook_map = None
         self.sheets = {}
         for name in ("Сводка", "Помещения", "Ограждения", "Проёмы", "Конструкции", "Слои", "Расчёт", "Агрегаты", "Материалы", "Справочники", "Нормативы", "Допущения", "Контроль"):
             self.sheets[name] = self.workbook.add_worksheet(name)
@@ -94,8 +98,67 @@ class WorkbookBuilder:
             self.sheets[name].print_area(0, 0, last_row, last_col)
             self.sheets[name].repeat_rows(0, 3)
 
-    def _formula(self, sheet_name, row, col, formula, value, fmt="formula"):
+    def _formula(self, sheet_name, row, col, formula, value, fmt="formula", result_pointer=None):
+        if result_pointer is None:
+            raise ValueError("Для формулы {}!{} не задан result_pointer".format(sheet_name, (row + 1, col + 1)))
+        self.map.register_formula(result_pointer, sheet_name, row, col, formula)
         self.sheets[sheet_name].write_formula(row, col, formula, self.formats[fmt], value)
+
+    @staticmethod
+    def _value_type(value):
+        if isinstance(value, bool):
+            return "string"
+        if isinstance(value, int):
+            return "integer"
+        if isinstance(value, float):
+            return "number"
+        return "string"
+
+    def _map_input(self, pointer, sheet_name, row, col, value, entity_id=None):
+        self.map.register_input(pointer, sheet_name, row, col, self._value_type(value), entity_id)
+
+    def _register_map_inputs(self):
+        self._map_input("/project/outdoor_temp_c", "Сводка", 5, 1, self.data["project"]["outdoor_temp_c"])
+        start, _ = self.rows["materials"]
+        for index, item in enumerate(self.data["materials"]):
+            row = start + index
+            for col, key in ((0, "id"), (1, "name"), (2, "lambda_w_mk"), (3, "operating_conditions")):
+                if key in item:
+                    self._map_input("/materials/{}/{}".format(index, key), "Материалы", row, col, item[key], item["id"])
+        start, _ = self.rows["layers"]
+        row = start
+        for construction_index, construction in enumerate(self.data["constructions"]):
+            for layer_index, layer in enumerate(construction.get("layers", [])):
+                for col, key in ((3, "material_id"), (4, "thickness_m")):
+                    self._map_input("/constructions/{}/layers/{}/{}".format(construction_index, layer_index, key), "Слои", row, col, layer[key], construction["id"])
+                row += 1
+        start, _ = self.rows["constructions"]
+        for index, item in enumerate(self.data["constructions"]):
+            key = "thermal_uniformity" if item["mode"] == "layered" else "r_reduced"
+            col = 5 if item["mode"] == "layered" else 8
+            self._map_input("/constructions/{}/{}".format(index, key), "Конструкции", start + index, col, item[key], item["id"])
+        start, _ = self.rows["rooms"]
+        room_columns = ((0, "id"), (1, "name"), (2, "category"), (3, "section"), (4, "floor"), (5, "area_m2"), (6, "height_m"), (8, "indoor_temp_c"))
+        nested_room_columns = ((10, "ventilation", "volume_flow_m3_h"), (11, "ventilation", "supply_temp_c"), (14, "infiltration", "mass_flow_kg_h"), (16, "material_heating", "value_w"), (17, "internal_gains", "value_w"))
+        for index, item in enumerate(self.data["rooms"]):
+            row = start + index
+            for col, key in room_columns:
+                self._map_input("/rooms/{}/{}".format(index, key), "Помещения", row, col, item[key], item["id"])
+            for col, group, key in nested_room_columns:
+                self._map_input("/rooms/{}/{}/{}".format(index, group, key), "Помещения", row, col, item[group][key], item["id"])
+        start, _ = self.rows["enclosures"]
+        enclosure_columns = ((0, "id"), (1, "room_id"), (2, "name"), (3, "construction_id"), (4, "adjacency"), (5, "length_m"), (6, "height_m"), (7, "area_m2"), (13, "adjacent_temp_c"), (14, "n"))
+        for index, item in enumerate(self.data["enclosures"]):
+            row = start + index
+            for col, key in enclosure_columns:
+                if key in item:
+                    self._map_input("/enclosures/{}/{}".format(index, key), "Ограждения", row, col, item[key], item["id"])
+        start, _ = self.rows["openings"]
+        opening_columns = ((0, "id"), (1, "enclosure_id"), (3, "name"), (4, "construction_id"), (5, "width_m"), (6, "height_m"), (7, "count"))
+        for index, item in enumerate(self.data["openings"]):
+            row = start + index
+            for col, key in opening_columns:
+                self._map_input("/openings/{}/{}".format(index, key), "Проёмы", row, col, item[key], item["id"])
 
     def _summary(self):
         sheet = self.sheets["Сводка"]
@@ -137,7 +200,7 @@ class WorkbookBuilder:
                 formula = "=B{}/1000".format(index)
             else:
                 formula = "=SUM('Расчёт'!{}{}:{}{})".format(column, calc_start, column, calc_end)
-            self._formula("Сводка", index, 1, formula, summary[key], "total_kw" if key == "total_heat_kw" else "formula_power")
+            self._formula("Сводка", index, 1, formula, summary[key], "total_kw" if key == "total_heat_kw" else "formula_power", "/summary/{}".format(key))
         sheet.merge_range("D9:K9", "Нагрузки по функциональным группам", self.formats["section"])
         group_headers = ("Группа", "Помещений", "Площадь, м²", "Трансмиссия, Вт", "Вентиляция, Вт", "Инфильтрация, Вт", "Итого, Вт")
         for col, header in enumerate(group_headers, 3):
@@ -155,9 +218,11 @@ class WorkbookBuilder:
                 "=SUMIF('Расчёт'!${}${}:${}${},\"{}\",'Расчёт'!$H${}:$H${})".format(category_col, calc_start, category_col, calc_end, source_group, calc_start, calc_end),
                 "=SUMIF('Расчёт'!${}${}:${}${},\"{}\",'Расчёт'!$K${}:$K${})".format(category_col, calc_start, category_col, calc_end, source_group, calc_start, calc_end),
             )
-            values = (group["room_count"], group["area_m2"], group["transmission_heat_w"], group["ventilation_heat_w"], group["infiltration_heat_w"], group["total_heat_w"])
-            for col, formula, value in zip(range(4, 10), formulas, values):
-                self._formula("Сводка", offset, col, formula, value, "formula_power")
+            value_keys = ("room_count", "area_m2", "transmission_heat_w", "ventilation_heat_w", "infiltration_heat_w", "total_heat_w")
+            values = tuple(group[key] for key in value_keys)
+            for col, formula, value, key in zip(range(4, 10), formulas, values, value_keys):
+                pointer = "/by_category/{}/{}".format(offset - 11, key)
+                self._formula("Сводка", offset, col, formula, value, "formula_power", pointer)
         note_row = max(18, 13 + len(self.result["by_category"]))
         sheet.merge_range(note_row, 0, note_row + 2, 10, "Жёлтые ячейки — исходные данные. Голубые — формулы Excel. Серые — нормативные справочники. Все допущения и источники приведены на отдельных листах. Изменение исходных данных в Excel требует новой сверки с Python перед использованием отчёта.", self.formats["note"])
         sheet.freeze_panes(3, 0)
@@ -221,10 +286,10 @@ class WorkbookBuilder:
         material_first, material_last = self.rows["materials"]
         material_range = "'Материалы'!$A${}:$E${}".format(material_first + 1, material_last + 1)
         layer_rows = []
-        for construction in self.result["constructions"]:
-            for layer in construction["layers"]:
-                layer_rows.append((construction, layer))
-        for row, (construction, layer) in enumerate(layer_rows, start):
+        for construction_index, construction in enumerate(self.result["constructions"]):
+            for layer_index, layer in enumerate(construction["layers"]):
+                layer_rows.append((construction_index, layer_index, construction, layer))
+        for row, (construction_index, layer_index, construction, layer) in enumerate(layer_rows, start):
             sheet = self.sheets["Слои"]
             sheet.write(row, 0, construction["id"], self.formats["text"])
             sheet.write(row, 1, construction["name"], self.formats["text"])
@@ -232,9 +297,9 @@ class WorkbookBuilder:
             sheet.write(row, 3, layer["material_id"], self.formats["input_text"])
             sheet.write_number(row, 4, layer["thickness_m"], self.formats["input"])
             formula = "=IFERROR(VLOOKUP(D{},{},3,FALSE),\"НЕТ ДАННЫХ\")".format(row + 1, material_range)
-            self._formula("Слои", row, 5, formula, layer["lambda_w_mk"])
+            self._formula("Слои", row, 5, formula, layer["lambda_w_mk"], result_pointer="/constructions/{}/layers/{}/lambda_w_mk".format(construction_index, layer_index))
             formula = "=IFERROR(E{}/F{},\"НЕТ ДАННЫХ\")".format(row + 1, row + 1)
-            self._formula("Слои", row, 6, formula, layer["resistance"])
+            self._formula("Слои", row, 6, formula, layer["resistance"], result_pointer="/constructions/{}/layers/{}/resistance".format(construction_index, layer_index))
             sheet.write(row, 7, layer["source"], self.formats["source"])
         self.rows["layers"] = (start, start + len(layer_rows) - 1)
         self._filter("Слои", self.rows["layers"][1], 7)
@@ -250,26 +315,27 @@ class WorkbookBuilder:
         ext_range = "'Справочники'!$F${}:$I${}".format(ext_first + 1, ext_last + 1)
         for row, item in enumerate(self.result["constructions"], start):
             source = self.data["constructions"][row - start]
+            pointer = "/constructions/{}".format(row - start)
             sheet = self.sheets["Конструкции"]
             sheet.write(row, 0, item["id"], self.formats["text"])
             sheet.write(row, 1, item["name"], self.formats["text"])
             sheet.write(row, 2, item["mode"], self.formats["text"])
             if item["mode"] == "layered":
-                self._formula("Конструкции", row, 3, "=VLOOKUP(\"{}\",{},3,FALSE)".format(source["alpha_internal_id"], int_range), item["alpha_internal"], "norm")
-                self._formula("Конструкции", row, 4, "=VLOOKUP(\"{}\",{},3,FALSE)".format(source["alpha_external_id"], ext_range), item["alpha_external"], "norm")
+                self._formula("Конструкции", row, 3, "=VLOOKUP(\"{}\",{},3,FALSE)".format(source["alpha_internal_id"], int_range), item["alpha_internal"], "norm", pointer + "/alpha_internal")
+                self._formula("Конструкции", row, 4, "=VLOOKUP(\"{}\",{},3,FALSE)".format(source["alpha_external_id"], ext_range), item["alpha_external"], "norm", pointer + "/alpha_external")
                 sheet.write_number(row, 5, item["thermal_uniformity"], self.formats["input"])
                 if layer_last >= layer_first:
                     formula = "=SUMIFS('Слои'!$G${}:$G${},'Слои'!$A${}:$A${},A{})".format(layer_first + 1, layer_last + 1, layer_first + 1, layer_last + 1, row + 1)
                 else:
                     formula = "=0"
-                self._formula("Конструкции", row, 6, formula, item["r_layers"])
-                self._formula("Конструкции", row, 7, "=1/D{0}+G{0}+1/E{0}".format(row + 1), item["r_conditional"])
-                self._formula("Конструкции", row, 8, "=F{0}*H{0}".format(row + 1), item["r_reduced"])
+                self._formula("Конструкции", row, 6, formula, item["r_layers"], result_pointer=pointer + "/r_layers")
+                self._formula("Конструкции", row, 7, "=1/D{0}+G{0}+1/E{0}".format(row + 1), item["r_conditional"], result_pointer=pointer + "/r_conditional")
+                self._formula("Конструкции", row, 8, "=F{0}*H{0}".format(row + 1), item["r_reduced"], result_pointer=pointer + "/r_reduced")
             else:
                 for col in (3, 4, 5, 6, 7):
                     sheet.write_blank(row, col, None, self.formats["text"])
                 sheet.write_number(row, 8, item["r_reduced"], self.formats["input"])
-            self._formula("Конструкции", row, 9, "=1/I{}".format(row + 1), item["u"])
+            self._formula("Конструкции", row, 9, "=1/I{}".format(row + 1), item["u"], result_pointer=pointer + "/u")
             sheet.write(row, 10, item["source"], self.formats["source"])
         self.rows["constructions"] = (start, start + len(self.result["constructions"]) - 1)
         self._filter("Конструкции", self.rows["constructions"][1], 10)
@@ -281,21 +347,22 @@ class WorkbookBuilder:
         outdoor = self.data["project"]["outdoor_temp_c"]
         air = self.normatives["air"]
         for row, (source, item) in enumerate(zip(self.data["rooms"], self.result["rooms"]), start):
+            pointer = "/rooms/{}".format(row - start)
             sheet = self.sheets["Помещения"]
             values = (item["id"], item["name"], item["category"], item["section"], item["floor"])
             for col, value in enumerate(values):
                 sheet.write(row, col, value, self.formats["input_text"])
             sheet.write_number(row, 5, item["area_m2"], self.formats["input"])
             sheet.write_number(row, 6, item["height_m"], self.formats["input"])
-            self._formula("Помещения", row, 7, "=F{0}*G{0}".format(row + 1), item["volume_m3"])
+            self._formula("Помещения", row, 7, "=F{0}*G{0}".format(row + 1), item["volume_m3"], result_pointer=pointer + "/volume_m3")
             sheet.write_number(row, 8, item["indoor_temp_c"], self.formats["input"])
             sheet.write(row, 9, item["sources"]["indoor_temp"], self.formats["source"])
             sheet.write_number(row, 10, item["ventilation_flow_m3_h"], self.formats["input"])
             sheet.write_number(row, 11, item["supply_temp_c"], self.formats["input"])
-            self._formula("Помещения", row, 12, "={}/({}+L{})".format(air["density_numerator"], air["density_temperature_offset_c"], row + 1), item["air_density_kg_m3"])
-            self._formula("Помещения", row, 13, "={factor}*K{row}*M{row}*{cp}*(I{row}-L{row})".format(factor=air["hour_conversion_w"], row=row + 1, cp=air["specific_heat_kj_kgk"]), item["ventilation_heat_w"], "formula_power")
+            self._formula("Помещения", row, 12, "={}/({}+L{})".format(air["density_numerator"], air["density_temperature_offset_c"], row + 1), item["air_density_kg_m3"], result_pointer=pointer + "/air_density_kg_m3")
+            self._formula("Помещения", row, 13, "={factor}*K{row}*M{row}*{cp}*(I{row}-L{row})".format(factor=air["hour_conversion_w"], row=row + 1, cp=air["specific_heat_kj_kgk"]), item["ventilation_heat_w"], "formula_power", pointer + "/ventilation_heat_w")
             sheet.write_number(row, 14, item["infiltration_mass_kg_h"], self.formats["input"])
-            self._formula("Помещения", row, 15, "={factor}*O{row}*{cp}*(I{row}-{outdoor})".format(factor=air["hour_conversion_w"], row=row + 1, cp=air["specific_heat_kj_kgk"], outdoor=outdoor), item["infiltration_heat_w"], "formula_power")
+            self._formula("Помещения", row, 15, "={factor}*O{row}*{cp}*(I{row}-{outdoor})".format(factor=air["hour_conversion_w"], row=row + 1, cp=air["specific_heat_kj_kgk"], outdoor=outdoor), item["infiltration_heat_w"], "formula_power", pointer + "/infiltration_heat_w")
             sheet.write_number(row, 16, item["material_heating_w"], self.formats["input"])
             sheet.write_number(row, 17, item["internal_gains_w"], self.formats["input"])
             sources = "\n".join((item["sources"]["ventilation"], item["sources"]["infiltration"], item["sources"]["material_heating"], item["sources"]["internal_gains"]))
@@ -313,6 +380,7 @@ class WorkbookBuilder:
         room_range = "'Помещения'!$A${}:$S${}".format(room_first + 1, room_last + 1)
         openings_count = len(self.result["openings"])
         for row, (source, item) in enumerate(zip(self.data["enclosures"], self.result["enclosures"]), start):
+            pointer = "/enclosures/{}".format(row - start)
             sheet = self.sheets["Ограждения"]
             for col, value in enumerate((item["id"], item["room_id"], item["name"], item["construction_id"], item["adjacency"])):
                 sheet.write(row, col, value, self.formats["input_text"])
@@ -326,23 +394,23 @@ class WorkbookBuilder:
                 sheet.write_number(row, 7, source["area_m2"], self.formats["input"])
             else:
                 sheet.write_blank(row, 7, None, self.formats["input"])
-            self._formula("Ограждения", row, 8, "=IF(H{0}<>\"\",H{0},F{0}*G{0})".format(row + 1), item["gross_area_m2"], "formula")
+            self._formula("Ограждения", row, 8, "=IF(H{0}<>\"\",H{0},F{0}*G{0})".format(row + 1), item["gross_area_m2"], "formula", pointer + "/gross_area_m2")
             if openings_count:
                 formula = "=SUMIFS('Проёмы'!$I$5:$I${},'Проёмы'!$B$5:$B${},A{})".format(4 + openings_count, 4 + openings_count, row + 1)
             else:
                 formula = "=0"
-            self._formula("Ограждения", row, 9, formula, item["openings_area_m2"], "formula")
-            self._formula("Ограждения", row, 10, "=I{0}-J{0}".format(row + 1), item["net_area_m2"], "formula")
-            self._formula("Ограждения", row, 11, "=VLOOKUP(D{0},{1},9,FALSE)".format(row + 1, cons_range), item["r_reduced"])
-            self._formula("Ограждения", row, 12, "=1/L{}".format(row + 1), item["u"])
+            self._formula("Ограждения", row, 9, formula, item["openings_area_m2"], "formula", pointer + "/openings_area_m2")
+            self._formula("Ограждения", row, 10, "=I{0}-J{0}".format(row + 1), item["net_area_m2"], "formula", pointer + "/net_area_m2")
+            self._formula("Ограждения", row, 11, "=VLOOKUP(D{0},{1},9,FALSE)".format(row + 1, cons_range), item["r_reduced"], result_pointer=pointer + "/r_reduced")
+            self._formula("Ограждения", row, 12, "=1/L{}".format(row + 1), item["u"], result_pointer=pointer + "/u")
             if source["adjacency"] == "outdoor":
-                self._formula("Ограждения", row, 13, "='Сводка'!$B$6", item["adjacent_temp_c"], "formula")
+                self._formula("Ограждения", row, 13, "='Сводка'!$B$6", item["adjacent_temp_c"], "formula", pointer + "/adjacent_temp_c")
             else:
                 sheet.write_number(row, 13, item["adjacent_temp_c"], self.formats["input"])
             sheet.write_number(row, 14, item["n"], self.formats["input"])
-            self._formula("Ограждения", row, 15, "=(VLOOKUP(B{0},{1},9,FALSE)-N{0})*O{0}".format(row + 1, room_range), item["delta_t"])
+            self._formula("Ограждения", row, 15, "=(VLOOKUP(B{0},{1},9,FALSE)-N{0})*O{0}".format(row + 1, room_range), item["delta_t"], result_pointer=pointer + "/delta_t")
             formula = "=IF(AND(E{0}=\"heated\",ABS(VLOOKUP(B{0},{1},9,FALSE)-N{0})<=3),0,K{0}*M{0}*P{0})".format(row + 1, room_range)
-            self._formula("Ограждения", row, 16, formula, item["heat_loss_w"], "formula_power")
+            self._formula("Ограждения", row, 16, formula, item["heat_loss_w"], "formula_power", pointer + "/heat_loss_w")
             geometry = source_text(source["geometry_source"]) if "geometry_source" in source else "Не указан"
             sheet.write(row, 17, source_text(source["n_source"]) + "\n" + geometry, self.formats["source"])
         self.rows["enclosures"] = (start, start + len(self.result["enclosures"]) - 1)
@@ -359,23 +427,24 @@ class WorkbookBuilder:
         room_first, room_last = self.rows["rooms"]
         room_range = "'Помещения'!$A${}:$S${}".format(room_first + 1, room_last + 1)
         for row, (source, item) in enumerate(zip(self.data["openings"], self.result["openings"]), start):
+            pointer = "/openings/{}".format(row - start)
             sheet = self.sheets["Проёмы"]
             sheet.write(row, 0, item["id"], self.formats["input_text"])
             sheet.write(row, 1, item["enclosure_id"], self.formats["input_text"])
-            self._formula("Проёмы", row, 2, "=VLOOKUP(B{0},{1},2,FALSE)".format(row + 1, enc_range), item["room_id"], "formula")
+            self._formula("Проёмы", row, 2, "=VLOOKUP(B{0},{1},2,FALSE)".format(row + 1, enc_range), item["room_id"], "formula", pointer + "/room_id")
             sheet.write(row, 3, item["name"], self.formats["input_text"])
             sheet.write(row, 4, item["construction_id"], self.formats["input_text"])
             sheet.write_number(row, 5, item["width_m"], self.formats["input"])
             sheet.write_number(row, 6, item["height_m"], self.formats["input"])
             sheet.write_number(row, 7, item["count"], self.formats["integer"])
-            self._formula("Проёмы", row, 8, "=F{0}*G{0}*H{0}".format(row + 1), item["area_m2"])
-            self._formula("Проёмы", row, 9, "=VLOOKUP(E{0},{1},9,FALSE)".format(row + 1, cons_range), item["r_reduced"])
-            self._formula("Проёмы", row, 10, "=1/J{}".format(row + 1), item["u"])
-            self._formula("Проёмы", row, 11, "=VLOOKUP(B{0},{1},14,FALSE)".format(row + 1, enc_range), item["adjacent_temp_c"])
-            self._formula("Проёмы", row, 12, "=VLOOKUP(B{0},{1},15,FALSE)".format(row + 1, enc_range), item["n"])
-            self._formula("Проёмы", row, 13, "=(VLOOKUP(C{0},{1},9,FALSE)-L{0})*M{0}".format(row + 1, room_range), item["delta_t"])
+            self._formula("Проёмы", row, 8, "=F{0}*G{0}*H{0}".format(row + 1), item["area_m2"], result_pointer=pointer + "/area_m2")
+            self._formula("Проёмы", row, 9, "=VLOOKUP(E{0},{1},9,FALSE)".format(row + 1, cons_range), item["r_reduced"], result_pointer=pointer + "/r_reduced")
+            self._formula("Проёмы", row, 10, "=1/J{}".format(row + 1), item["u"], result_pointer=pointer + "/u")
+            self._formula("Проёмы", row, 11, "=VLOOKUP(B{0},{1},14,FALSE)".format(row + 1, enc_range), item["adjacent_temp_c"], result_pointer=pointer + "/adjacent_temp_c")
+            self._formula("Проёмы", row, 12, "=VLOOKUP(B{0},{1},15,FALSE)".format(row + 1, enc_range), item["n"], result_pointer=pointer + "/n")
+            self._formula("Проёмы", row, 13, "=(VLOOKUP(C{0},{1},9,FALSE)-L{0})*M{0}".format(row + 1, room_range), item["delta_t"], result_pointer=pointer + "/delta_t")
             formula = "=IF(AND(VLOOKUP(B{0},{1},5,FALSE)=\"heated\",ABS(VLOOKUP(C{0},{2},9,FALSE)-L{0})<=3),0,I{0}*K{0}*N{0})".format(row + 1, enc_range, room_range)
-            self._formula("Проёмы", row, 14, formula, item["heat_loss_w"], "formula_power")
+            self._formula("Проёмы", row, 14, formula, item["heat_loss_w"], "formula_power", pointer + "/heat_loss_w")
             sheet.write(row, 15, source_text(source["geometry_source"]) if "geometry_source" in source else "Не указан", self.formats["source"])
         self.rows["openings"] = (start, start + len(self.result["openings"]) - 1)
         self._filter("Проёмы", self.rows["openings"][1], 15)
@@ -387,22 +456,23 @@ class WorkbookBuilder:
         enc_first, enc_last = self.rows["enclosures"]
         op_first, op_last = self.rows["openings"]
         for row, item in enumerate(self.result["rooms"], start):
+            pointer = "/rooms/{}".format(row - start)
             sheet = self.sheets["Расчёт"]
             for col, value in enumerate((item["id"], item["name"], item["category"], item["section"], item["floor"])):
                 sheet.write(row, col, value, self.formats["text"])
             formula = "=SUMIFS('Ограждения'!$Q${}:$Q${},'Ограждения'!$B${}:$B${},A{})".format(enc_first + 1, enc_last + 1, enc_first + 1, enc_last + 1, row + 1)
             if op_last >= op_first:
                 formula += "+SUMIFS('Проёмы'!$O${}:$O${},'Проёмы'!$C${}:$C${},A{})".format(op_first + 1, op_last + 1, op_first + 1, op_last + 1, row + 1)
-            self._formula("Расчёт", row, 5, formula, item["transmission_heat_w"], "formula_power")
+            self._formula("Расчёт", row, 5, formula, item["transmission_heat_w"], "formula_power", pointer + "/transmission_heat_w")
             for col, source_col, key in ((6, "N", "ventilation_heat_w"), (7, "P", "infiltration_heat_w"), (8, "Q", "material_heating_w"), (9, "R", "internal_gains_w")):
-                self._formula("Расчёт", row, col, "='Помещения'!{}{}".format(source_col, row + 1), item[key], "formula_power")
-            self._formula("Расчёт", row, 10, "=F{0}+G{0}+H{0}+I{0}-J{0}".format(row + 1), item["total_heat_w"], "total")
-            self._formula("Расчёт", row, 11, "=K{}/1000".format(row + 1), item["total_heat_kw"], "total_kw")
+                self._formula("Расчёт", row, col, "='Помещения'!{}{}".format(source_col, row + 1), item[key], "formula_power", pointer + "/" + key)
+            self._formula("Расчёт", row, 10, "=F{0}+G{0}+H{0}+I{0}-J{0}".format(row + 1), item["total_heat_w"], "total", pointer + "/total_heat_w")
+            self._formula("Расчёт", row, 11, "=K{}/1000".format(row + 1), item["total_heat_kw"], "total_kw", pointer + "/total_heat_kw")
         total_row = start + len(self.result["rooms"])
         sheet.write(total_row, 0, "ИТОГО", self.formats["total_text"])
         for col, key in ((5, "transmission_heat_w"), (6, "ventilation_heat_w"), (7, "infiltration_heat_w"), (8, "material_heating_w"), (9, "internal_gains_w"), (10, "total_heat_w"), (11, "total_heat_kw")):
             letter = chr(ord("A") + col)
-            self._formula("Расчёт", total_row, col, "=SUM({}{}:{}{})".format(letter, start + 1, letter, total_row), self.result["summary"][key], "total")
+            self._formula("Расчёт", total_row, col, "=SUM({}{}:{}{})".format(letter, start + 1, letter, total_row), self.result["summary"][key], "total", "/summary/{}".format(key))
         self._filter("Расчёт", total_row, 11)
 
     def _aggregates(self):
@@ -412,17 +482,18 @@ class WorkbookBuilder:
         calc_first, calc_last = self.rows["rooms"]
         row = start
         for label, result_key, criteria_col in (("Секция", "by_section", "D"), ("Этаж", "by_floor", "E")):
-            for group in self.result[result_key]:
+            for group_index, group in enumerate(self.result[result_key]):
                 sheet = self.sheets["Агрегаты"]
                 sheet.write(row, 0, label, self.formats["text"])
                 sheet.write(row, 1, group["name"], self.formats["input_text"])
                 criteria = "'Расчёт'!${}${}:${}${}".format(criteria_col, calc_first + 1, criteria_col, calc_last + 1)
-                self._formula("Агрегаты", row, 2, "=COUNTIF({},$B{})".format(criteria, row + 1), group["room_count"], "formula")
+                pointer = "/{}/{}".format(result_key, group_index)
+                self._formula("Агрегаты", row, 2, "=COUNTIF({},$B{})".format(criteria, row + 1), group["room_count"], "formula", pointer + "/room_count")
                 area_range = "'Помещения'!$F${}:$F${}".format(calc_first + 1, calc_last + 1)
-                self._formula("Агрегаты", row, 3, "=SUMIF({},$B{}, {})".format(criteria, row + 1, area_range), group["area_m2"], "formula")
+                self._formula("Агрегаты", row, 3, "=SUMIF({},$B{}, {})".format(criteria, row + 1, area_range), group["area_m2"], "formula", pointer + "/area_m2")
                 for col, source_col, key in ((4, "F", "transmission_heat_w"), (5, "G", "ventilation_heat_w"), (6, "H", "infiltration_heat_w"), (7, "I", "material_heating_w"), (8, "J", "internal_gains_w"), (9, "K", "total_heat_w")):
                     sum_range = "'Расчёт'!${}${}:${}${}".format(source_col, calc_first + 1, source_col, calc_last + 1)
-                    self._formula("Агрегаты", row, col, "=SUMIF({},$B{}, {})".format(criteria, row + 1, sum_range), group[key], "formula_power")
+                    self._formula("Агрегаты", row, col, "=SUMIF({},$B{}, {})".format(criteria, row + 1, sum_range), group[key], "formula_power", pointer + "/" + key)
                 row += 1
         self.rows["aggregates"] = (start, row - 1)
         self._filter("Агрегаты", row - 1, 9)
@@ -524,6 +595,8 @@ class WorkbookBuilder:
         self._assumptions()
         self._control()
         self._dxf()
+        self._register_map_inputs()
+        self.workbook_map = self.map.document()
         self.sheets["Сводка"].activate()
         self.workbook.close()
         return self.output_path
@@ -532,11 +605,23 @@ class WorkbookBuilder:
 def build_workbook(data, result, normatives, output_path, dxf_report=None, template_path=None):
     output_path = Path(output_path)
     output_path.parent.mkdir(parents=True, exist_ok=True)
+    map_path = output_path.with_name("workbook-map.json")
+    map_schema = ROOT / "schemas" / "workbook-map.schema.json"
     if template_path:
         standard_path = output_path.with_name(".standard-{}.xlsx".format(uuid.uuid4().hex))
         try:
-            WorkbookBuilder(data, result, normatives, standard_path, dxf_report).build()
-            return append_standard_sheets(template_path, standard_path, output_path)
+            builder = WorkbookBuilder(data, result, normatives, standard_path, dxf_report)
+            builder.build()
+            template = load_workbook(template_path, read_only=True)
+            template_sheet_names = set(template.sheetnames)
+            template.close()
+            map_document = remap_standard_sheets(builder.workbook_map, template_sheet_names)
+            result_path = append_standard_sheets(template_path, standard_path, output_path)
+            write_workbook_map(map_document, map_path, map_schema)
+            return result_path
         finally:
             standard_path.unlink(missing_ok=True)
-    return WorkbookBuilder(data, result, normatives, output_path, dxf_report).build()
+    builder = WorkbookBuilder(data, result, normatives, output_path, dxf_report)
+    result_path = builder.build()
+    write_workbook_map(builder.workbook_map, map_path, map_schema)
+    return result_path

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "freecad": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": ["--from", "freecad-mcp==0.1.32", "freecad-mcp"]
+    }
+  }
+}

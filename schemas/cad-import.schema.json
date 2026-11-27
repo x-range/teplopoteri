@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Нормализованный предварительный импорт CAD",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "source_file", "units", "rooms", "questions", "warnings", "status", "limitations"],
+  "properties": {
+    "schema_version": {"enum": ["1.0", "1.1"]},
+    "source_file": {"type": "string"},
+    "units": {"enum": ["mm", "cm", "m"]},
+    "units_confirmed": {"type": "boolean"},
+    "source": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": ["kind", "interaction"],
+      "properties": {
+        "kind": {"enum": ["freecad", "autocad", "dxf"]},
+        "interaction": {"enum": ["live", "file"]},
+        "application": {"type": "string"},
+        "version": {"type": "string"},
+        "document_id": {"type": "string"},
+        "revision": {"type": ["string", "integer"]},
+        "addon_version": {"type": "string"},
+        "helper_version": {"type": "string"},
+        "protocol_version": {"type": ["string", "integer"]}
+      }
+    },
+    "rooms": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "layer", "label", "name", "area_m2", "perimeter_m", "section", "floor", "from_block", "confirmed"],
+        "properties": {
+          "id": {"type": "string"},
+          "layer": {"type": "string"},
+          "handle": {"type": "string"},
+          "source_refs": {"type": "array", "items": {"type": "object", "additionalProperties": true}},
+          "label": {"type": "string"},
+          "name": {"type": "string"},
+          "area_m2": {"type": "number", "exclusiveMinimum": 0},
+          "perimeter_m": {"type": "number", "minimum": 0},
+          "section": {"type": "string"},
+          "floor": {"type": ["integer", "string"]},
+          "from_block": {"type": "boolean"},
+          "confirmed": {"const": false}
+        }
+      }
+    },
+    "questions": {"type": "array", "items": {"type": "object", "additionalProperties": true}},
+    "warnings": {"type": "array", "items": {"type": "string"}},
+    "status": {"const": "requires_user_confirmation"},
+    "limitations": {"type": "array", "items": {"type": "string"}}
+  }
+}

@@ -6,6 +6,8 @@ from pathlib import Path
 
 from openpyxl import load_workbook
 
+from .live_verification import compare_cell_value
+
 
 def find_soffice(explicit=None):
     if explicit:
@@ -42,16 +44,16 @@ def compare_cached_values(workbook_path, recalculated_path, tolerance=1e-6):
                 checked += 1
                 expected = original_sheet[cell.coordinate].value
                 actual = recalculated_sheet[cell.coordinate].value
-                if actual is None:
-                    missing.append({"cell": "{}!{}".format(sheet_name, cell.coordinate), "formula": cell.value, "expected": expected})
+                comparison = compare_cell_value(expected, actual, tolerance)
+                if comparison is None:
                     continue
-                if isinstance(expected, (int, float)) and isinstance(actual, (int, float)):
-                    difference = abs(float(expected) - float(actual))
-                    allowed = max(tolerance, tolerance * max(abs(float(expected)), abs(float(actual))))
-                    if difference > allowed:
-                        mismatches.append({"cell": "{}!{}".format(sheet_name, cell.coordinate), "formula": cell.value, "python": expected, "excel": actual, "difference": difference})
-                elif expected != actual:
-                    mismatches.append({"cell": "{}!{}".format(sheet_name, cell.coordinate), "formula": cell.value, "python": expected, "excel": actual})
+                if comparison["kind"] == "missing":
+                    missing.append({"cell": "{}!{}".format(sheet_name, cell.coordinate), "formula": cell.value, "expected": expected})
+                else:
+                    mismatch = {"cell": "{}!{}".format(sheet_name, cell.coordinate), "formula": cell.value, "python": expected, "excel": actual}
+                    if "difference" in comparison:
+                        mismatch["difference"] = comparison["difference"]
+                    mismatches.append(mismatch)
     for workbook in (original_formula, original_values, recalculated_values):
         workbook.close()
     return {

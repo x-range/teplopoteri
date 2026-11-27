@@ -1,0 +1,14 @@
+{
+  "protocol_version": 1,
+  "helper_version": "0.1.0",
+  "addon_package": "freecad-mcp",
+  "addon_version": "0.1.32",
+  "freecad_version": "1.1.4",
+  "allowed_tools": ["get_rpc_status", "list_documents", "get_objects", "get_object", "edit_object", "get_view"],
+  "helper_invocation": "import teplopoteri_freecad_helper as helper; helper.dispatch(action, payload)",
+  "helper_actions": ["inspect_document", "measure_objects", "select_objects", "export_entities", "recompute", "save_current"],
+  "forbidden_tools": ["execute_code_async", "execute_code_headless", "reload_document", "delete_object", "run_fem_analysis"],
+  "format": "DXF",
+  "dwg_supported": false,
+  "execute_code_policy": "Only the fixed helper invocation is allowed; no ad-hoc Python"
+}

@@ -33,3 +33,5 @@ dxf-output/
 .env
 .env.*
 !.env.example
+
+plan/

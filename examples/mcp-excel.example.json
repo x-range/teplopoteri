@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "excel": {
+      "type": "stdio",
+      "command": "C:\\tools\\ExcelMcp\\mcp-excel.exe",
+      "args": []
+    }
+  }
+}

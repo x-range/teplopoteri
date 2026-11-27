@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Readback формул из открытой книги",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "interaction", "engine_type", "cells"],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "interaction": {"const": "live"},
+    "engine_type": {"enum": ["libreoffice", "microsoft_excel"]},
+    "engine": {"type": "string"},
+    "engine_version": {"type": "string"},
+    "bridge_version": {"type": "string"},
+    "mcp_version": {"type": "string"},
+    "workbook_id": {"type": "string"},
+    "cells": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["sheet", "cell", "is_formula", "value", "error"],
+        "properties": {
+          "sheet": {"type": "string"},
+          "cell": {"type": "string", "pattern": "^[A-Z]+[1-9][0-9]*$"},
+          "is_formula": {"type": "boolean"},
+          "formula": {"type": "string"},
+          "value": {},
+          "error": {"type": "string"}
+        }
+      }
+    }
+  }
+}

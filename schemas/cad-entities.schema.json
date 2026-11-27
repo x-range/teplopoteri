@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Типизированные сущности live CAD-адаптера",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "source", "units", "polygons", "texts", "warnings"],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "source": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": ["kind", "interaction", "application"],
+      "properties": {
+        "kind": {"enum": ["freecad", "autocad"]},
+        "interaction": {"const": "live"},
+        "application": {"type": "string"},
+        "version": {"type": "string"},
+        "document_id": {"type": "string"},
+        "revision": {"type": ["string", "integer"]},
+        "addon_version": {"type": "string"},
+        "helper_version": {"type": "string"},
+        "protocol_version": {"type": ["string", "integer"]}
+      }
+    },
+    "source_file": {"type": "string"},
+    "units": {"enum": ["mm", "cm", "m"]},
+    "units_confirmed": {"type": "boolean"},
+    "polygons": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["layer", "coordinates", "closed"],
+        "properties": {
+          "layer": {"type": "string"},
+          "handle": {"type": "string"},
+          "source_refs": {"type": "array", "items": {"type": "object", "additionalProperties": true}},
+          "coordinates": {"type": "array", "minItems": 3, "items": {"type": "array", "minItems": 2, "maxItems": 3, "items": {"type": "number"}}},
+          "closed": {"const": true},
+          "from_block": {"type": "boolean"}
+        }
+      }
+    },
+    "texts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["text", "insert", "layer"],
+        "properties": {
+          "text": {"type": "string"},
+          "insert": {"type": "array", "minItems": 2, "maxItems": 3, "items": {"type": "number"}},
+          "layer": {"type": "string"},
+          "from_block": {"type": "boolean"},
+          "source_refs": {"type": "array", "items": {"type": "object", "additionalProperties": true}}
+        }
+      }
+    },
+    "warnings": {"type": "array", "items": {"type": "string"}}
+  }
+}
