@@ -5,8 +5,8 @@ import FreeCAD as App
 import FreeCADGui as Gui
 
 
-HELPER_VERSION = "0.1.0"
-PROTOCOL_VERSION = 1
+HELPER_VERSION = "0.2.0"
+PROTOCOL_VERSION = 2
 
 
 def _document(payload):
@@ -159,6 +159,54 @@ def _text(value):
     }
 
 
+def _reference_points(value):
+    points = []
+    for reference in getattr(value, "References2D", []):
+        source = reference[0]
+        subelements = reference[1] if len(reference) > 1 else []
+        if isinstance(subelements, str):
+            subelements = [subelements]
+        for subelement in subelements:
+            shape = getattr(source, "Shape", None)
+            if shape is None:
+                continue
+            if subelement.startswith("Vertex"):
+                index = int(subelement[6:]) - 1
+                point = shape.Vertexes[index].Point
+                points.append([point.x, point.y, point.z])
+            elif subelement.startswith("Edge"):
+                index = int(subelement[4:]) - 1
+                vertices = shape.Edges[index].Vertexes
+                for vertex in vertices[:2]:
+                    point = vertex.Point
+                    points.append([point.x, point.y, point.z])
+    return points
+
+
+def _dimension(value):
+    is_dimension = "DrawViewDimension" in value.TypeId or (hasattr(value, "References2D") and hasattr(value, "MeasureType"))
+    if not is_dimension:
+        return None
+    dimension_kind = str(getattr(value, "Type", "Distance"))
+    if dimension_kind in ("Distance", "DistanceX", "DistanceY"):
+        dimension_type = "aligned" if dimension_kind == "Distance" else "rotated"
+    else:
+        raise ValueError("Тип размера {} не поддерживается".format(dimension_kind))
+    arbitrary = bool(getattr(value, "Arbitrary", False))
+    return {
+        "id": value.Name,
+        "layer": _layer(value),
+        "source_refs": [{"kind": "freecad_object", "name": value.Name, "type_id": value.TypeId}],
+        "dimension_type": dimension_type,
+        "defpoints": _reference_points(value),
+        "measured_value": float(getattr(value, "Value")),
+        "text": str(getattr(value, "FormatSpec", "")) if arbitrary else "",
+        "text_override": arbitrary,
+        "associativity": "freecad_references2d",
+        "warnings": [],
+    }
+
+
 def export_entities(payload):
     document = _document(payload)
     if payload.get("units_confirmed") is not True:
@@ -168,8 +216,17 @@ def export_entities(payload):
         raise ValueError("flattening_tolerance_mm должен быть больше нуля")
     polygons = []
     texts = []
+    dimensions = []
     warnings = []
     for value in document.Objects:
+        try:
+            dimension = _dimension(value)
+        except Exception as error:
+            warnings.append("FreeCAD dimension {} не распознан: {}".format(value.Name, error))
+            continue
+        if dimension is not None:
+            dimensions.append(dimension)
+            continue
         text = _text(value)
         if text is not None:
             texts.append(text)
@@ -209,6 +266,7 @@ def export_entities(payload):
         "units_confirmed": True,
         "polygons": polygons,
         "texts": texts,
+        "dimensions": dimensions,
         "warnings": warnings,
         "mutation_outcome": "not_started",
     }

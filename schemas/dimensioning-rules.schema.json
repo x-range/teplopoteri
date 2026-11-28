@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Правила обмера и оформления размеров для теплопотерь",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "profiles", "rules"],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "profiles": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["A2_axes", "A3_internal_surfaces", "legacy_unspecified"],
+      "properties": {
+        "A2_axes": {"$ref": "#/$defs/profile"},
+        "A3_internal_surfaces": {"$ref": "#/$defs/profile"},
+        "legacy_unspecified": {"$ref": "#/$defs/profile"}
+      }
+    },
+    "rules": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/rule"}
+    }
+  },
+  "$defs": {
+    "profile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["description", "status"],
+      "properties": {
+        "description": {"type": "string", "minLength": 1},
+        "status": {"enum": ["active", "contract_only", "legacy"]}
+      }
+    },
+    "rule": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "profile", "object_type", "condition", "measurement_basis", "source_document", "source_clause", "severity", "message_ru"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^[A-Z0-9_]+$"},
+        "profile": {"enum": ["common", "A2_axes", "A3_internal_surfaces"]},
+        "object_type": {"type": "string", "minLength": 1},
+        "condition": {"type": "string", "minLength": 1},
+        "measurement_basis": {"type": "string", "minLength": 1},
+        "precision": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "linear_m": {"type": "number", "exclusiveMinimum": 0},
+            "area_m2": {"type": "number", "exclusiveMinimum": 0},
+            "linear_bridge_m": {"type": "number", "exclusiveMinimum": 0},
+            "point_bridge_count": {"const": 1}
+          }
+        },
+        "source_document": {"type": "string", "minLength": 1},
+        "source_clause": {"type": "string", "minLength": 1},
+        "source_note": {"type": "string"},
+        "severity": {"enum": ["error", "warning"]},
+        "message_ru": {"type": "string", "minLength": 1}
+      }
+    }
+  }
+}

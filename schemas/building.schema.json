@@ -120,7 +120,10 @@
           "length_m": {"type": "number", "exclusiveMinimum": 0},
           "height_m": {"type": "number", "exclusiveMinimum": 0},
           "area_m2": {"type": "number", "exclusiveMinimum": 0},
-          "geometry_source": {"$ref": "#/$defs/source"}
+          "geometry_source": {"$ref": "#/$defs/source"},
+          "geometry_profile": {"$ref": "#/$defs/geometryProfile"},
+          "measurement_basis": {"$ref": "#/$defs/measurementBasis"},
+          "geometry_refs": {"type": "array", "items": {"$ref": "#/$defs/geometryRef"}}
         },
         "anyOf": [{"required": ["area_m2"]}, {"required": ["length_m", "height_m"]}]
       }
@@ -139,13 +142,27 @@
           "width_m": {"type": "number", "exclusiveMinimum": 0},
           "height_m": {"type": "number", "exclusiveMinimum": 0},
           "count": {"type": "integer", "minimum": 1},
-          "geometry_source": {"$ref": "#/$defs/source"}
+          "geometry_source": {"$ref": "#/$defs/source"},
+          "geometry_profile": {"$ref": "#/$defs/geometryProfile"},
+          "measurement_basis": {"$ref": "#/$defs/measurementBasis"},
+          "geometry_refs": {"type": "array", "items": {"$ref": "#/$defs/geometryRef"}}
         }
       }
     }
   },
   "$defs": {
     "id": {"type": "string", "pattern": "^[A-Za-z0-9_-]+$"},
+    "geometryProfile": {"enum": ["A2_axes", "A3_internal_surfaces", "legacy_unspecified"]},
+    "measurementBasis": {"enum": ["internal_wall_axes", "outer_corner_to_internal_wall_axis", "inner_external_wall_to_internal_wall_axis", "min_construction_opening", "internal_surface", "project_defined", "legacy_unspecified"]},
+    "geometryRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["dimension_id", "role"],
+      "properties": {
+        "dimension_id": {"type": "string", "minLength": 1},
+        "role": {"enum": ["length", "height", "width", "area", "count"]}
+      }
+    },
     "source": {
       "type": "object",
       "additionalProperties": false,

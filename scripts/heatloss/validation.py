@@ -3,6 +3,8 @@ from collections import Counter
 
 import jsonschema
 
+from .dimensioning import enclosure_areas, geometry_errors, opening_area
+
 
 class InputError(ValueError):
     pass
@@ -56,6 +58,7 @@ def validate_building(data, schema_path, normatives):
                     errors.append("Конструкция {}: неизвестный материал {}".format(construction["id"], layer["material_id"]))
 
     for enclosure in data["enclosures"]:
+        errors.extend(geometry_errors(enclosure))
         if enclosure["room_id"] not in rooms:
             errors.append("Ограждение {}: неизвестное помещение".format(enclosure["id"]))
         if enclosure["construction_id"] not in constructions:
@@ -66,22 +69,23 @@ def validate_building(data, schema_path, normatives):
             errors.append("Ограждение {}: требуется adjacent_temp_source".format(enclosure["id"]))
         if enclosure["room_id"] in rooms and enclosure["adjacency"] == "heated":
             delta = rooms[enclosure["room_id"]]["indoor_temp_c"] - enclosure.get("adjacent_temp_c", 0)
-            if abs(delta) <= 3:
-                warnings.append("Ограждение {}: |Δt| <= 3 °C, потери через внутреннее ограждение исключены по примечанию к А.2".format(enclosure["id"]))
+            if abs(delta) <= 4:
+                warnings.append("Ограждение {}: |Δt| <= 4 °C, потери через внутреннее ограждение исключены по примечанию 1 к А.2".format(enclosure["id"]))
             else:
                 warnings.append("Ограждение {}: проверьте обратную передачу тепла в смежном помещении; автоматически она не создаётся".format(enclosure["id"]))
 
     opening_areas = Counter()
     for opening in data["openings"]:
+        errors.extend(geometry_errors(opening, opening=True))
         if opening["enclosure_id"] not in enclosures:
             errors.append("Проём {}: неизвестное ограждение".format(opening["id"]))
             continue
         if opening["construction_id"] not in constructions:
             errors.append("Проём {}: неизвестная конструкция".format(opening["id"]))
-        opening_areas[opening["enclosure_id"]] += opening["width_m"] * opening["height_m"] * opening["count"]
+        opening_areas[opening["enclosure_id"]] += opening_area(opening)
 
     for enclosure in data["enclosures"]:
-        gross = enclosure.get("area_m2", enclosure.get("length_m", 0) * enclosure.get("height_m", 0))
+        gross, _, _ = enclosure_areas(enclosure, [])
         if opening_areas[enclosure["id"]] > gross + 1e-9:
             errors.append("Ограждение {}: площадь проёмов превышает площадь ограждения".format(enclosure["id"]))
 

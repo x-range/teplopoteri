@@ -5,7 +5,38 @@
   "additionalProperties": false,
   "required": ["schema_version", "source_file", "units", "rooms", "questions", "warnings", "status", "limitations"],
   "properties": {
-    "schema_version": {"enum": ["1.0", "1.1"]},
+    "schema_version": {"enum": ["1.0", "1.1", "1.2"]},
+    "geometry_profile": {"enum": ["A2_axes", "A3_internal_surfaces", "legacy_unspecified"]},
+    "dimensions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "layer", "dimension_type", "defpoints", "measured_value", "text_value", "text", "units", "measured_value_m", "text_value_m", "text_override", "associativity", "candidate_role", "status", "warnings"],
+        "properties": {
+          "id": {"type": "string"},
+          "layer": {"type": "string"},
+          "handle": {"type": "string"},
+          "source_refs": {"type": "array", "items": {"type": "object", "additionalProperties": true}},
+          "dimension_type": {"enum": ["rotated", "aligned"]},
+          "defpoints": {"type": "array", "items": {"type": "array", "minItems": 2, "maxItems": 3, "items": {"type": "number"}}},
+          "measured_value": {"type": "number"},
+          "text_value": {"type": ["number", "null"]},
+          "text": {"type": "string"},
+          "units": {"enum": ["mm", "cm", "m"]},
+          "measured_value_m": {"type": "number"},
+          "text_value_m": {"type": ["number", "null"]},
+          "text_override": {"type": "boolean"},
+          "associativity": {"type": "string"},
+          "candidate_role": {"type": "string"},
+          "target_room_id": {"type": "string"},
+          "target_enclosure_id": {"type": "string"},
+          "status": {"enum": ["candidate", "confirmed", "rejected"]},
+          "from_block": {"type": "boolean"},
+          "warnings": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
     "source_file": {"type": "string"},
     "units": {"enum": ["mm", "cm", "m"]},
     "units_confirmed": {"type": "boolean"},

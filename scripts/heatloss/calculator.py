@@ -1,5 +1,7 @@
 from collections import defaultdict
 
+from .dimensioning import enclosure_areas, geometry_basis, geometry_profile, opening_area
+
 
 CATEGORY_NAMES = {
     "residential": "Жилые помещения",
@@ -16,6 +18,10 @@ def source_text(source):
     if not source:
         return "Не указан"
     return "{}: {}".format(source["type"], source["reference"])
+
+
+def geometry_source_text(item, opening=False):
+    return "{}\n{} / {}".format(source_text(item.get("geometry_source")), geometry_profile(item), geometry_basis(item, opening))
 
 
 def calculate(data, normatives, warnings=None):
@@ -86,17 +92,10 @@ def calculate(data, normatives, warnings=None):
     opening_results = []
     for enclosure in data["enclosures"]:
         room = rooms[enclosure["room_id"]]
-        gross = enclosure.get("area_m2")
-        if gross is None:
-            gross = enclosure["length_m"] * enclosure["height_m"]
-        opening_area = sum(
-            opening["width_m"] * opening["height_m"] * opening["count"]
-            for opening in openings_by_enclosure[enclosure["id"]]
-        )
-        net = gross - opening_area
+        gross, openings_total, net = enclosure_areas(enclosure, openings_by_enclosure[enclosure["id"]])
         adjacent_temp = data["project"]["outdoor_temp_c"] if enclosure["adjacency"] == "outdoor" else enclosure["adjacent_temp_c"]
         delta = (room["indoor_temp_c"] - adjacent_temp) * enclosure["n"]
-        excluded = enclosure["adjacency"] == "heated" and abs(room["indoor_temp_c"] - adjacent_temp) <= 3
+        excluded = enclosure["adjacency"] == "heated" and abs(room["indoor_temp_c"] - adjacent_temp) <= 4
         construction = constructions[enclosure["construction_id"]]
         heat_loss = 0.0 if excluded else net * construction["u"] * delta
         enclosure_results.append({
@@ -107,8 +106,10 @@ def calculate(data, normatives, warnings=None):
             "construction_name": construction["name"],
             "adjacency": enclosure["adjacency"],
             "gross_area_m2": gross,
-            "openings_area_m2": opening_area,
+            "openings_area_m2": openings_total,
             "net_area_m2": net,
+            "geometry_profile": geometry_profile(enclosure),
+            "measurement_basis": geometry_basis(enclosure),
             "r_reduced": construction["r_reduced"],
             "u": construction["u"],
             "adjacent_temp_c": adjacent_temp,
@@ -119,12 +120,12 @@ def calculate(data, normatives, warnings=None):
             "sources": {
                 "n": source_text(enclosure["n_source"]),
                 "adjacent_temp": "СП 131 / проектная наружная температура" if enclosure["adjacency"] == "outdoor" else source_text(enclosure["adjacent_temp_source"]),
-                "geometry": source_text(enclosure.get("geometry_source")),
+                "geometry": geometry_source_text(enclosure),
             },
             "formula_id": "SP60-A.2",
         })
         for opening in openings_by_enclosure[enclosure["id"]]:
-            area = opening["width_m"] * opening["height_m"] * opening["count"]
+            area = opening_area(opening)
             opening_construction = constructions[opening["construction_id"]]
             opening_loss = 0.0 if excluded else area * opening_construction["u"] * delta
             opening_results.append({
@@ -138,6 +139,8 @@ def calculate(data, normatives, warnings=None):
                 "height_m": opening["height_m"],
                 "count": opening["count"],
                 "area_m2": area,
+                "geometry_profile": geometry_profile(opening),
+                "measurement_basis": geometry_basis(opening, opening=True),
                 "r_reduced": opening_construction["r_reduced"],
                 "u": opening_construction["u"],
                 "adjacent_temp_c": adjacent_temp,
@@ -146,7 +149,7 @@ def calculate(data, normatives, warnings=None):
                 "heat_loss_w": opening_loss,
                 "excluded": excluded,
                 "sources": {
-                    "geometry": source_text(opening.get("geometry_source")),
+                    "geometry": geometry_source_text(opening, opening=True),
                     "n": source_text(enclosure["n_source"]),
                 },
                 "formula_id": "SP60-A.2",

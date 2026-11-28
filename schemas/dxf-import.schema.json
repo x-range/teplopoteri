@@ -12,6 +12,23 @@
     "section": {"type": "string", "minLength": 1},
     "floor": {"type": ["integer", "string"]},
     "id_prefix": {"type": "string", "pattern": "^[A-Za-z0-9_-]+$", "default": "DXF"},
-    "flattening_tolerance": {"type": "number", "exclusiveMinimum": 0, "default": 0.01}
+    "flattening_tolerance": {"type": "number", "exclusiveMinimum": 0, "default": 0.01},
+    "geometry_profile": {"enum": ["A2_axes", "A3_internal_surfaces", "legacy_unspecified"], "default": "legacy_unspecified"},
+    "dimension_layers": {"type": "array", "items": {"type": "string"}},
+    "dimension_assignments": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "candidate_role": {"type": "string", "minLength": 1},
+          "target_room_id": {"type": "string", "minLength": 1},
+          "target_enclosure_id": {"type": "string", "minLength": 1},
+          "status": {"enum": ["candidate", "confirmed", "rejected"]},
+          "confirmed": {"type": "boolean"},
+          "text_override": {"type": "boolean"}
+        }
+      }
+    }
   }
 }

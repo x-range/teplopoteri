@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-11-26",
+  "checked_at": "2026-11-27",
   "documents": [
     {
       "id": "SP50-2024",
@@ -62,6 +62,24 @@
       "full_text": true,
       "pdf_base_edition": "references/normatives/pdf/sp-230-1325800-2015.pdf",
       "url": "https://meganorm.ru/mega_doc/norm/pravila/0/sp_230_1325800_2015_svod_pravil_konstruktsii.html"
+    },
+    {
+      "id": "GOST2.307-2011",
+      "designation": "ГОСТ 2.307-2011",
+      "title": "ЕСКД. Нанесение размеров и предельных отклонений",
+      "reference": "references/normatives/gost-2.307-2011.md",
+      "full_text": true,
+      "pdf": "references/normatives/pdf/gost-2.307-2011.pdf",
+      "url": "https://files.stroyinf.ru/Data2/1/4293800/4293800223.pdf"
+    },
+    {
+      "id": "GOST21.501-2018",
+      "designation": "ГОСТ 21.501-2018",
+      "title": "СПДС. Правила выполнения рабочей документации архитектурных и конструктивных решений",
+      "reference": "references/normatives/gost-21.501-2018.md",
+      "full_text": true,
+      "pdf": "references/normatives/pdf/gost-21.501-2018.pdf",
+      "url": "https://tulsu.ru/sdoii/file.php/1/docs/GOST/GOST%2021.501-2018.pdf"
     }
   ]
 }

@@ -4,8 +4,9 @@ import sys
 from pathlib import Path
 
 from . import __version__
-from .cad_normalizer import CadNormalizeError, import_live_entities
+from .cad_normalizer import CadNormalizeError, import_live_entities, validate_cad_import
 from .calculator import calculate
+from .dimensioning import DimensioningError, audit_dimensions
 from .dxf_import import DxfImportError, import_dxf
 from .integrations import detect_integrations
 from .live_verification import LiveVerificationError, verify_live_files
@@ -57,6 +58,14 @@ def command_calculate(args):
     output_dir.mkdir(parents=True, exist_ok=True)
     paths = []
     dxf_report = load_json(args.dxf_report) if args.dxf_report else None
+    if dxf_report is not None:
+        validate_cad_import(dxf_report, ROOT / "schemas" / "cad-import.schema.json")
+        dimension_audit = audit_dimensions(dxf_report, data, args.input)
+        if dimension_audit["status"] == "failed":
+            messages = [item["message"] for item in dimension_audit["issues"] if item["severity"] == "error"]
+            raise InputError("Аудит размеров не пройден:\n- " + "\n- ".join(messages))
+        result["dimension_audit"] = {"status": dimension_audit["status"], "summary": dimension_audit["summary"]}
+        result["warnings"].extend("Аудит размеров: " + item["message"] for item in dimension_audit["issues"] if item["severity"] == "warning")
     if "xlsx" in formats:
         workbook_path = build_workbook(data, result, normatives, output_dir / "heat_loss_calculation.xlsx", dxf_report, args.xlsx_template)
         paths.append(workbook_path)
@@ -107,6 +116,26 @@ def command_verify(args):
     return 2 if result["status"] == "failed" else 0
 
 
+def command_audit_dimensions(args):
+    load_normatives()
+    cad_report = load_json(args.input)
+    validate_cad_import(cad_report, ROOT / "schemas" / "cad-import.schema.json")
+    building = load_json(args.building) if args.building else None
+    result = audit_dimensions(cad_report, building, args.building)
+    output = _write_json(args.out, result)
+    print("Аудит размеров: {}".format(output.resolve()))
+    print("Статус: {}; размеров: {}; подтверждено: {}; ошибок: {}; предупреждений: {}".format(
+        result["status"],
+        result["summary"]["dimensions"],
+        result["summary"]["confirmed"],
+        result["summary"]["errors"],
+        result["summary"]["warnings"],
+    ))
+    for issue in result["issues"]:
+        print("- {}: {}".format(issue["severity"], issue["message"]))
+    return 2 if result["status"] == "failed" else 0
+
+
 def command_import_dxf(args):
     config = load_json(args.config)
     result = import_dxf(args.dxf, config, ROOT / "schemas" / "dxf-import.schema.json")
@@ -114,7 +143,7 @@ def command_import_dxf(args):
     report_path = _write_json(output_dir / "dxf-import.json", result)
     questions_path = _write_json(output_dir / "questions.json", {"questions": result["questions"], "status": "requires_user_confirmation"})
     print("DXF обработан предварительно: {}".format(report_path.resolve()))
-    print("Помещений: {}; вопросов: {}; предупреждений: {}".format(len(result["rooms"]), len(result["questions"]), len(result["warnings"])))
+    print("Помещений: {}; размеров: {}; вопросов: {}; предупреждений: {}".format(len(result["rooms"]), len(result["dimensions"]), len(result["questions"]), len(result["warnings"])))
     print("Не запускайте тепловой расчёт до заполнения и подтверждения исходных данных: {}".format(questions_path.resolve()))
     return 0
 
@@ -132,7 +161,7 @@ def command_import_cad(args):
     report_path = atomic_write_json(output_dir / "dxf-import.json", result)
     atomic_write_json(output_dir / "questions.json", {"questions": result["questions"], "status": "requires_user_confirmation"})
     print("Live CAD-сущности нормализованы: {}".format(report_path.resolve()))
-    print("Источник: {}; помещений: {}; предупреждений: {}".format(result["source"]["kind"], len(result["rooms"]), len(result["warnings"])))
+    print("Источник: {}; помещений: {}; размеров: {}; предупреждений: {}".format(result["source"]["kind"], len(result["rooms"]), len(result["dimensions"]), len(result["warnings"])))
     print("Не запускайте тепловой расчёт до заполнения и подтверждения исходных данных")
     return 0
 
@@ -225,6 +254,12 @@ def build_parser():
     verify.add_argument("--output")
     verify.set_defaults(func=command_verify)
 
+    audit = subparsers.add_parser("audit-dimensions", help="Проверить CAD-размеры и связь с расчётной геометрией")
+    audit.add_argument("input", help="Нормализованный dxf-import.json")
+    audit.add_argument("--building", help="Проектный building.json для проверки geometry_refs")
+    audit.add_argument("--out", required=True, help="Путь к dimension-audit.json")
+    audit.set_defaults(func=command_audit_dimensions)
+
     dxf = subparsers.add_parser("import-dxf", help="Извлечь предварительные контуры помещений")
     dxf.add_argument("dxf")
     dxf.add_argument("--config", required=True)
@@ -268,6 +303,6 @@ def main(argv=None):
     args = parser.parse_args(argv)
     try:
         return args.func(args)
-    except (InputError, NormativeError, DxfImportError, CadNormalizeError, LiveVerificationError, WorkbookMapError, IntegrationError, NormativeLookupError, RuntimeError, FileNotFoundError) as error:
+    except (InputError, NormativeError, DxfImportError, CadNormalizeError, DimensioningError, LiveVerificationError, WorkbookMapError, IntegrationError, NormativeLookupError, RuntimeError, FileNotFoundError) as error:
         print("Ошибка: {}".format(error), file=sys.stderr)
         return 2

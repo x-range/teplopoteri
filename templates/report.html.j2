@@ -33,8 +33,8 @@
   <ul>
     <li>Площади проёмов вычитаются из площади соответствующих ограждений.</li>
     <li>Для многослойной конструкции Rпр = r × Rусл; r должен иметь проектный источник.</li>
-    <li>Для внутреннего ограждения при |Δt| ≤ 3 °C потери исключаются по примечанию к А.2.</li>
-    <li>Промежуточные расчёты выполняются без округления; округление применено только к отображению.</li>
+    <li>Для внутреннего ограждения при |Δt| ≤ 4 °C потери исключаются по примечанию 1 к А.2.</li>
+    <li>Линейные размеры ограждений принимаются до 0,01 м; площади ограждений и проёмов округляются до 0,01 м² перед расчётом нагрузки по примечанию 2 к А.2.</li>
   </ul>
 
   <h2>2. Сводка по функциональным группам</h2>
@@ -68,7 +68,7 @@
 
   <h2>5. Ограждения</h2>
   <table><thead><tr><th>ID / помещение</th><th>Конструкция</th><th>Среда</th><th>Брутто, м²</th><th>Проёмы, м²</th><th>Нетто, м²</th><th>Rпр</th><th>t смеж., °C</th><th>n</th><th>Q, Вт</th>{% if report_detail == 'full' %}<th>Источники</th>{% endif %}</tr></thead><tbody>
-  {% for row in result.enclosures %}<tr><td>{{ row.id }} / {{ row.room_id }}</td><td>{{ row.construction_name }}</td><td>{{ row.adjacency }}</td><td class="number">{{ row.gross_area_m2|round(2) }}</td><td class="number">{{ row.openings_area_m2|round(2) }}</td><td class="number">{{ row.net_area_m2|round(2) }}</td><td class="number">{{ row.r_reduced|round(3) }}</td><td class="number">{{ row.adjacent_temp_c|round(1) }}</td><td class="number">{{ row.n|round(3) }}</td><td class="number">{{ row.heat_loss_w|round(1) }}</td>{% if report_detail == 'full' %}<td class="source">{{ row.sources.geometry }}<br>{{ row.sources.adjacent_temp }}<br>{{ row.sources.n }}</td>{% endif %}</tr>{% endfor %}
+  {% for row in result.enclosures %}<tr><td>{{ row.id }} / {{ row.room_id }}</td><td>{{ row.construction_name }}<br><span class="source">{{ row.geometry_profile }} / {{ row.measurement_basis }}</span></td><td>{{ row.adjacency }}</td><td class="number">{{ row.gross_area_m2|round(2) }}</td><td class="number">{{ row.openings_area_m2|round(2) }}</td><td class="number">{{ row.net_area_m2|round(2) }}</td><td class="number">{{ row.r_reduced|round(3) }}</td><td class="number">{{ row.adjacent_temp_c|round(1) }}</td><td class="number">{{ row.n|round(3) }}</td><td class="number">{{ row.heat_loss_w|round(1) }}</td>{% if report_detail == 'full' %}<td class="source">{{ row.sources.geometry }}<br>{{ row.sources.adjacent_temp }}<br>{{ row.sources.n }}</td>{% endif %}</tr>{% endfor %}
   </tbody></table>
 
   <h2>6. Проёмы</h2>
@@ -89,7 +89,9 @@
   {% if dxf_report %}
   <h2>9. Импорт DXF</h2>
   <p>Файл: {{ dxf_report.source_file }}. Единицы: {{ dxf_report.units }}. Статус: {{ dxf_report.status }}.</p>
+  {% if result.get('dimension_audit') %}<p>Аудит размеров: <strong>{{ result.dimension_audit.status }}</strong>; {{ result.dimension_audit.summary }}.</p>{% endif %}
   <table><thead><tr><th>ID</th><th>Слой</th><th>Подпись</th><th>Площадь, м²</th><th>Периметр, м</th><th>Из блока</th></tr></thead><tbody>{% for row in dxf_report.rooms %}<tr><td>{{ row.id }}</td><td>{{ row.layer }}</td><td>{{ row.label }}</td><td class="number">{{ row.area_m2|round(2) }}</td><td class="number">{{ row.perimeter_m|round(2) }}</td><td>{{ row.from_block }}</td></tr>{% endfor %}</tbody></table>
+  {% if dxf_report.get('dimensions') %}<h3>Размеры</h3><table><thead><tr><th>ID</th><th>Слой</th><th>Роль</th><th>Измерение, м</th><th>Статус</th><th>Предупреждения</th></tr></thead><tbody>{% for row in dxf_report.get('dimensions', []) %}<tr><td>{{ row.id }}</td><td>{{ row.layer }}</td><td>{{ row.candidate_role }}</td><td class="number">{{ row.measured_value_m|round(3) }}</td><td>{{ row.status }}</td><td>{{ row.warnings|join('; ') }}</td></tr>{% endfor %}</tbody></table>{% endif %}
   {% for warning in dxf_report.warnings %}<p class="source">{{ warning }}</p>{% endfor %}
   {% endif %}
   {% endif %}

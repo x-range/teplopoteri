@@ -28,10 +28,10 @@
 {% for layer in item.layers %}  Слой {{ layer.number }}: {{ layer.material_name }}, δ {{ layer.thickness_m }} м, λ {{ layer.lambda_w_mk }}, R {{ layer.resistance|round(4) }}; {{ layer.source }}
 {% endfor %}{% endfor %}
 ОГРАЖДЕНИЯ
-{% for row in result.enclosures %}{{ row.id }} / {{ row.room_id }} | {{ row.name }} | нетто {{ row.net_area_m2|round(2) }} м² | Rпр {{ row.r_reduced|round(4) }} | Δt {{ row.delta_t|round(2) }} °C | Q {{ row.heat_loss_w|round(1) }} Вт
+{% for row in result.enclosures %}{{ row.id }} / {{ row.room_id }} | {{ row.name }} | {{ row.geometry_profile }} / {{ row.measurement_basis }} | нетто {{ row.net_area_m2|round(2) }} м² | Rпр {{ row.r_reduced|round(4) }} | Δt {{ row.delta_t|round(2) }} °C | Q {{ row.heat_loss_w|round(1) }} Вт
 {% endfor %}
 ПРОЁМЫ
-{% for row in result.openings %}{{ row.id }} / {{ row.enclosure_id }} | {{ row.name }} | площадь {{ row.area_m2|round(2) }} м² | Rпр {{ row.r_reduced|round(4) }} | Q {{ row.heat_loss_w|round(1) }} Вт
+{% for row in result.openings %}{{ row.id }} / {{ row.enclosure_id }} | {{ row.name }} | {{ row.geometry_profile }} / {{ row.measurement_basis }} | площадь {{ row.area_m2|round(2) }} м² | Rпр {{ row.r_reduced|round(4) }} | Q {{ row.heat_loss_w|round(1) }} Вт
 {% endfor %}
 {% endif %}
 {% if report_detail == 'full' %}НАГРУЗКИ ПО СЕКЦИЯМ И ЭТАЖАМ
@@ -39,8 +39,11 @@
 {% endfor %}{% endfor %}
 ПРОВЕРКА
 {{ result.verification.status }} — {{ result.verification.message }}
-{% if dxf_report %}DXF: {{ dxf_report.source_file }}; {{ dxf_report.units }}; {{ dxf_report.status }}
-{% for warning in dxf_report.warnings %}- {{ warning }}
+{% if dxf_report %}DXF: {{ dxf_report.source_file }}; {{ dxf_report.units }}; {{ dxf_report.status }}; размеров {{ dxf_report.get('dimensions', [])|length }}
+{% if result.get('dimension_audit') %}Аудит размеров: {{ result.dimension_audit.status }}; {{ result.dimension_audit.summary }}
+{% endif %}
+{% for row in dxf_report.get('dimensions', []) %}- {{ row.id }} | {{ row.candidate_role }} | {{ row.measured_value_m|round(3) }} м | {{ row.status }} | {{ row.warnings|join('; ') }}
+{% endfor %}{% for warning in dxf_report.warnings %}- {{ warning }}
 {% endfor %}{% endif %}
 {% endif %}
 НОРМАТИВНЫЕ ИСТОЧНИКИ

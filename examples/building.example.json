@@ -106,7 +106,9 @@
       "n_source": {"type": "assumption", "reference": "Наружная стена контрольного примера"},
       "length_m": 5.0,
       "height_m": 2.8,
-      "geometry_source": {"type": "assumption", "reference": "Учебная геометрия"}
+      "geometry_source": {"type": "assumption", "reference": "Учебная геометрия"},
+      "geometry_profile": "A2_axes",
+      "measurement_basis": "internal_wall_axes"
     },
     {
       "id": "E201",
@@ -118,7 +120,9 @@
       "n_source": {"type": "assumption", "reference": "Наружная стена контрольного примера"},
       "length_m": 10.0,
       "height_m": 3.3,
-      "geometry_source": {"type": "assumption", "reference": "Учебная геометрия"}
+      "geometry_source": {"type": "assumption", "reference": "Учебная геометрия"},
+      "geometry_profile": "A2_axes",
+      "measurement_basis": "internal_wall_axes"
     },
     {
       "id": "E301",
@@ -130,7 +134,9 @@
       "n_source": {"type": "assumption", "reference": "Наружная стена контрольного примера"},
       "length_m": 20.0,
       "height_m": 3.0,
-      "geometry_source": {"type": "assumption", "reference": "Учебная геометрия"}
+      "geometry_source": {"type": "assumption", "reference": "Учебная геометрия"},
+      "geometry_profile": "A2_axes",
+      "measurement_basis": "internal_wall_axes"
     }
   ],
   "openings": [
@@ -142,7 +148,9 @@
       "width_m": 1.5,
       "height_m": 1.5,
       "count": 1,
-      "geometry_source": {"type": "assumption", "reference": "Учебный проём"}
+      "geometry_source": {"type": "assumption", "reference": "Учебный проём"},
+      "geometry_profile": "A2_axes",
+      "measurement_basis": "min_construction_opening"
     },
     {
       "id": "W201",
@@ -152,7 +160,9 @@
       "width_m": 2.0,
       "height_m": 2.0,
       "count": 2,
-      "geometry_source": {"type": "assumption", "reference": "Учебный проём"}
+      "geometry_source": {"type": "assumption", "reference": "Учебный проём"},
+      "geometry_profile": "A2_axes",
+      "measurement_basis": "min_construction_opening"
     }
   ]
 }

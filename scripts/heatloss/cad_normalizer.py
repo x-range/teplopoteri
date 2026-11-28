@@ -4,6 +4,8 @@ from pathlib import Path
 
 import jsonschema
 
+from .dimensioning import normalize_dimensions
+
 
 UNIT_FACTORS = {"mm": 0.001, "cm": 0.01, "m": 1.0}
 QUESTION_FIELDS = ("назначение и категория", "внутренняя температура", "высота", "вентиляция и инфильтрация", "наружные и внутренние ограждения")
@@ -52,7 +54,7 @@ def inside(point, polygon):
     return inside_polygon
 
 
-def normalize_polygons(polygons, texts, config, source, source_file, warnings=None, limitations=None):
+def normalize_polygons(polygons, texts, config, source, source_file, warnings=None, limitations=None, dimensions=None):
     units = config["units"]
     if units not in UNIT_FACTORS:
         raise CadNormalizeError("Live CAD-адаптер должен передать подтверждённые единицы mm, cm или m")
@@ -113,8 +115,13 @@ def normalize_polygons(polygons, texts, config, source, source_file, warnings=No
             questions.append({"room_id": room_id, "field": field, "context": "Площадь {:.2f} м², подпись: {}".format(polygon["area_m2"], label or "отсутствует")})
     if not rooms:
         warnings.append("Не найдено замкнутых контуров помещений на заданных слоях")
+    normalized_dimensions, dimension_warnings, dimension_questions = normalize_dimensions(dimensions or [], config, factor, units)
+    warnings.extend(dimension_warnings)
+    questions.extend(dimension_questions)
     result = {
-        "schema_version": "1.1",
+        "schema_version": "1.2",
+        "geometry_profile": config.get("geometry_profile", "legacy_unspecified"),
+        "dimensions": normalized_dimensions,
         "source_file": str(source_file or ""),
         "source": source,
         "units": units,
@@ -126,6 +133,7 @@ def normalize_polygons(polygons, texts, config, source, source_file, warnings=No
         "limitations": limitations or [
             "Импортированы только поддерживаемые замкнутые контуры на заданных слоях",
             "Тепловые характеристики, назначение, высоты и ограждения из геометрии не выводятся",
+            "Размеры читаются без изменения CAD; привязка и подтверждение выполняются пользователем",
             "Площадь и подписи помещений должны быть подтверждены пользователем",
         ],
     }
@@ -153,6 +161,7 @@ def import_live_entities(input_path, config, config_schema_path, entities_schema
         entities["source"],
         entities.get("source_file", ""),
         entities.get("warnings"),
+        dimensions=entities.get("dimensions"),
     )
     validate_cad_import(result, output_schema_path)
     return result

@@ -53,6 +53,16 @@ python scripts/run.py import-cad work/cad/entities.json --config work/cad/import
 
 Единицы должны быть подтверждены до вызова `export_entities`.
 
+Helper 0.2.0 / protocol 2 дополнительно экспортирует линейные TechDraw-размеры через `References2D`. Такая поддержка требует квалификации на реальном FreeCAD-стенде: если значение или ссылки размера не читаются, объект выводится в `warnings`, а не преобразуется догадкой. AutoCAD-адаптер передаёт линейные размеры в том же `dimensions[]` формате.
+
+После нормализации выполни аудит и укажи `geometry_profile`, `measurement_basis`, `geometry_refs` в проектном JSON:
+
+```powershell
+python scripts/run.py audit-dimensions work/cad/dxf-import.json --building work/building.json --out work/cad/dimension-audit.json
+```
+
+`calculate --dxf-report` повторяет аудит автоматически и останавливается при ошибках связанных размеров. Запись размеров в CAD в текущем релизе не выполняется.
+
 ## AutoCAD / AutoCAD LT 2027
 
 1. Установить зафиксированную сборку <https://github.com/puran-water/autocad-mcp> в отдельное Windows Python 3.10+ окружение.

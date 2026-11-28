@@ -147,18 +147,19 @@ class WorkbookBuilder:
             for col, group, key in nested_room_columns:
                 self._map_input("/rooms/{}/{}/{}".format(index, group, key), "Помещения", row, col, item[group][key], item["id"])
         start, _ = self.rows["enclosures"]
-        enclosure_columns = ((0, "id"), (1, "room_id"), (2, "name"), (3, "construction_id"), (4, "adjacency"), (5, "length_m"), (6, "height_m"), (7, "area_m2"), (13, "adjacent_temp_c"), (14, "n"))
+        enclosure_columns = ((0, "id"), (1, "room_id"), (2, "name"), (3, "construction_id"), (4, "adjacency"), (5, "length_m"), (6, "height_m"), (7, "area_m2"), (13, "adjacent_temp_c"), (14, "n"), (18, "geometry_profile"), (19, "measurement_basis"))
         for index, item in enumerate(self.data["enclosures"]):
             row = start + index
             for col, key in enclosure_columns:
                 if key in item:
                     self._map_input("/enclosures/{}/{}".format(index, key), "Ограждения", row, col, item[key], item["id"])
         start, _ = self.rows["openings"]
-        opening_columns = ((0, "id"), (1, "enclosure_id"), (3, "name"), (4, "construction_id"), (5, "width_m"), (6, "height_m"), (7, "count"))
+        opening_columns = ((0, "id"), (1, "enclosure_id"), (3, "name"), (4, "construction_id"), (5, "width_m"), (6, "height_m"), (7, "count"), (16, "geometry_profile"), (17, "measurement_basis"))
         for index, item in enumerate(self.data["openings"]):
             row = start + index
             for col, key in opening_columns:
-                self._map_input("/openings/{}/{}".format(index, key), "Проёмы", row, col, item[key], item["id"])
+                if key in item:
+                    self._map_input("/openings/{}/{}".format(index, key), "Проёмы", row, col, item[key], item["id"])
 
     def _summary(self):
         sheet = self.sheets["Сводка"]
@@ -371,9 +372,9 @@ class WorkbookBuilder:
         self._filter("Помещения", self.rows["rooms"][1], 18)
 
     def _enclosures(self):
-        headers = ("ID", "ID помещения", "Наименование", "ID конструкции", "Среда", "Длина, м", "Высота, м", "Площадь ввод, м²", "Площадь брутто, м²", "Проёмы, м²", "Площадь нетто, м²", "R пр.", "U", "t смеж., °C", "n", "Δt, °C", "Q, Вт", "Источник n / геометрии")
-        start = self._headers("Ограждения", headers, (13, 14, 30, 20, 14, 12, 12, 17, 18, 14, 18, 13, 13, 14, 10, 13, 16, 58))
-        self._title("Ограждения", "Ограждения", "Площадь нетто = площадь брутто − проёмы; Q = A × U × Δt", 17)
+        headers = ("ID", "ID помещения", "Наименование", "ID конструкции", "Среда", "Длина, м", "Высота, м", "Площадь ввод, м²", "Площадь брутто, м²", "Проёмы, м²", "Площадь нетто, м²", "R пр.", "U", "t смеж., °C", "n", "Δt, °C", "Q, Вт", "Источник n / геометрии", "Профиль обмера", "База измерения", "Ссылки на размеры")
+        start = self._headers("Ограждения", headers, (13, 14, 30, 20, 14, 12, 12, 17, 18, 14, 18, 13, 13, 14, 10, 13, 16, 58, 24, 38, 42))
+        self._title("Ограждения", "Ограждения", "Площадь нетто = площадь брутто − проёмы; размеры 0,01 м; площади 0,01 м²", 20)
         cons_first, cons_last = self.rows["constructions"]
         cons_range = "'Конструкции'!$A${}:$K${}".format(cons_first + 1, cons_last + 1)
         room_first, room_last = self.rows["rooms"]
@@ -394,13 +395,13 @@ class WorkbookBuilder:
                 sheet.write_number(row, 7, source["area_m2"], self.formats["input"])
             else:
                 sheet.write_blank(row, 7, None, self.formats["input"])
-            self._formula("Ограждения", row, 8, "=IF(H{0}<>\"\",H{0},F{0}*G{0})".format(row + 1), item["gross_area_m2"], "formula", pointer + "/gross_area_m2")
+            self._formula("Ограждения", row, 8, "=ROUND(IF(H{0}<>\"\",H{0},ROUND(F{0},2)*ROUND(G{0},2)),2)".format(row + 1), item["gross_area_m2"], "area", pointer + "/gross_area_m2")
             if openings_count:
-                formula = "=SUMIFS('Проёмы'!$I$5:$I${},'Проёмы'!$B$5:$B${},A{})".format(4 + openings_count, 4 + openings_count, row + 1)
+                formula = "=ROUND(SUMIFS('Проёмы'!$I$5:$I${},'Проёмы'!$B$5:$B${},A{}),2)".format(4 + openings_count, 4 + openings_count, row + 1)
             else:
                 formula = "=0"
             self._formula("Ограждения", row, 9, formula, item["openings_area_m2"], "formula", pointer + "/openings_area_m2")
-            self._formula("Ограждения", row, 10, "=I{0}-J{0}".format(row + 1), item["net_area_m2"], "formula", pointer + "/net_area_m2")
+            self._formula("Ограждения", row, 10, "=ROUND(I{0}-J{0},2)".format(row + 1), item["net_area_m2"], "area", pointer + "/net_area_m2")
             self._formula("Ограждения", row, 11, "=VLOOKUP(D{0},{1},9,FALSE)".format(row + 1, cons_range), item["r_reduced"], result_pointer=pointer + "/r_reduced")
             self._formula("Ограждения", row, 12, "=1/L{}".format(row + 1), item["u"], result_pointer=pointer + "/u")
             if source["adjacency"] == "outdoor":
@@ -409,17 +410,21 @@ class WorkbookBuilder:
                 sheet.write_number(row, 13, item["adjacent_temp_c"], self.formats["input"])
             sheet.write_number(row, 14, item["n"], self.formats["input"])
             self._formula("Ограждения", row, 15, "=(VLOOKUP(B{0},{1},9,FALSE)-N{0})*O{0}".format(row + 1, room_range), item["delta_t"], result_pointer=pointer + "/delta_t")
-            formula = "=IF(AND(E{0}=\"heated\",ABS(VLOOKUP(B{0},{1},9,FALSE)-N{0})<=3),0,K{0}*M{0}*P{0})".format(row + 1, room_range)
+            formula = "=IF(AND(E{0}=\"heated\",ABS(VLOOKUP(B{0},{1},9,FALSE)-N{0})<=4),0,K{0}*M{0}*P{0})".format(row + 1, room_range)
             self._formula("Ограждения", row, 16, formula, item["heat_loss_w"], "formula_power", pointer + "/heat_loss_w")
             geometry = source_text(source["geometry_source"]) if "geometry_source" in source else "Не указан"
             sheet.write(row, 17, source_text(source["n_source"]) + "\n" + geometry, self.formats["source"])
+            sheet.write(row, 18, item["geometry_profile"], self.formats["input_text"])
+            sheet.write(row, 19, item["measurement_basis"], self.formats["input_text"])
+            references = "; ".join("{}:{}".format(ref["dimension_id"], ref["role"]) for ref in source.get("geometry_refs", []))
+            sheet.write(row, 20, references, self.formats["source"])
         self.rows["enclosures"] = (start, start + len(self.result["enclosures"]) - 1)
-        self._filter("Ограждения", self.rows["enclosures"][1], 17)
+        self._filter("Ограждения", self.rows["enclosures"][1], 20)
 
     def _openings(self):
-        headers = ("ID", "ID ограждения", "ID помещения", "Наименование", "ID конструкции", "Ширина, м", "Высота, м", "Количество", "Площадь, м²", "R пр.", "U", "t смеж., °C", "n", "Δt, °C", "Q, Вт", "Источник геометрии")
-        start = self._headers("Проёмы", headers, (13, 16, 14, 28, 20, 13, 13, 13, 15, 13, 13, 14, 10, 13, 16, 54))
-        self._title("Проёмы", "Окна, двери и витражи", "Размеры по наименьшему строительному проёму; теплопотери рассчитываются отдельно", 15)
+        headers = ("ID", "ID ограждения", "ID помещения", "Наименование", "ID конструкции", "Ширина, м", "Высота, м", "Количество", "Площадь, м²", "R пр.", "U", "t смеж., °C", "n", "Δt, °C", "Q, Вт", "Источник геометрии", "Профиль обмера", "База измерения", "Ссылки на размеры")
+        start = self._headers("Проёмы", headers, (13, 16, 14, 28, 20, 13, 13, 13, 15, 13, 13, 14, 10, 13, 16, 54, 24, 38, 42))
+        self._title("Проёмы", "Окна, двери и витражи", "Размеры по наименьшему строительному проёму; теплопотери рассчитываются отдельно", 18)
         cons_first, cons_last = self.rows["constructions"]
         cons_range = "'Конструкции'!$A${}:$K${}".format(cons_first + 1, cons_last + 1)
         enc_first, enc_last = self.rows["enclosures"]
@@ -437,17 +442,21 @@ class WorkbookBuilder:
             sheet.write_number(row, 5, item["width_m"], self.formats["input"])
             sheet.write_number(row, 6, item["height_m"], self.formats["input"])
             sheet.write_number(row, 7, item["count"], self.formats["integer"])
-            self._formula("Проёмы", row, 8, "=F{0}*G{0}*H{0}".format(row + 1), item["area_m2"], result_pointer=pointer + "/area_m2")
+            self._formula("Проёмы", row, 8, "=ROUND(ROUND(F{0},2)*ROUND(G{0},2)*H{0},2)".format(row + 1), item["area_m2"], "area", pointer + "/area_m2")
             self._formula("Проёмы", row, 9, "=VLOOKUP(E{0},{1},9,FALSE)".format(row + 1, cons_range), item["r_reduced"], result_pointer=pointer + "/r_reduced")
             self._formula("Проёмы", row, 10, "=1/J{}".format(row + 1), item["u"], result_pointer=pointer + "/u")
             self._formula("Проёмы", row, 11, "=VLOOKUP(B{0},{1},14,FALSE)".format(row + 1, enc_range), item["adjacent_temp_c"], result_pointer=pointer + "/adjacent_temp_c")
             self._formula("Проёмы", row, 12, "=VLOOKUP(B{0},{1},15,FALSE)".format(row + 1, enc_range), item["n"], result_pointer=pointer + "/n")
             self._formula("Проёмы", row, 13, "=(VLOOKUP(C{0},{1},9,FALSE)-L{0})*M{0}".format(row + 1, room_range), item["delta_t"], result_pointer=pointer + "/delta_t")
-            formula = "=IF(AND(VLOOKUP(B{0},{1},5,FALSE)=\"heated\",ABS(VLOOKUP(C{0},{2},9,FALSE)-L{0})<=3),0,I{0}*K{0}*N{0})".format(row + 1, enc_range, room_range)
+            formula = "=IF(AND(VLOOKUP(B{0},{1},5,FALSE)=\"heated\",ABS(VLOOKUP(C{0},{2},9,FALSE)-L{0})<=4),0,I{0}*K{0}*N{0})".format(row + 1, enc_range, room_range)
             self._formula("Проёмы", row, 14, formula, item["heat_loss_w"], "formula_power", pointer + "/heat_loss_w")
             sheet.write(row, 15, source_text(source["geometry_source"]) if "geometry_source" in source else "Не указан", self.formats["source"])
+            sheet.write(row, 16, item["geometry_profile"], self.formats["input_text"])
+            sheet.write(row, 17, item["measurement_basis"], self.formats["input_text"])
+            references = "; ".join("{}:{}".format(ref["dimension_id"], ref["role"]) for ref in source.get("geometry_refs", []))
+            sheet.write(row, 18, references, self.formats["source"])
         self.rows["openings"] = (start, start + len(self.result["openings"]) - 1)
-        self._filter("Проёмы", self.rows["openings"][1], 15)
+        self._filter("Проёмы", self.rows["openings"][1], 18)
 
     def _calculation(self):
         headers = ("ID", "Помещение", "Категория", "Секция", "Этаж", "Q трансм., Вт", "Q вент., Вт", "Q инф., Вт", "Q мат., Вт", "Q быт., Вт", "Q итого, Вт", "Q итого, кВт")
@@ -518,7 +527,15 @@ class WorkbookBuilder:
                 continue
             self.sheets["Нормативы"].write(method_row + offset, 0, key, self.formats["text"])
             self.sheets["Нормативы"].merge_range(method_row + offset, 1, method_row + offset, 3, formula, self.formats["text"])
-        self._filter("Нормативы", method_row + len(self.result["method"]), 3)
+        rules_start = method_row + len(self.result["method"]) + 2
+        self.sheets["Нормативы"].merge_range(rules_start, 0, rules_start, 3, "Правила обмера и оформления размеров", self.formats["section"])
+        for offset, rule in enumerate(self.normatives["dimensioning_rules"]["rules"], 1):
+            row = rules_start + offset
+            self.sheets["Нормативы"].write(row, 0, rule["id"], self.formats["text"])
+            self.sheets["Нормативы"].write(row, 1, rule["source_document"], self.formats["text"])
+            self.sheets["Нормативы"].write(row, 2, rule["source_clause"], self.formats["text"])
+            self.sheets["Нормативы"].write(row, 3, rule["message_ru"], self.formats["text"])
+        self._filter("Нормативы", rules_start + len(self.normatives["dimensioning_rules"]["rules"]), 3)
 
     def _assumptions(self):
         headers = ("Путь", "Тип", "Источник / допущение")
@@ -553,6 +570,9 @@ class WorkbookBuilder:
             rows.append(("Предупреждение", "Семантическая проверка", warning))
         for item in self.result["enclosures"]:
             rows.append(("Формула", "Ограждение " + item["id"], "Площадь нетто >= 0; Q рассчитано формулой"))
+        if "dimension_audit" in self.result:
+            audit = self.result["dimension_audit"]
+            rows.append(("Проверка", "Аудит размеров", "{}; {}".format(audit["status"], audit["summary"])))
         verification = self.result["verification"]
         rows.append(("Проверка", "Пересчёт Excel / LibreOffice", verification.get("message", verification["status"])))
         rows.append(("Ограничение", "Воздухообмен", "Требуемый расход воздуха не выводится из категории помещения; используется заданное проектное значение"))
@@ -574,6 +594,18 @@ class WorkbookBuilder:
             for col, value in enumerate(values):
                 self.sheets["Импорт DXF"].write(row, col, value, self.formats["warning"])
         last = start + len(self.dxf_report.get("rooms", [])) - 1
+        dimensions = self.dxf_report.get("dimensions", [])
+        if dimensions:
+            last += 2
+            self.sheets["Импорт DXF"].merge_range(last, 0, last, 5, "Размеры и подтверждение", self.formats["section"])
+            last += 1
+            for col, value in enumerate(("ID", "Слой", "Роль", "Измерение, м", "Статус", "Предупреждения")):
+                self.sheets["Импорт DXF"].write(last, col, value, self.formats["header"])
+            for item in dimensions:
+                last += 1
+                values = (item["id"], item["layer"], item["candidate_role"], item["measured_value_m"], item["status"], "; ".join(item["warnings"]))
+                for col, value in enumerate(values):
+                    self.sheets["Импорт DXF"].write(last, col, value, self.formats["warning"] if item["status"] != "confirmed" or item["warnings"] else self.formats["text"])
         for warning in self.dxf_report.get("warnings", []):
             last += 1
             self.sheets["Импорт DXF"].write(last, 0, "Предупреждение", self.formats["warning"])

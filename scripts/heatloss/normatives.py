@@ -2,6 +2,7 @@ import hashlib
 import json
 from pathlib import Path
 
+from .dimensioning import load_dimension_rules
 from .paths import DATA_DIR
 from .repository import NormativeRepository
 
@@ -63,4 +64,5 @@ def load_normatives(verify=True):
         "manifest": manifest,
         "internal": internal,
         "external": external,
+        "dimensioning_rules": load_dimension_rules(),
     }

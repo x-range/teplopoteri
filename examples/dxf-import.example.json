@@ -5,5 +5,8 @@
   "section": "S1",
   "floor": 1,
   "id_prefix": "DXF",
-  "flattening_tolerance": 0.01
+  "flattening_tolerance": 0.01,
+  "geometry_profile": "A2_axes",
+  "dimension_layers": ["DIMENSIONS", "РАЗМЕРЫ", "HL_WALL_DIM", "HL_OPENING_DIM", "HL_HEIGHT_DIM"],
+  "dimension_assignments": {}
 }

@@ -8,11 +8,14 @@
 - Нагрев вносимых материалов: {{ result.summary.material_heating_w|round(1) }} Вт.
 - Бытовые теплопоступления вычтены: {{ result.summary.internal_gains_w|round(1) }} Вт.
 - Помещений: {{ result.summary.room_count }}; площадь: {{ result.summary.area_m2|round(2) }} м².
+- Профили обмера: {{ result.enclosures|map(attribute='geometry_profile')|unique|join(', ') }}.
 
 Нагрузки по функциональным группам:
 {% for row in result.by_category %}- {{ row.name }}: {{ (row.total_heat_w / 1000)|round(3) }} кВт.
 {% endfor %}
 Проверка формул: **{{ result.verification.status }}** — {{ result.verification.message }}
+{% if result.get('dimension_audit') %}Аудит размеров: **{{ result.dimension_audit.status }}** — подтверждено {{ result.dimension_audit.summary.confirmed }} из {{ result.dimension_audit.summary.dimensions }}.
+{% endif %}
 {% if result.warnings %}
 Предупреждения:
 {% for warning in result.warnings %}- {{ warning }}

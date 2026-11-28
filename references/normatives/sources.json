@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-26",
+  "generated_at": "2026-11-27",
   "documents": [
     {
       "slug": "sp-50-13330-2024",
@@ -84,6 +84,26 @@
       "text_image_references": 0,
       "remaining_image_references": 125,
       "latex_source_map": "formula-latex-sources.json"
+    },
+    {
+      "slug": "gost-2.307-2011",
+      "title": "ГОСТ 2.307-2011 «ЕСКД. Нанесение размеров и предельных отклонений»",
+      "url": "https://files.stroyinf.ru/Data2/1/4293800/4293800223.pdf",
+      "pdfs": [["gost-2.307-2011.pdf", "Полный PDF, 37 страниц"]],
+      "markdown": "gost-2.307-2011.md",
+      "sha256": "56576e537514f78b32ef74896bea4e8b16431bdd94c358a862d7fae76cd7a674",
+      "pdf_sha256": "a889f6036cdcedf93de00f5d41f03c9ac6399182a406ad4cdae53bf74198671b",
+      "text_extraction": "PDFKit document.string; рисунки и исходная вёрстка сохранены в PDF"
+    },
+    {
+      "slug": "gost-21.501-2018",
+      "title": "ГОСТ 21.501-2018 «СПДС. Правила выполнения рабочей документации архитектурных и конструктивных решений»",
+      "url": "https://tulsu.ru/sdoii/file.php/1/docs/GOST/GOST%2021.501-2018.pdf",
+      "pdfs": [["gost-21.501-2018.pdf", "Полный PDF, 52 страницы"]],
+      "markdown": "gost-21.501-2018.md",
+      "sha256": "028427470fbd5f3150649fe8e67db789bb7f84a1331eab2b39d134eade72e8c4",
+      "pdf_sha256": "bee4e88ba3001c8918c7cc641d9fa02ba7fc214d40969405ef19202c6ffaa83f",
+      "text_extraction": "PDFKit document.string; рисунки и исходная вёрстка сохранены в PDF"
     }
   ]
 }

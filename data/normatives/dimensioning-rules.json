@@ -1,0 +1,206 @@
+{
+  "schema_version": "1.0",
+  "profiles": {
+    "A2_axes": {
+      "description": "Покомнатный обмер по осям внутренних стен для действующего расчёта по формуле А.2 с готовым приведённым сопротивлением теплопередаче",
+      "status": "active"
+    },
+    "A3_internal_surfaces": {
+      "description": "Контракт будущего элементного подхода по формуле А.3; расчёт в текущем релизе не поддерживается",
+      "status": "contract_only"
+    },
+    "legacy_unspecified": {
+      "description": "Исходные данные без машинного указания профиля и базы обмера",
+      "status": "legacy"
+    }
+  },
+  "rules": [
+    {
+      "id": "A2_EXTERNAL_ROW_AXES",
+      "profile": "A2_axes",
+      "object_type": "external_wall_row",
+      "condition": "Наружная стена неуглового помещения",
+      "measurement_basis": "internal_wall_axes",
+      "precision": {"linear_m": 0.01, "area_m2": 0.01},
+      "source_document": "Проектная методика A2_axes; СП 60.13330.2020, А.2, примечание 2",
+      "source_clause": "Согласованная схема покомнатного обмера",
+      "source_note": "Осевая схема не является дословной нормой СП 60.13330.2020",
+      "severity": "error",
+      "message_ru": "Длину наружной стены неуглового помещения принимать между осями внутренних стен"
+    },
+    {
+      "id": "A2_EXTERNAL_CORNER_AXIS",
+      "profile": "A2_axes",
+      "object_type": "external_wall_corner",
+      "condition": "Наружная стена углового помещения",
+      "measurement_basis": "outer_corner_to_internal_wall_axis",
+      "precision": {"linear_m": 0.01, "area_m2": 0.01},
+      "source_document": "Проектная методика A2_axes; СП 60.13330.2020, А.2, примечание 2",
+      "source_clause": "Согласованная схема покомнатного обмера",
+      "source_note": "Осевая схема не является дословной нормой СП 60.13330.2020",
+      "severity": "error",
+      "message_ru": "Длину наружной стены углового помещения принимать от кромки наружного угла до оси внутренней стены"
+    },
+    {
+      "id": "A2_INTERNAL_WALL_AXES",
+      "profile": "A2_axes",
+      "object_type": "internal_wall",
+      "condition": "Внутреннее ограждение учитывается в расчёте",
+      "measurement_basis": "inner_external_wall_to_internal_wall_axis",
+      "precision": {"linear_m": 0.01, "area_m2": 0.01},
+      "source_document": "Проектная методика A2_axes; СП 60.13330.2020, А.2, примечания 1 и 2",
+      "source_clause": "Согласованная схема покомнатного обмера",
+      "source_note": "Допускается также размер между осями внутренних стен; потери рассчитываются только при разности температур более 4 °C",
+      "severity": "error",
+      "message_ru": "Внутреннюю стену измерять между осями внутренних стен либо от внутренней поверхности наружной стены до оси внутренней стены"
+    },
+    {
+      "id": "SP60_A2_MIN_OPENING",
+      "profile": "common",
+      "object_type": "opening",
+      "condition": "Окно, витраж, балконная или наружная дверь, фонарь",
+      "measurement_basis": "min_construction_opening",
+      "precision": {"linear_m": 0.01, "area_m2": 0.01},
+      "source_document": "СП 60.13330.2020",
+      "source_clause": "А.2, примечание 4",
+      "severity": "error",
+      "message_ru": "Ширину и высоту проёма принимать по наименьшему строительному проёму, а не по раме или остеклению"
+    },
+    {
+      "id": "SP60_A2_LINEAR_AREA_PRECISION",
+      "profile": "common",
+      "object_type": "enclosure",
+      "condition": "Расчёт площади наружного или внутреннего ограждения",
+      "measurement_basis": "confirmed_project_dimension",
+      "precision": {"linear_m": 0.01, "area_m2": 0.01},
+      "source_document": "СП 60.13330.2020",
+      "source_clause": "А.2, примечание 2",
+      "severity": "error",
+      "message_ru": "Линейные размеры принимать с точностью до 0,01 м, площадь вычислять с точностью до 0,01 м²"
+    },
+    {
+      "id": "SP60_A2_INTERNAL_DELTA",
+      "profile": "common",
+      "object_type": "internal_enclosure",
+      "condition": "Помещения разделены внутренним ограждением",
+      "measurement_basis": "temperature_difference",
+      "source_document": "СП 60.13330.2020",
+      "source_clause": "А.2, примечание 1",
+      "severity": "error",
+      "message_ru": "Теплопотери через внутреннее ограждение рассчитывать только при разности температур более 4 °C"
+    },
+    {
+      "id": "SP60_A3_INTERNAL_SURFACE",
+      "profile": "A3_internal_surfaces",
+      "object_type": "enclosure",
+      "condition": "Элементный подход с индивидуальным учётом линейных и точечных неоднородностей",
+      "measurement_basis": "internal_surface",
+      "precision": {"linear_m": 0.01, "area_m2": 0.01},
+      "source_document": "СП 60.13330.2020",
+      "source_clause": "А.2, примечание 3",
+      "severity": "error",
+      "message_ru": "Площади ограждений определять по внутренним поверхностям; текущий расчёт А.2 этот профиль не поддерживает"
+    },
+    {
+      "id": "SP60_A3_LINEAR_BRIDGE_PRECISION",
+      "profile": "A3_internal_surfaces",
+      "object_type": "linear_bridge",
+      "condition": "Учёт линейной теплотехнической неоднородности",
+      "measurement_basis": "thermal_joint_length",
+      "precision": {"linear_bridge_m": 0.1},
+      "source_document": "СП 60.13330.2020",
+      "source_clause": "А.2, примечание 2",
+      "severity": "error",
+      "message_ru": "Протяжённость линейного теплотехнического элемента определять с точностью до 0,1 м"
+    },
+    {
+      "id": "SP60_A3_POINT_BRIDGE_COUNT",
+      "profile": "A3_internal_surfaces",
+      "object_type": "point_bridge",
+      "condition": "Учёт точечной теплотехнической неоднородности",
+      "measurement_basis": "element_count",
+      "precision": {"point_bridge_count": 1},
+      "source_document": "СП 60.13330.2020",
+      "source_clause": "А.2, примечание 2",
+      "severity": "error",
+      "message_ru": "Количество точечных теплотехнических элементов определять целым числом"
+    },
+    {
+      "id": "GOST2307_DIMENSION_VALUE",
+      "profile": "common",
+      "object_type": "dimension_entity",
+      "condition": "Чтение размера из графического документа",
+      "measurement_basis": "dimension_text",
+      "source_document": "ГОСТ 2.307-2011",
+      "source_clause": "4.1",
+      "severity": "error",
+      "message_ru": "Основанием размера служит размерное число; расхождение текста и CAD-геометрии требует подтверждения"
+    },
+    {
+      "id": "GOST2307_UNITS",
+      "profile": "common",
+      "object_type": "dimension_style",
+      "condition": "Оформление линейного размера",
+      "measurement_basis": "drawing_units",
+      "source_document": "ГОСТ 2.307-2011",
+      "source_clause": "4.7",
+      "severity": "warning",
+      "message_ru": "Линейные размеры указывать в миллиметрах без обозначения единицы измерения"
+    },
+    {
+      "id": "GOST2307_PARALLEL",
+      "profile": "common",
+      "object_type": "dimension_style",
+      "condition": "Оформление размера прямолинейного отрезка",
+      "measurement_basis": "dimension_geometry",
+      "source_document": "ГОСТ 2.307-2011",
+      "source_clause": "5.2",
+      "severity": "warning",
+      "message_ru": "Размерную линию проводить параллельно измеряемому отрезку"
+    },
+    {
+      "id": "GOST2307_TICKS",
+      "profile": "common",
+      "object_type": "dimension_style",
+      "condition": "Оформление строительного чертежа",
+      "measurement_basis": "dimension_geometry",
+      "source_document": "ГОСТ 2.307-2011",
+      "source_clause": "5.6",
+      "severity": "warning",
+      "message_ru": "Допускаются засечки; размерная линия выступает за крайние выносные на 1–3 мм"
+    },
+    {
+      "id": "GOST2307_PLACEMENT",
+      "profile": "common",
+      "object_type": "dimension_style",
+      "condition": "Размещение размерных и выносных линий",
+      "measurement_basis": "dimension_geometry",
+      "source_document": "ГОСТ 2.307-2011",
+      "source_clause": "5.9–5.12, 5.24, 5.31",
+      "severity": "warning",
+      "message_ru": "Размеры предпочтительно вне контура; расстояния 10 мм от контура и 7 мм между линиями; избегать пересечений и перекрытия размерных чисел"
+    },
+    {
+      "id": "GOST2307_LEVELS",
+      "profile": "common",
+      "object_type": "level_mark",
+      "condition": "Оформление отметки уровня",
+      "measurement_basis": "level_elevation",
+      "source_document": "ГОСТ 2.307-2011",
+      "source_clause": "5.43",
+      "severity": "warning",
+      "message_ru": "Отметки уровней указывать в метрах с точностью до третьего десятичного знака"
+    },
+    {
+      "id": "GOST21501_OPENINGS",
+      "profile": "common",
+      "object_type": "opening",
+      "condition": "Оформление рабочего архитектурного чертежа",
+      "measurement_basis": "opening_and_location",
+      "source_document": "ГОСТ 21.501-2018",
+      "source_clause": "4.8, 5.3.2, 5.4.1",
+      "severity": "warning",
+      "message_ru": "Проёмы показывать с необходимыми размерами и привязками"
+    }
+  ]
+}

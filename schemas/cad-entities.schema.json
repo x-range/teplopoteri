@@ -56,6 +56,33 @@
         }
       }
     },
+    "dimensions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["layer", "dimension_type", "defpoints", "measured_value"],
+        "properties": {
+          "id": {"type": "string"},
+          "layer": {"type": "string"},
+          "handle": {"type": "string"},
+          "source_refs": {"type": "array", "items": {"type": "object", "additionalProperties": true}},
+          "dimension_type": {"type": "string"},
+          "defpoints": {"type": "array", "items": {"type": "array", "minItems": 2, "maxItems": 3, "items": {"type": "number"}}},
+          "measured_value": {"type": "number"},
+          "text_value": {"type": ["number", "null"]},
+          "text": {"type": "string"},
+          "text_override": {"type": "boolean"},
+          "associativity": {"type": "string"},
+          "candidate_role": {"type": "string"},
+          "target_room_id": {"type": "string"},
+          "target_enclosure_id": {"type": "string"},
+          "status": {"enum": ["candidate", "confirmed", "rejected"]},
+          "from_block": {"type": "boolean"},
+          "warnings": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
     "warnings": {"type": "array", "items": {"type": "string"}}
   }
 }

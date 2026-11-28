@@ -4,11 +4,13 @@ from pathlib import Path
 import jsonschema
 
 from .cad_normalizer import normalize_polygons, validate_cad_import
+from .dimensioning import normalize_dimensions
 from .paths import ROOT
 
 
 CAD_IMPORT_SCHEMA = ROOT / "schemas" / "cad-import.schema.json"
 INSUNITS = {4: "mm", 5: "cm", 6: "m"}
+DIMENSION_TYPES = {0: "rotated", 1: "aligned", 2: "angular", 3: "diameter", 4: "radius", 5: "angular_3p", 6: "ordinate"}
 
 
 class DxfImportError(ValueError):
@@ -45,8 +47,10 @@ def import_dxf(dxf_path, config, schema_path):
         warnings.append("Масштаб определён по $INSUNITS: {}; подтвердите его по чертежу".format(units))
     room_layers = {layer.upper() for layer in config["room_layers"]}
     text_layers = {layer.upper() for layer in config.get("text_layers", [])}
+    dimension_layers = {layer.upper() for layer in config.get("dimension_layers", [])}
     polygons = []
     texts = []
+    dimensions = []
     unsupported = []
     insert_count = 0
 
@@ -54,6 +58,35 @@ def import_dxf(dxf_path, config, schema_path):
         entity_type = entity.dxftype()
         layer = entity.dxf.layer.upper()
         if entity_type == "INSERT":
+            return
+        if entity_type == "DIMENSION" and (not dimension_layers or layer in dimension_layers):
+            dimension_type = DIMENSION_TYPES.get(int(entity.dxf.dimtype) & 7, "unknown")
+            if dimension_type not in ("rotated", "aligned"):
+                unsupported.append("Размер {} типа {} пропущен: для теплового обмера поддерживаются rotated/aligned".format(entity.dxf.handle, dimension_type))
+                return
+            try:
+                defpoints = []
+                for name in ("defpoint", "defpoint2", "defpoint3", "defpoint4", "defpoint5", "defpoint6"):
+                    if not entity.dxf.hasattr(name):
+                        continue
+                    point = entity.dxf.get(name)
+                    defpoints.append((point.x, point.y, point.z))
+                text = str(entity.dxf.get("text", ""))
+                dimensions.append({
+                    "id": entity.dxf.handle,
+                    "layer": layer,
+                    "handle": entity.dxf.handle,
+                    "source_refs": [{"kind": "dxf_handle", "handle": entity.dxf.handle}],
+                    "dimension_type": dimension_type,
+                    "defpoints": defpoints,
+                    "measured_value": float(entity.get_measurement()),
+                    "text": text,
+                    "text_override": text.strip() not in ("", "<>"),
+                    "associativity": "dxf_unknown",
+                    "from_block": from_block,
+                })
+            except Exception as error:
+                unsupported.append("Размер {} не распознан: {}".format(entity.dxf.handle, error))
             return
         if entity_type in ("LWPOLYLINE", "POLYLINE") and layer in room_layers:
             if not entity.closed:
@@ -97,8 +130,10 @@ def import_dxf(dxf_path, config, schema_path):
         [
             "Импортированы только замкнутые LWPOLYLINE/POLYLINE на заданных слоях",
             "Тепловые характеристики, назначение, высоты и ограждения из геометрии не выводятся",
+            "Линейные DIMENSION читаются без записи в CAD; привязка и расхождения требуют подтверждения",
             "Площадь и подписи помещений должны быть подтверждены пользователем",
         ],
+        dimensions,
     )
     validate_cad_import(result, CAD_IMPORT_SCHEMA)
     return result

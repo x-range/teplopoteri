@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Аудит размеров для расчёта теплопотерь",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "geometry_profile", "summary", "dimensions", "issues", "status"],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "source_file": {"type": "string"},
+    "building_file": {"type": "string"},
+    "geometry_profile": {"enum": ["A2_axes", "A3_internal_surfaces", "legacy_unspecified"]},
+    "summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["dimensions", "confirmed", "candidates", "errors", "warnings"],
+      "properties": {
+        "dimensions": {"type": "integer", "minimum": 0},
+        "confirmed": {"type": "integer", "minimum": 0},
+        "candidates": {"type": "integer", "minimum": 0},
+        "errors": {"type": "integer", "minimum": 0},
+        "warnings": {"type": "integer", "minimum": 0}
+      }
+    },
+    "dimensions": {"type": "array", "items": {"type": "object", "additionalProperties": true}},
+    "issues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["severity", "code", "message"],
+        "properties": {
+          "severity": {"enum": ["error", "warning"]},
+          "code": {"type": "string"},
+          "message": {"type": "string"},
+          "dimension_id": {"type": "string"},
+          "target_id": {"type": "string"},
+          "rule_id": {"type": "string"}
+        }
+      }
+    },
+    "status": {"enum": ["passed", "requires_user_confirmation", "failed"]}
+  }
+}
